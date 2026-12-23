@@ -1,0 +1,44 @@
+{
+  "places": 394,
+  "places_by_source": {
+    "ajman-open-data": 74,
+    "dubai-area-names": 301,
+    "pcgn-factfile": 19
+  },
+  "places_by_kind": {
+    "area": 301,
+    "district": 74,
+    "emirate": 7,
+    "island": 7,
+    "populated_place": 5
+  },
+  "spellings": {
+    "en": 715,
+    "ar": 495
+  },
+  "places_with_a_sibling": 220,
+  "dubai_area_names_release": "v1.1.1",
+  "retrieval": {
+    "ara-eng": {
+      "queries": 494,
+      "documents": 393,
+      "judgements": 494,
+      "queries_with_two_or_more_answers": 0
+    },
+    "eng-ara": {
+      "queries": 713,
+      "documents": 393,
+      "judgements": 714,
+      "queries_with_two_or_more_answers": 1
+    }
+  },
+  "pairs": {
+    "pairs": 1738,
+    "same_place": 763,
+    "by_kind": {
+      "nearest_arabic": 533,
+      "nearest_english": 442,
+      "same_place": 763
+    }
+  }
+}

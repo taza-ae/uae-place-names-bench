@@ -1,0 +1,1738 @@
+{"id": "p00001", "sentence1": "أبو الأبيض", "sentence2": "Abu Hail", "label": 0, "kind": "nearest_english"}
+{"id": "p00002", "sentence1": "أبو الأبيض", "sentence2": "Abul Abyad", "label": 1, "kind": "same_place"}
+{"id": "p00003", "sentence1": "أبو الأبيض", "sentence2": "Abul Abyadh", "label": 1, "kind": "same_place"}
+{"id": "p00004", "sentence1": "أبو الأبيض", "sentence2": "Abū al Abyaḑ", "label": 1, "kind": "same_place"}
+{"id": "p00005", "sentence1": "أبو ظبي", "sentence2": "ABU HAIL", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00006", "sentence1": "أبو ظبي", "sentence2": "Abu Dhabi", "label": 1, "kind": "same_place"}
+{"id": "p00007", "sentence1": "أبو ظبي", "sentence2": "Abū Z̧aby", "label": 1, "kind": "same_place"}
+{"id": "p00008", "sentence1": "أبو ظبي", "sentence2": "Tareeq Abu Dhabi", "label": 0, "kind": "nearest_english"}
+{"id": "p00009", "sentence1": "أبو هيل", "sentence2": "ABU HAIL", "label": 1, "kind": "same_place"}
+{"id": "p00010", "sentence1": "أبو هيل", "sentence2": "Abu Dhabi", "label": 0, "kind": "nearest_english"}
+{"id": "p00011", "sentence1": "أم الدمن", "sentence2": "UMM ADDAMIN", "label": 1, "kind": "same_place"}
+{"id": "p00012", "sentence1": "أم الدمن", "sentence2": "UMM AL DAMAN", "label": 1, "kind": "same_place"}
+{"id": "p00013", "sentence1": "أم الدمن", "sentence2": "Umm Al Quwain", "label": 0, "kind": "nearest_english"}
+{"id": "p00014", "sentence1": "أم السلي", "sentence2": "UMM ESELAY", "label": 1, "kind": "same_place"}
+{"id": "p00015", "sentence1": "أم السلي", "sentence2": "Um Esalay", "label": 1, "kind": "same_place"}
+{"id": "p00016", "sentence1": "أم السلي", "sentence2": "Um Ramool", "label": 0, "kind": "nearest_english"}
+{"id": "p00017", "sentence1": "أم الشيف", "sentence2": "UMM AL SHEIF", "label": 1, "kind": "same_place"}
+{"id": "p00018", "sentence1": "أم الشيف", "sentence2": "Um Al Sheif", "label": 1, "kind": "same_place"}
+{"id": "p00019", "sentence1": "أم الشيف", "sentence2": "Umm Al Quwain", "label": 0, "kind": "nearest_english"}
+{"id": "p00020", "sentence1": "أم القيوين", "sentence2": "UM AL MOAMENEEN", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00021", "sentence1": "أم القيوين", "sentence2": "UMM AL MO'MENEEN", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00022", "sentence1": "أم القيوين", "sentence2": "UMM AL MO`MENEEN", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00023", "sentence1": "أم القيوين", "sentence2": "Um Almoameneen", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00024", "sentence1": "أم القيوين", "sentence2": "Um al Qawain", "label": 1, "kind": "same_place"}
+{"id": "p00025", "sentence1": "أم القيوين", "sentence2": "Umm Addamin", "label": 0, "kind": "nearest_english"}
+{"id": "p00026", "sentence1": "أم القيوين", "sentence2": "Umm Al Quwain", "label": 1, "kind": "same_place"}
+{"id": "p00027", "sentence1": "أم القيوين", "sentence2": "Umm al Qaiwain", "label": 1, "kind": "same_place"}
+{"id": "p00028", "sentence1": "أم القيوين", "sentence2": "Umm al Qaywayn", "label": 1, "kind": "same_place"}
+{"id": "p00029", "sentence1": "أم القيوين", "sentence2": "Umm al Qiwain", "label": 1, "kind": "same_place"}
+{"id": "p00030", "sentence1": "أم المؤمنين", "sentence2": "UM AL MOAMENEEN", "label": 1, "kind": "same_place"}
+{"id": "p00031", "sentence1": "أم المؤمنين", "sentence2": "UMM AL MO'MENEEN", "label": 1, "kind": "same_place"}
+{"id": "p00032", "sentence1": "أم المؤمنين", "sentence2": "UMM AL MO`MENEEN", "label": 1, "kind": "same_place"}
+{"id": "p00033", "sentence1": "أم المؤمنين", "sentence2": "Um Al Sheif", "label": 0, "kind": "nearest_english"}
+{"id": "p00034", "sentence1": "أم المؤمنين", "sentence2": "Um Almoameneen", "label": 1, "kind": "same_place"}
+{"id": "p00035", "sentence1": "أم رمول", "sentence2": "UMM RAMOOL", "label": 1, "kind": "same_place"}
+{"id": "p00036", "sentence1": "أم رمول", "sentence2": "Um Esalay", "label": 0, "kind": "nearest_english"}
+{"id": "p00037", "sentence1": "أم رمول", "sentence2": "Um Ramool", "label": 1, "kind": "same_place"}
+{"id": "p00038", "sentence1": "أم سقيم الأولى", "sentence2": "UMM SUQEIM FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00039", "sentence1": "أم سقيم الأولى", "sentence2": "Um Suqaim", "label": 0, "kind": "nearest_english"}
+{"id": "p00040", "sentence1": "أم سقيم الأولى", "sentence2": "Um Suqaim First", "label": 1, "kind": "same_place"}
+{"id": "p00041", "sentence1": "أم سقيم الثالثة", "sentence2": "UMM SUQEIM THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00042", "sentence1": "أم سقيم الثالثة", "sentence2": "Um Suqaim", "label": 0, "kind": "nearest_english"}
+{"id": "p00043", "sentence1": "أم سقيم الثالثة", "sentence2": "Um Suqaim Third", "label": 1, "kind": "same_place"}
+{"id": "p00044", "sentence1": "أم سقيم الثانية", "sentence2": "UMM SUQEIM SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00045", "sentence1": "أم سقيم الثانية", "sentence2": "Um Suqaim", "label": 0, "kind": "nearest_english"}
+{"id": "p00046", "sentence1": "أم سقيم الثانية", "sentence2": "Um Suqaim Second", "label": 1, "kind": "same_place"}
+{"id": "p00047", "sentence1": "أم هرير الأولى", "sentence2": "UMM HURAIR FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00048", "sentence1": "أم هرير الأولى", "sentence2": "Um Hurair First", "label": 1, "kind": "same_place"}
+{"id": "p00049", "sentence1": "أم هرير الأولى", "sentence2": "Umm Hurair", "label": 0, "kind": "nearest_english"}
+{"id": "p00050", "sentence1": "أم هرير الثانية", "sentence2": "UMM HURAIR SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00051", "sentence1": "أم هرير الثانية", "sentence2": "Um Hurair Second", "label": 1, "kind": "same_place"}
+{"id": "p00052", "sentence1": "أم هرير الثانية", "sentence2": "Umm Hurair", "label": 0, "kind": "nearest_english"}
+{"id": "p00053", "sentence1": "ابو هيل", "sentence2": "ABU HAIL", "label": 1, "kind": "same_place"}
+{"id": "p00054", "sentence1": "ابو هيل", "sentence2": "Abu Dhabi", "label": 0, "kind": "nearest_english"}
+{"id": "p00055", "sentence1": "ابو هيل", "sentence2": "Abul Abyad", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00056", "sentence1": "ابو هيل", "sentence2": "Abul Abyadh", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00057", "sentence1": "ابو هيل", "sentence2": "Abū Z̧aby", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00058", "sentence1": "ابو هيل", "sentence2": "Abū al Abyaḑ", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00059", "sentence1": "الباغ", "sentence2": "AL BADA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00060", "sentence1": "الباغ", "sentence2": "AL BADA'", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00061", "sentence1": "الباغ", "sentence2": "AL BADA`", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00062", "sentence1": "الباغ", "sentence2": "AL BADA`A", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00063", "sentence1": "الباغ", "sentence2": "Al Baagh", "label": 1, "kind": "same_place"}
+{"id": "p00064", "sentence1": "الباغ", "sentence2": "Al Bada", "label": 0, "kind": "nearest_english"}
+{"id": "p00065", "sentence1": "الباغ", "sentence2": "Al-Baloosh", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00066", "sentence1": "الباغ", "sentence2": "Kalbah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00067", "sentence1": "الباغ", "sentence2": "Kalbā", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00068", "sentence1": "الباهية", "sentence2": "AL WAJEHA AL BAHRIAH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00069", "sentence1": "الباهية", "sentence2": "Al Baagh", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00070", "sentence1": "الباهية", "sentence2": "Al Wajehah Al Bhariyah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00071", "sentence1": "الباهية", "sentence2": "Al-Bastakiyah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00072", "sentence1": "الباهية", "sentence2": "Bahya", "label": 1, "kind": "same_place"}
+{"id": "p00073", "sentence1": "الباهية", "sentence2": "Zahya", "label": 0, "kind": "nearest_english"}
+{"id": "p00074", "sentence1": "البحارنه", "sentence2": "Al Baharna", "label": 1, "kind": "same_place"}
+{"id": "p00075", "sentence1": "البحارنه", "sentence2": "Al Baraha", "label": 0, "kind": "nearest_english"}
+{"id": "p00076", "sentence1": "البحارنه", "sentence2": "Muashrah Al Bahraana", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00077", "sentence1": "البدع", "sentence2": "AL BADA", "label": 1, "kind": "same_place"}
+{"id": "p00078", "sentence1": "البدع", "sentence2": "AL BADA'", "label": 1, "kind": "same_place"}
+{"id": "p00079", "sentence1": "البدع", "sentence2": "AL BADA`", "label": 1, "kind": "same_place"}
+{"id": "p00080", "sentence1": "البدع", "sentence2": "AL BADA`A", "label": 1, "kind": "same_place"}
+{"id": "p00081", "sentence1": "البدع", "sentence2": "Al Baagh", "label": 0, "kind": "nearest_english"}
+{"id": "p00082", "sentence1": "البراحة", "sentence2": "AL BARAHA", "label": 1, "kind": "same_place"}
+{"id": "p00083", "sentence1": "البراحة", "sentence2": "Al Barsha", "label": 0, "kind": "nearest_english"}
+{"id": "p00084", "sentence1": "البراحه", "sentence2": "AL BARAHA", "label": 1, "kind": "same_place"}
+{"id": "p00085", "sentence1": "البراحه", "sentence2": "Al Barsha", "label": 0, "kind": "nearest_english"}
+{"id": "p00086", "sentence1": "البرشاء", "sentence2": "AL BARAHA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00087", "sentence1": "البرشاء", "sentence2": "Al Barsha", "label": 1, "kind": "same_place"}
+{"id": "p00088", "sentence1": "البرشاء", "sentence2": "Al Barsha First", "label": 0, "kind": "nearest_english"}
+{"id": "p00089", "sentence1": "البرشاء الأولى", "sentence2": "AL BARSHA FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00090", "sentence1": "البرشاء الأولى", "sentence2": "Al Barsha", "label": 0, "kind": "nearest_english"}
+{"id": "p00091", "sentence1": "البرشاء الاولى", "sentence2": "AL BARSHA FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00092", "sentence1": "البرشاء الاولى", "sentence2": "AL BARSHA SOUTH FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00093", "sentence1": "البرشاء الاولى", "sentence2": "AL WARQA'A FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00094", "sentence1": "البرشاء الاولى", "sentence2": "AL WARQA`A FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00095", "sentence1": "البرشاء الاولى", "sentence2": "Al Barsha", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00096", "sentence1": "البرشاء الاولى", "sentence2": "Al Barshaa South First", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00097", "sentence1": "البرشاء الاولى", "sentence2": "Al Warqa First", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00098", "sentence1": "البرشاء الثالثة", "sentence2": "AL BARSHA THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00099", "sentence1": "البرشاء الثالثة", "sentence2": "Al Barsha", "label": 0, "kind": "nearest_english"}
+{"id": "p00100", "sentence1": "البرشاء الثالثه", "sentence2": "AL BARSHA THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00101", "sentence1": "البرشاء الثالثه", "sentence2": "Al Barsha", "label": 0, "kind": "nearest_english"}
+{"id": "p00102", "sentence1": "البرشاء الثانية", "sentence2": "AL BARSHA SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00103", "sentence1": "البرشاء الثانية", "sentence2": "Al Barshaa South Second", "label": 0, "kind": "nearest_english"}
+{"id": "p00104", "sentence1": "البرشاء الثانيه", "sentence2": "AL BARSHA SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00105", "sentence1": "البرشاء الثانيه", "sentence2": "Al Barshaa South Second", "label": 0, "kind": "nearest_english"}
+{"id": "p00106", "sentence1": "البرشاء جنوب الأولى", "sentence2": "AL BARSHA SOUTH FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00107", "sentence1": "البرشاء جنوب الأولى", "sentence2": "Al Barsha South Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p00108", "sentence1": "البرشاء جنوب الأولى", "sentence2": "Al Barshaa South First", "label": 1, "kind": "same_place"}
+{"id": "p00109", "sentence1": "البرشاء جنوب الاولى", "sentence2": "AL BARSHA FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00110", "sentence1": "البرشاء جنوب الاولى", "sentence2": "AL BARSHA SOUTH FIFTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00111", "sentence1": "البرشاء جنوب الاولى", "sentence2": "AL BARSHA SOUTH FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00112", "sentence1": "البرشاء جنوب الاولى", "sentence2": "AL BARSHA SOUTH FOURTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00113", "sentence1": "البرشاء جنوب الاولى", "sentence2": "Al Barsha South Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p00114", "sentence1": "البرشاء جنوب الاولى", "sentence2": "Al Barshaa South First", "label": 1, "kind": "same_place"}
+{"id": "p00115", "sentence1": "البرشاء جنوب الثالثة", "sentence2": "AL BARSHA SOUTH SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00116", "sentence1": "البرشاء جنوب الثالثة", "sentence2": "AL BARSHA SOUTH THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00117", "sentence1": "البرشاء جنوب الثالثة", "sentence2": "AL BARSHA THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00118", "sentence1": "البرشاء جنوب الثالثة", "sentence2": "Al Barshaa South First", "label": 0, "kind": "nearest_english"}
+{"id": "p00119", "sentence1": "البرشاء جنوب الثالثة", "sentence2": "Al Barshaa South Second", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00120", "sentence1": "البرشاء جنوب الثالثة", "sentence2": "Al Barshaa South Third", "label": 1, "kind": "same_place"}
+{"id": "p00121", "sentence1": "البرشاء جنوب الثانية", "sentence2": "AL BARSHA SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00122", "sentence1": "البرشاء جنوب الثانية", "sentence2": "AL BARSHA SOUTH SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00123", "sentence1": "البرشاء جنوب الثانية", "sentence2": "AL BARSHA SOUTH THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00124", "sentence1": "البرشاء جنوب الثانية", "sentence2": "Al Barsha Second", "label": 0, "kind": "nearest_english"}
+{"id": "p00125", "sentence1": "البرشاء جنوب الثانية", "sentence2": "Al Barshaa South Second", "label": 1, "kind": "same_place"}
+{"id": "p00126", "sentence1": "البرشاء جنوب الثانية", "sentence2": "Al Barshaa South Third", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00127", "sentence1": "البرشاء جنوب الخامسة", "sentence2": "AL BARSHA SOUTH FIFTH", "label": 1, "kind": "same_place"}
+{"id": "p00128", "sentence1": "البرشاء جنوب الخامسة", "sentence2": "Al Barsha South Fourth", "label": 0, "kind": "nearest_english"}
+{"id": "p00129", "sentence1": "البرشاء جنوب الرابعة", "sentence2": "AL BARSHA SOUTH FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p00130", "sentence1": "البرشاء جنوب الرابعة", "sentence2": "Al Barsha South Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p00131", "sentence1": "البستكيه", "sentence2": "Al Bada", "label": 0, "kind": "nearest_english"}
+{"id": "p00132", "sentence1": "البستكيه", "sentence2": "Al-Bastakiyah", "label": 1, "kind": "same_place"}
+{"id": "p00133", "sentence1": "البطين", "sentence2": "AL BUTEEN", "label": 1, "kind": "same_place"}
+{"id": "p00134", "sentence1": "البطين", "sentence2": "RIGGAT AL BUTEEN", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00135", "sentence1": "البطين", "sentence2": "Rega Al Buteen", "label": 0, "kind": "nearest_english"}
+{"id": "p00136", "sentence1": "البلوش", "sentence2": "Al Oshoosh", "label": 0, "kind": "nearest_english"}
+{"id": "p00137", "sentence1": "البلوش", "sentence2": "Al-Baloosh", "label": 1, "kind": "same_place"}
+{"id": "p00138", "sentence1": "التلة 2", "sentence2": "Al Yufrah 2", "label": 0, "kind": "nearest_english"}
+{"id": "p00139", "sentence1": "التلة 2", "sentence2": "Tallah 2", "label": 1, "kind": "same_place"}
+{"id": "p00140", "sentence1": "الثنيه الأولى", "sentence2": "AL THANYAH FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00141", "sentence1": "الثنيه الأولى", "sentence2": "Al Thanyah Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p00142", "sentence1": "الثنيه الثالثة", "sentence2": "AL THANYAH SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00143", "sentence1": "الثنيه الثالثة", "sentence2": "AL THANYAH THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00144", "sentence1": "الثنيه الثالثة", "sentence2": "Al Thanyah Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p00145", "sentence1": "الثنيه الثانية", "sentence2": "AL NAHDA SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00146", "sentence1": "الثنيه الثانية", "sentence2": "AL THANYAH SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00147", "sentence1": "الثنيه الثانية", "sentence2": "AL THANYAH THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00148", "sentence1": "الثنيه الثانية", "sentence2": "Al Rowaiyah Second", "label": 0, "kind": "nearest_english"}
+{"id": "p00149", "sentence1": "الثنيه الخامسة", "sentence2": "AL HEBIAH FIFTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00150", "sentence1": "الثنيه الخامسة", "sentence2": "AL THANYAH FIFTH", "label": 1, "kind": "same_place"}
+{"id": "p00151", "sentence1": "الثنيه الخامسة", "sentence2": "Al Thanyah First", "label": 0, "kind": "nearest_english"}
+{"id": "p00152", "sentence1": "الثنيه الرابعة", "sentence2": "AL HEBIAH FOURTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00153", "sentence1": "الثنيه الرابعة", "sentence2": "AL THANYAH FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p00154", "sentence1": "الثنيه الرابعة", "sentence2": "Al Hebiah Fourth", "label": 0, "kind": "nearest_english"}
+{"id": "p00155", "sentence1": "الثنيه الرابعة", "sentence2": "Al Thanayah Fourth", "label": 1, "kind": "same_place"}
+{"id": "p00156", "sentence1": "الجافلية", "sentence2": "AL JAFILIYA", "label": 1, "kind": "same_place"}
+{"id": "p00157", "sentence1": "الجافلية", "sentence2": "Al Jadaf", "label": 0, "kind": "nearest_english"}
+{"id": "p00158", "sentence1": "الجافلية", "sentence2": "Al Jafliya", "label": 1, "kind": "same_place"}
+{"id": "p00159", "sentence1": "الجافليه", "sentence2": "AL JAFILIYA", "label": 1, "kind": "same_place"}
+{"id": "p00160", "sentence1": "الجافليه", "sentence2": "Al Jadaf", "label": 0, "kind": "nearest_english"}
+{"id": "p00161", "sentence1": "الجافليه", "sentence2": "Al Jafliya", "label": 1, "kind": "same_place"}
+{"id": "p00162", "sentence1": "الجداف", "sentence2": "AL JADAF", "label": 1, "kind": "same_place"}
+{"id": "p00163", "sentence1": "الجداف", "sentence2": "AL KIFAF", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00164", "sentence1": "الجداف", "sentence2": "Al Jafliya", "label": 0, "kind": "nearest_english"}
+{"id": "p00165", "sentence1": "الجرف 1", "sentence2": "Jurf 1", "label": 1, "kind": "same_place"}
+{"id": "p00166", "sentence1": "الجرف 1", "sentence2": "Jurf 2", "label": 0, "kind": "nearest_english"}
+{"id": "p00167", "sentence1": "الجرف 2", "sentence2": "Jurf 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00168", "sentence1": "الجرف 2", "sentence2": "Jurf 2", "label": 1, "kind": "same_place"}
+{"id": "p00169", "sentence1": "الجرف الصناعية 1", "sentence2": "Al Sanaiyya", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00170", "sentence1": "الجرف الصناعية 1", "sentence2": "Jurf Industrial 1", "label": 1, "kind": "same_place"}
+{"id": "p00171", "sentence1": "الجرف الصناعية 1", "sentence2": "Jurf Industrial 2", "label": 0, "kind": "nearest_english"}
+{"id": "p00172", "sentence1": "الجرف الصناعية 1", "sentence2": "Jurf Industrial 3", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00173", "sentence1": "الجرف الصناعية 2", "sentence2": "Jurf Industrial 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00174", "sentence1": "الجرف الصناعية 2", "sentence2": "Jurf Industrial 2", "label": 1, "kind": "same_place"}
+{"id": "p00175", "sentence1": "الجرف الصناعية 3", "sentence2": "Jurf Industrial 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00176", "sentence1": "الجرف الصناعية 3", "sentence2": "Jurf Industrial 3", "label": 1, "kind": "same_place"}
+{"id": "p00177", "sentence1": "الحبية الثالثة", "sentence2": "AL HEBIAH SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00178", "sentence1": "الحبية الثالثة", "sentence2": "AL HEBIAH THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00179", "sentence1": "الحبية الثالثة", "sentence2": "Al Hebiah Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p00180", "sentence1": "الحبيه الأولى", "sentence2": "AL HEBIAH FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00181", "sentence1": "الحبيه الأولى", "sentence2": "Al Hebiah Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p00182", "sentence1": "الحبيه الاولى", "sentence2": "AL HEBIAH FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00183", "sentence1": "الحبيه الاولى", "sentence2": "AL THANYAH FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00184", "sentence1": "الحبيه الاولى", "sentence2": "Al Hebiah Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p00185", "sentence1": "الحبيه الثالثة", "sentence2": "AL HEBIAH THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00186", "sentence1": "الحبيه الثالثة", "sentence2": "Al Hebiah Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p00187", "sentence1": "الحبيه الثانية", "sentence2": "AL HEBIAH SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00188", "sentence1": "الحبيه الثانية", "sentence2": "AL HEBIAH THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00189", "sentence1": "الحبيه الثانية", "sentence2": "Al Hebiah Sixth", "label": 0, "kind": "nearest_english"}
+{"id": "p00190", "sentence1": "الحبيه الخامسة", "sentence2": "AL HEBIAH FIFTH", "label": 1, "kind": "same_place"}
+{"id": "p00191", "sentence1": "الحبيه الخامسة", "sentence2": "AL HEBIAH SIXTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00192", "sentence1": "الحبيه الخامسة", "sentence2": "AL THANYAH FIFTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00193", "sentence1": "الحبيه الخامسة", "sentence2": "Al Hebiah First", "label": 0, "kind": "nearest_english"}
+{"id": "p00194", "sentence1": "الحبيه الخامسة", "sentence2": "GRAYTEESAH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00195", "sentence1": "الحبيه الرابعة", "sentence2": "AL HEBIAH FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p00196", "sentence1": "الحبيه الرابعة", "sentence2": "AL THANYAH FOURTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00197", "sentence1": "الحبيه الرابعة", "sentence2": "Al Hebiah Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p00198", "sentence1": "الحبيه الرابعة", "sentence2": "Al Thanayah Fourth", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00199", "sentence1": "الحبيه السادسة", "sentence2": "AL HEBIAH SIXTH", "label": 1, "kind": "same_place"}
+{"id": "p00200", "sentence1": "الحبيه السادسة", "sentence2": "Al Hebiah Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p00201", "sentence1": "الحثمة", "sentence2": "AL Athbah", "label": 0, "kind": "nearest_english"}
+{"id": "p00202", "sentence1": "الحثمة", "sentence2": "AL HATHMAH", "label": 1, "kind": "same_place"}
+{"id": "p00203", "sentence1": "الحضيبة", "sentence2": "AL HUDAIBA", "label": 1, "kind": "same_place"}
+{"id": "p00204", "sentence1": "الحضيبة", "sentence2": "Al Hlew 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00205", "sentence1": "الحضيبه", "sentence2": "AL HUDAIBA", "label": 1, "kind": "same_place"}
+{"id": "p00206", "sentence1": "الحضيبه", "sentence2": "Al Hlew 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00207", "sentence1": "الحليو 1", "sentence2": "Al Hlew 1", "label": 1, "kind": "same_place"}
+{"id": "p00208", "sentence1": "الحليو 1", "sentence2": "Al Hlew 2", "label": 0, "kind": "nearest_english"}
+{"id": "p00209", "sentence1": "الحليو 2", "sentence2": "Al Hlew 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00210", "sentence1": "الحليو 2", "sentence2": "Al Hlew 2", "label": 1, "kind": "same_place"}
+{"id": "p00211", "sentence1": "الحمرية", "sentence2": "AL HAMRIYA", "label": 1, "kind": "same_place"}
+{"id": "p00212", "sentence1": "الحمرية", "sentence2": "Al Hamriya Port", "label": 0, "kind": "nearest_english"}
+{"id": "p00213", "sentence1": "الحمريه", "sentence2": "AL HAMRIYA", "label": 1, "kind": "same_place"}
+{"id": "p00214", "sentence1": "الحمريه", "sentence2": "AL HAMRIYA PORT", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00215", "sentence1": "الحمريه", "sentence2": "AL HATHMAH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00216", "sentence1": "الحمريه", "sentence2": "Al Hamriya Port", "label": 0, "kind": "nearest_english"}
+{"id": "p00217", "sentence1": "الحميدية 1", "sentence2": "Humaideya 1", "label": 1, "kind": "same_place"}
+{"id": "p00218", "sentence1": "الحميدية 1", "sentence2": "Humaideya 2", "label": 0, "kind": "nearest_english"}
+{"id": "p00219", "sentence1": "الحميدية 1", "sentence2": "LE HEMAIRA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00220", "sentence1": "الحميدية 2", "sentence2": "Humaideya 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00221", "sentence1": "الحميدية 2", "sentence2": "Humaideya 2", "label": 1, "kind": "same_place"}
+{"id": "p00222", "sentence1": "الحميرا", "sentence2": "LE HEMAIRA", "label": 1, "kind": "same_place"}
+{"id": "p00223", "sentence1": "الحميرا", "sentence2": "Lehbab", "label": 0, "kind": "nearest_english"}
+{"id": "p00224", "sentence1": "الخبيصى", "sentence2": "AL KHABAISI", "label": 1, "kind": "same_place"}
+{"id": "p00225", "sentence1": "الخبيصى", "sentence2": "Al Khabeesi", "label": 1, "kind": "same_place"}
+{"id": "p00226", "sentence1": "الخبيصى", "sentence2": "Al Khawaneej", "label": 0, "kind": "nearest_english"}
+{"id": "p00227", "sentence1": "الخبيصي", "sentence2": "AL KHABAISI", "label": 1, "kind": "same_place"}
+{"id": "p00228", "sentence1": "الخبيصي", "sentence2": "Al Khabeesi", "label": 1, "kind": "same_place"}
+{"id": "p00229", "sentence1": "الخبيصي", "sentence2": "Al Khawaneej", "label": 0, "kind": "nearest_english"}
+{"id": "p00230", "sentence1": "الخليج التجارى", "sentence2": "BUSINESS BAY", "label": 1, "kind": "same_place"}
+{"id": "p00231", "sentence1": "الخليج التجارى", "sentence2": "Bahya", "label": 0, "kind": "nearest_english"}
+{"id": "p00232", "sentence1": "الخليج التجاري", "sentence2": "BUSINESS BAY", "label": 1, "kind": "same_place"}
+{"id": "p00233", "sentence1": "الخليج التجاري", "sentence2": "Bahya", "label": 0, "kind": "nearest_english"}
+{"id": "p00234", "sentence1": "الخوانيج", "sentence2": "AL KHWANEEJ FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00235", "sentence1": "الخوانيج", "sentence2": "AL KHWANEEJ SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00236", "sentence1": "الخوانيج", "sentence2": "Al Khawaneej", "label": 1, "kind": "same_place"}
+{"id": "p00237", "sentence1": "الخوانيج", "sentence2": "Al Khawaneej First", "label": 0, "kind": "nearest_english"}
+{"id": "p00238", "sentence1": "الخوانيج", "sentence2": "Al Khawaneej Second", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00239", "sentence1": "الخوانيج الأولى", "sentence2": "AL KHWANEEJ FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00240", "sentence1": "الخوانيج الأولى", "sentence2": "Al Khawaneej", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00241", "sentence1": "الخوانيج الأولى", "sentence2": "Al Khawaneej First", "label": 1, "kind": "same_place"}
+{"id": "p00242", "sentence1": "الخوانيج الثانية", "sentence2": "AL KHWANEEJ SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00243", "sentence1": "الخوانيج الثانية", "sentence2": "Al Khawaneej", "label": 0, "kind": "nearest_english"}
+{"id": "p00244", "sentence1": "الخوانيج الثانية", "sentence2": "Al Khawaneej Second", "label": 1, "kind": "same_place"}
+{"id": "p00245", "sentence1": "الخيران", "sentence2": "AL KHABAISI", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00246", "sentence1": "الخيران", "sentence2": "AL KHAIRAN", "label": 1, "kind": "same_place"}
+{"id": "p00247", "sentence1": "الخيران", "sentence2": "AL KHEERAN", "label": 1, "kind": "same_place"}
+{"id": "p00248", "sentence1": "الخيران", "sentence2": "AL KHEERAN FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00249", "sentence1": "الخيران", "sentence2": "Al Khabeesi", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00250", "sentence1": "الخيران", "sentence2": "Al Khairan First", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00251", "sentence1": "الخيران", "sentence2": "Al Khairan Second", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00252", "sentence1": "الخيران الأولى", "sentence2": "AL KHAIRAN", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00253", "sentence1": "الخيران الأولى", "sentence2": "AL KHEERAN", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00254", "sentence1": "الخيران الأولى", "sentence2": "AL KHEERAN FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00255", "sentence1": "الخيران الأولى", "sentence2": "Al Khairan First", "label": 1, "kind": "same_place"}
+{"id": "p00256", "sentence1": "الخيران الأولى", "sentence2": "Al Khairan Second", "label": 0, "kind": "nearest_english"}
+{"id": "p00257", "sentence1": "الخيران الثانية", "sentence2": "Al Khairan Second", "label": 1, "kind": "same_place"}
+{"id": "p00258", "sentence1": "الخيران الثانية", "sentence2": "Al Khawaneej Second", "label": 0, "kind": "nearest_english"}
+{"id": "p00259", "sentence1": "الراس", "sentence2": "AL RAFFA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00260", "sentence1": "الراس", "sentence2": "AL RAS", "label": 1, "kind": "same_place"}
+{"id": "p00261", "sentence1": "الراس", "sentence2": "Al Raffa", "label": 0, "kind": "nearest_english"}
+{"id": "p00262", "sentence1": "الراشدية", "sentence2": "AL RASHIDIYA", "label": 1, "kind": "same_place"}
+{"id": "p00263", "sentence1": "الراشدية", "sentence2": "Al Ras", "label": 0, "kind": "nearest_english"}
+{"id": "p00264", "sentence1": "الراشدية 1", "sentence2": "AL RASHIDIYA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00265", "sentence1": "الراشدية 1", "sentence2": "Rashideya 1", "label": 1, "kind": "same_place"}
+{"id": "p00266", "sentence1": "الراشدية 1", "sentence2": "Rashideya 2", "label": 0, "kind": "nearest_english"}
+{"id": "p00267", "sentence1": "الراشدية 2", "sentence2": "Rashideya 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00268", "sentence1": "الراشدية 2", "sentence2": "Rashideya 2", "label": 1, "kind": "same_place"}
+{"id": "p00269", "sentence1": "الراشدية 3", "sentence2": "Rashideya 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00270", "sentence1": "الراشدية 3", "sentence2": "Rashideya 3", "label": 1, "kind": "same_place"}
+{"id": "p00271", "sentence1": "الراشديه", "sentence2": "AL RAS", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00272", "sentence1": "الراشديه", "sentence2": "AL RASHIDIYA", "label": 1, "kind": "same_place"}
+{"id": "p00273", "sentence1": "الراشديه", "sentence2": "Al Ras", "label": 0, "kind": "nearest_english"}
+{"id": "p00274", "sentence1": "الراشديه", "sentence2": "Rashideya 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00275", "sentence1": "الراشديه", "sentence2": "Rashideya 2", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00276", "sentence1": "الراشديه", "sentence2": "Rashideya 3", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00277", "sentence1": "الرفاعة", "sentence2": "AL RAFFA", "label": 1, "kind": "same_place"}
+{"id": "p00278", "sentence1": "الرفاعة", "sentence2": "Al Ras", "label": 0, "kind": "nearest_english"}
+{"id": "p00279", "sentence1": "الرفاعه", "sentence2": "AL RAFFA", "label": 1, "kind": "same_place"}
+{"id": "p00280", "sentence1": "الرفاعه", "sentence2": "Al Ras", "label": 0, "kind": "nearest_english"}
+{"id": "p00281", "sentence1": "الرقايب 1", "sentence2": "Ragayeb 1", "label": 1, "kind": "same_place"}
+{"id": "p00282", "sentence1": "الرقايب 1", "sentence2": "Ragayeb 2", "label": 0, "kind": "nearest_english"}
+{"id": "p00283", "sentence1": "الرقايب 2", "sentence2": "Ragayeb 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00284", "sentence1": "الرقايب 2", "sentence2": "Ragayeb 2", "label": 1, "kind": "same_place"}
+{"id": "p00285", "sentence1": "الرقة", "sentence2": "AL RIGGA", "label": 1, "kind": "same_place"}
+{"id": "p00286", "sentence1": "الرقة", "sentence2": "Al Ras", "label": 0, "kind": "nearest_english"}
+{"id": "p00287", "sentence1": "الرقة", "sentence2": "Al Rega", "label": 1, "kind": "same_place"}
+{"id": "p00288", "sentence1": "الرقه", "sentence2": "AL RIGGA", "label": 1, "kind": "same_place"}
+{"id": "p00289", "sentence1": "الرقه", "sentence2": "Al Ras", "label": 0, "kind": "nearest_english"}
+{"id": "p00290", "sentence1": "الرقه", "sentence2": "Al Rega", "label": 1, "kind": "same_place"}
+{"id": "p00291", "sentence1": "الرقه", "sentence2": "Al-Riqqa East", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00292", "sentence1": "الرقه", "sentence2": "Al-Riqqa West", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00293", "sentence1": "الرقه", "sentence2": "Ash Shāriqah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00294", "sentence1": "الرقه", "sentence2": "Shaja", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00295", "sentence1": "الرقه", "sentence2": "Shargah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00296", "sentence1": "الرقه", "sentence2": "Sharjah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00297", "sentence1": "الرقه", "sentence2": "Shārijah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00298", "sentence1": "الرقه شرق", "sentence2": "AL RIGGA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00299", "sentence1": "الرقه شرق", "sentence2": "Al Rega", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00300", "sentence1": "الرقه شرق", "sentence2": "Al-Riqqa East", "label": 1, "kind": "same_place"}
+{"id": "p00301", "sentence1": "الرقه شرق", "sentence2": "Al-Riqqa West", "label": 0, "kind": "nearest_english"}
+{"id": "p00302", "sentence1": "الرقه غرب", "sentence2": "Al-Mustashfa West", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00303", "sentence1": "الرقه غرب", "sentence2": "Al-Riqqa East", "label": 0, "kind": "nearest_english"}
+{"id": "p00304", "sentence1": "الرقه غرب", "sentence2": "Al-Riqqa West", "label": 1, "kind": "same_place"}
+{"id": "p00305", "sentence1": "الرميلة 1", "sentence2": "Rumaila 1", "label": 1, "kind": "same_place"}
+{"id": "p00306", "sentence1": "الرميلة 1", "sentence2": "Rumaila 2", "label": 0, "kind": "nearest_english"}
+{"id": "p00307", "sentence1": "الرميلة 1", "sentence2": "Rumaila 3", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00308", "sentence1": "الرميلة 2", "sentence2": "Rumaila 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00309", "sentence1": "الرميلة 2", "sentence2": "Rumaila 2", "label": 1, "kind": "same_place"}
+{"id": "p00310", "sentence1": "الرميلة 2", "sentence2": "Tallah 2", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00311", "sentence1": "الرميلة 3", "sentence2": "Rumaila 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00312", "sentence1": "الرميلة 3", "sentence2": "Rumaila 3", "label": 1, "kind": "same_place"}
+{"id": "p00313", "sentence1": "الروضة 1", "sentence2": "Rawdha 1", "label": 1, "kind": "same_place"}
+{"id": "p00314", "sentence1": "الروضة 1", "sentence2": "Rawdha 2", "label": 0, "kind": "nearest_english"}
+{"id": "p00315", "sentence1": "الروضة 1", "sentence2": "Rawdha 3", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00316", "sentence1": "الروضة 2", "sentence2": "Rawdha 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00317", "sentence1": "الروضة 2", "sentence2": "Rawdha 2", "label": 1, "kind": "same_place"}
+{"id": "p00318", "sentence1": "الروضة 3", "sentence2": "Rawdha 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00319", "sentence1": "الروضة 3", "sentence2": "Rawdha 3", "label": 1, "kind": "same_place"}
+{"id": "p00320", "sentence1": "الروله", "sentence2": "Al Ras", "label": 0, "kind": "nearest_english"}
+{"id": "p00321", "sentence1": "الروله", "sentence2": "Al-Raulah", "label": 1, "kind": "same_place"}
+{"id": "p00322", "sentence1": "الروية الأولى", "sentence2": "AL HEBIAH FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00323", "sentence1": "الروية الأولى", "sentence2": "AL ROWAIYAH FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00324", "sentence1": "الروية الأولى", "sentence2": "Al Rowaiyah Third", "label": 0, "kind": "nearest_english"}
+{"id": "p00325", "sentence1": "الروية الثانية", "sentence2": "AL ROWAIYAH SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00326", "sentence1": "الروية الثانية", "sentence2": "AL ROWAIYAH THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00327", "sentence1": "الروية الثانية", "sentence2": "Al Rowaiyah First", "label": 0, "kind": "nearest_english"}
+{"id": "p00328", "sentence1": "الرويس", "sentence2": "Al Ruwayyah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00329", "sentence1": "الرويس", "sentence2": "Ar Ruways", "label": 1, "kind": "same_place"}
+{"id": "p00330", "sentence1": "الرويس", "sentence2": "Ar Ruwways", "label": 1, "kind": "same_place"}
+{"id": "p00331", "sentence1": "الرويس", "sentence2": "Ar Ru’ays", "label": 1, "kind": "same_place"}
+{"id": "p00332", "sentence1": "الرويس", "sentence2": "Ruwais", "label": 1, "kind": "same_place"}
+{"id": "p00333", "sentence1": "الرويس", "sentence2": "Ruweis", "label": 1, "kind": "same_place"}
+{"id": "p00334", "sentence1": "الرويه", "sentence2": "AL DAGHAYA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00335", "sentence1": "الرويه", "sentence2": "AL ROWAIYAH FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00336", "sentence1": "الرويه", "sentence2": "Al Dhagaya", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00337", "sentence1": "الرويه", "sentence2": "Al Ruwayyah", "label": 1, "kind": "same_place"}
+{"id": "p00338", "sentence1": "الرويه", "sentence2": "Al-Raulah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00339", "sentence1": "الرويه", "sentence2": "Al-Safiyyah", "label": 0, "kind": "nearest_english"}
+{"id": "p00340", "sentence1": "الرويه", "sentence2": "Ar Ruways", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00341", "sentence1": "الرويه", "sentence2": "Ar Ruwways", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00342", "sentence1": "الرويه", "sentence2": "Ar Ru’ays", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00343", "sentence1": "الرويه", "sentence2": "Ruwais", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00344", "sentence1": "الرويه", "sentence2": "Ruweis", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00345", "sentence1": "الرويه الأولى", "sentence2": "AL ROWAIYAH FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00346", "sentence1": "الرويه الأولى", "sentence2": "Al Rowaiyah Third", "label": 0, "kind": "nearest_english"}
+{"id": "p00347", "sentence1": "الرويه الثالثة", "sentence2": "AL ROWAIYAH THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00348", "sentence1": "الرويه الثالثة", "sentence2": "Al Rowaiyah First", "label": 0, "kind": "nearest_english"}
+{"id": "p00349", "sentence1": "الرويه الثالثه", "sentence2": "AL ROWAIYAH SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00350", "sentence1": "الرويه الثالثه", "sentence2": "AL ROWAIYAH THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00351", "sentence1": "الرويه الثالثه", "sentence2": "Al Rowaiyah First", "label": 0, "kind": "nearest_english"}
+{"id": "p00352", "sentence1": "الرويه الثانية", "sentence2": "AL ROWAIYAH SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00353", "sentence1": "الرويه الثانية", "sentence2": "Al Rowaiyah First", "label": 0, "kind": "nearest_english"}
+{"id": "p00354", "sentence1": "الزاهية", "sentence2": "Bahya", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00355", "sentence1": "الزاهية", "sentence2": "Zahya", "label": 1, "kind": "same_place"}
+{"id": "p00356", "sentence1": "الزاهية", "sentence2": "Zahya 2", "label": 0, "kind": "nearest_english"}
+{"id": "p00357", "sentence1": "الزاهية 2", "sentence2": "Zahya", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00358", "sentence1": "الزاهية 2", "sentence2": "Zahya 2", "label": 1, "kind": "same_place"}
+{"id": "p00359", "sentence1": "الزرعونيه", "sentence2": "Al Zaroob", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00360", "sentence1": "الزرعونيه", "sentence2": "Al-Zarouniyyah", "label": 1, "kind": "same_place"}
+{"id": "p00361", "sentence1": "الزروب", "sentence2": "Al Zaroob", "label": 1, "kind": "same_place"}
+{"id": "p00362", "sentence1": "الزروب", "sentence2": "Al-Zarouniyyah", "label": 0, "kind": "nearest_english"}
+{"id": "p00363", "sentence1": "الزروب", "sentence2": "Zorah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00364", "sentence1": "الزورا", "sentence2": "Jumeirah", "label": 0, "kind": "nearest_english"}
+{"id": "p00365", "sentence1": "الزورا", "sentence2": "Zorah", "label": 1, "kind": "same_place"}
+{"id": "p00366", "sentence1": "الزوراء", "sentence2": "Jumeirah", "label": 0, "kind": "nearest_english"}
+{"id": "p00367", "sentence1": "الزوراء", "sentence2": "Zorah", "label": 1, "kind": "same_place"}
+{"id": "p00368", "sentence1": "السبخة", "sentence2": "AL SABKHA", "label": 1, "kind": "same_place"}
+{"id": "p00369", "sentence1": "السبخة", "sentence2": "Al Safaa", "label": 0, "kind": "nearest_english"}
+{"id": "p00370", "sentence1": "السبخه", "sentence2": "AL SABKHA", "label": 1, "kind": "same_place"}
+{"id": "p00371", "sentence1": "السبخه", "sentence2": "Al Safaa", "label": 0, "kind": "nearest_english"}
+{"id": "p00372", "sentence1": "السطوة", "sentence2": "AL SATWA", "label": 1, "kind": "same_place"}
+{"id": "p00373", "sentence1": "السطوة", "sentence2": "Al Safaa", "label": 0, "kind": "nearest_english"}
+{"id": "p00374", "sentence1": "السطوه", "sentence2": "AL SATWA", "label": 1, "kind": "same_place"}
+{"id": "p00375", "sentence1": "السطوه", "sentence2": "Al Safaa", "label": 0, "kind": "nearest_english"}
+{"id": "p00376", "sentence1": "السلع", "sentence2": "AL SABKHA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00377", "sentence1": "السلع", "sentence2": "AL SATWA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00378", "sentence1": "السلع", "sentence2": "Al Ras", "label": 0, "kind": "nearest_english"}
+{"id": "p00379", "sentence1": "السلع", "sentence2": "Al Sil‘", "label": 1, "kind": "same_place"}
+{"id": "p00380", "sentence1": "السلع", "sentence2": "As Sila‘", "label": 1, "kind": "same_place"}
+{"id": "p00381", "sentence1": "السلع", "sentence2": "As Sil‘", "label": 1, "kind": "same_place"}
+{"id": "p00382", "sentence1": "السلع", "sentence2": "Sila", "label": 1, "kind": "same_place"}
+{"id": "p00383", "sentence1": "السوق الكبير", "sentence2": "AL SOUQ AL KABEER", "label": 1, "kind": "same_place"}
+{"id": "p00384", "sentence1": "السوق الكبير", "sentence2": "Al Suq Al Kabeer", "label": 1, "kind": "same_place"}
+{"id": "p00385", "sentence1": "السوق الكبير", "sentence2": "Al-Souq Al Kabeer (Deira)", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00386", "sentence1": "السوق الكبير - ديرة", "sentence2": "AL SOUQ AL KABEER", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00387", "sentence1": "السوق الكبير - ديرة", "sentence2": "Al Suq Al Kabeer", "label": 0, "kind": "nearest_english"}
+{"id": "p00388", "sentence1": "السوق الكبير - ديرة", "sentence2": "Al-Souq Al Kabeer (Deira)", "label": 1, "kind": "same_place"}
+{"id": "p00389", "sentence1": "الشارقة", "sentence2": "Ash Shāriqah", "label": 1, "kind": "same_place"}
+{"id": "p00390", "sentence1": "الشارقة", "sentence2": "Shaja", "label": 1, "kind": "same_place"}
+{"id": "p00391", "sentence1": "الشارقة", "sentence2": "Shandagha", "label": 0, "kind": "nearest_english"}
+{"id": "p00392", "sentence1": "الشارقة", "sentence2": "Shargah", "label": 1, "kind": "same_place"}
+{"id": "p00393", "sentence1": "الشارقة", "sentence2": "Sharjah", "label": 1, "kind": "same_place"}
+{"id": "p00394", "sentence1": "الشارقة", "sentence2": "Shārijah", "label": 1, "kind": "same_place"}
+{"id": "p00395", "sentence1": "الشمال", "sentence2": "Al Safaa", "label": 0, "kind": "nearest_english"}
+{"id": "p00396", "sentence1": "الشمال", "sentence2": "Al-Shumaal", "label": 1, "kind": "same_place"}
+{"id": "p00397", "sentence1": "الشندغة", "sentence2": "AL SHINDAGHA", "label": 1, "kind": "same_place"}
+{"id": "p00398", "sentence1": "الشندغة", "sentence2": "Shandagha", "label": 1, "kind": "same_place"}
+{"id": "p00399", "sentence1": "الشندغة", "sentence2": "Shandagha East", "label": 0, "kind": "nearest_english"}
+{"id": "p00400", "sentence1": "الشندغه", "sentence2": "AL SHINDAGHA", "label": 1, "kind": "same_place"}
+{"id": "p00401", "sentence1": "الشندغه", "sentence2": "Shandagha", "label": 1, "kind": "same_place"}
+{"id": "p00402", "sentence1": "الشندغه", "sentence2": "Shandagha East", "label": 0, "kind": "nearest_english"}
+{"id": "p00403", "sentence1": "الشندغه", "sentence2": "Shandagha West", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00404", "sentence1": "الشندغه شرق", "sentence2": "AL SHINDAGHA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00405", "sentence1": "الشندغه شرق", "sentence2": "Shandagha", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00406", "sentence1": "الشندغه شرق", "sentence2": "Shandagha East", "label": 1, "kind": "same_place"}
+{"id": "p00407", "sentence1": "الشندغه غرب", "sentence2": "Shandagha", "label": 0, "kind": "nearest_english"}
+{"id": "p00408", "sentence1": "الشندغه غرب", "sentence2": "Shandagha West", "label": 1, "kind": "same_place"}
+{"id": "p00409", "sentence1": "الصفا", "sentence2": "Al Safaa", "label": 1, "kind": "same_place"}
+{"id": "p00410", "sentence1": "الصفا", "sentence2": "Al-Safiyyah", "label": 0, "kind": "nearest_english"}
+{"id": "p00411", "sentence1": "الصفا الأولى", "sentence2": "AL SAFA FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00412", "sentence1": "الصفا الأولى", "sentence2": "Al Saffa First", "label": 1, "kind": "same_place"}
+{"id": "p00413", "sentence1": "الصفا الأولى", "sentence2": "Al Safouh First", "label": 0, "kind": "nearest_english"}
+{"id": "p00414", "sentence1": "الصفا الاولى", "sentence2": "AL SAFA FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00415", "sentence1": "الصفا الاولى", "sentence2": "AL SAFOUH FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00416", "sentence1": "الصفا الاولى", "sentence2": "Al Safaa", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00417", "sentence1": "الصفا الاولى", "sentence2": "Al Saffa First", "label": 1, "kind": "same_place"}
+{"id": "p00418", "sentence1": "الصفا الاولى", "sentence2": "Al Safouh First", "label": 0, "kind": "nearest_english"}
+{"id": "p00419", "sentence1": "الصفا الثانية", "sentence2": "AL SAFA SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00420", "sentence1": "الصفا الثانية", "sentence2": "Al Saffa Second", "label": 1, "kind": "same_place"}
+{"id": "p00421", "sentence1": "الصفا الثانية", "sentence2": "Al Safouh Second", "label": 0, "kind": "nearest_english"}
+{"id": "p00422", "sentence1": "الصفا الثانيه", "sentence2": "AL SAFA SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00423", "sentence1": "الصفا الثانيه", "sentence2": "AL SAFOUH SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00424", "sentence1": "الصفا الثانيه", "sentence2": "Al Saffa Second", "label": 1, "kind": "same_place"}
+{"id": "p00425", "sentence1": "الصفا الثانيه", "sentence2": "Al Safouh Second", "label": 0, "kind": "nearest_english"}
+{"id": "p00426", "sentence1": "الصفوح الأولى", "sentence2": "AL SAFOUH FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00427", "sentence1": "الصفوح الأولى", "sentence2": "Al Saffa First", "label": 0, "kind": "nearest_english"}
+{"id": "p00428", "sentence1": "الصفوح الاولى", "sentence2": "AL SAFA FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00429", "sentence1": "الصفوح الاولى", "sentence2": "AL SAFOUH FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00430", "sentence1": "الصفوح الاولى", "sentence2": "Al Saffa First", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00431", "sentence1": "الصفوح الثانية", "sentence2": "AL SAFOUH SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00432", "sentence1": "الصفوح الثانية", "sentence2": "Al Saffa Second", "label": 0, "kind": "nearest_english"}
+{"id": "p00433", "sentence1": "الصفوح الثانيه", "sentence2": "AL SAFA SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00434", "sentence1": "الصفوح الثانيه", "sentence2": "AL SAFOUH SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00435", "sentence1": "الصفوح الثانيه", "sentence2": "Al Saffa Second", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00436", "sentence1": "الصفيا", "sentence2": "Al-Safiyyah", "label": 0, "kind": "nearest_english"}
+{"id": "p00437", "sentence1": "الصفيا", "sentence2": "Safia", "label": 1, "kind": "same_place"}
+{"id": "p00438", "sentence1": "الصفيه", "sentence2": "Al Sanaiyya", "label": 0, "kind": "nearest_english"}
+{"id": "p00439", "sentence1": "الصفيه", "sentence2": "Al-Safiyyah", "label": 1, "kind": "same_place"}
+{"id": "p00440", "sentence1": "الصفيه", "sentence2": "Safia", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00441", "sentence1": "الصناعيه", "sentence2": "Al Sanaiyya", "label": 1, "kind": "same_place"}
+{"id": "p00442", "sentence1": "الصناعيه", "sentence2": "Al-Safiyyah", "label": 0, "kind": "nearest_english"}
+{"id": "p00443", "sentence1": "الضاحيه الجديده", "sentence2": "Al-Dzahiyyah Al-Jadeedah", "label": 1, "kind": "same_place"}
+{"id": "p00444", "sentence1": "الضاحيه الجديده", "sentence2": "Al-Murar Jadeed", "label": 0, "kind": "nearest_english"}
+{"id": "p00445", "sentence1": "الضغاية", "sentence2": "AL DAGHAYA", "label": 1, "kind": "same_place"}
+{"id": "p00446", "sentence1": "الضغاية", "sentence2": "Al Dhagaya", "label": 1, "kind": "same_place"}
+{"id": "p00447", "sentence1": "الضغاية", "sentence2": "Al Faga'A", "label": 0, "kind": "nearest_english"}
+{"id": "p00448", "sentence1": "الضغايه", "sentence2": "AL DAGHAYA", "label": 1, "kind": "same_place"}
+{"id": "p00449", "sentence1": "الضغايه", "sentence2": "Al Dhagaya", "label": 1, "kind": "same_place"}
+{"id": "p00450", "sentence1": "الضغايه", "sentence2": "Al Faga'A", "label": 0, "kind": "nearest_english"}
+{"id": "p00451", "sentence1": "الطوار", "sentence2": "AL TTAY", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00452", "sentence1": "الطوار", "sentence2": "AL TWAR FIFTH", "label": 0, "kind": "nearest_english"}
+{"id": "p00453", "sentence1": "الطوار", "sentence2": "AL TWAR FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00454", "sentence1": "الطوار", "sentence2": "AL TWAR FOURTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00455", "sentence1": "الطوار", "sentence2": "Al-Tawar", "label": 1, "kind": "same_place"}
+{"id": "p00456", "sentence1": "الطوار الأولى", "sentence2": "AL TWAR FIFTH", "label": 0, "kind": "nearest_english"}
+{"id": "p00457", "sentence1": "الطوار الأولى", "sentence2": "AL TWAR FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00458", "sentence1": "الطوار الاولى", "sentence2": "AL TWAR FIFTH", "label": 0, "kind": "nearest_english"}
+{"id": "p00459", "sentence1": "الطوار الاولى", "sentence2": "AL TWAR FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00460", "sentence1": "الطوار الاولى", "sentence2": "Al-Tawar", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00461", "sentence1": "الطوار الثالثة", "sentence2": "AL TWAR THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00462", "sentence1": "الطوار الثالثة", "sentence2": "Al Mizhar Third", "label": 0, "kind": "nearest_english"}
+{"id": "p00463", "sentence1": "الطوار الثالثه", "sentence2": "AL TWAR SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00464", "sentence1": "الطوار الثالثه", "sentence2": "AL TWAR THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00465", "sentence1": "الطوار الثالثه", "sentence2": "Al Mizhar Third", "label": 0, "kind": "nearest_english"}
+{"id": "p00466", "sentence1": "الطوار الثانية", "sentence2": "AL TWAR SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00467", "sentence1": "الطوار الثانية", "sentence2": "Al Mizhar Second", "label": 0, "kind": "nearest_english"}
+{"id": "p00468", "sentence1": "الطوار الثانيه", "sentence2": "AL TWAR SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00469", "sentence1": "الطوار الثانيه", "sentence2": "AL TWAR THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00470", "sentence1": "الطوار الثانيه", "sentence2": "Al Mizhar Second", "label": 0, "kind": "nearest_english"}
+{"id": "p00471", "sentence1": "الطوار الخامسة", "sentence2": "AL TWAR FIFTH", "label": 1, "kind": "same_place"}
+{"id": "p00472", "sentence1": "الطوار الخامسة", "sentence2": "Al Twar First", "label": 0, "kind": "nearest_english"}
+{"id": "p00473", "sentence1": "الطوار الرابعة", "sentence2": "AL TWAR FIFTH", "label": 0, "kind": "nearest_english"}
+{"id": "p00474", "sentence1": "الطوار الرابعة", "sentence2": "AL TWAR FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p00475", "sentence1": "الطي", "sentence2": "AL TTAY", "label": 1, "kind": "same_place"}
+{"id": "p00476", "sentence1": "الطي", "sentence2": "Al-Tawar", "label": 0, "kind": "nearest_english"}
+{"id": "p00477", "sentence1": "العالية", "sentence2": "AL JAFILIYA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00478", "sentence1": "العالية", "sentence2": "Aalia", "label": 1, "kind": "same_place"}
+{"id": "p00479", "sentence1": "العالية", "sentence2": "Aamra", "label": 0, "kind": "nearest_english"}
+{"id": "p00480", "sentence1": "العالية", "sentence2": "Al Jafliya", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00481", "sentence1": "العامرة", "sentence2": "Aalia", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00482", "sentence1": "العامرة", "sentence2": "Aamra", "label": 1, "kind": "same_place"}
+{"id": "p00483", "sentence1": "العذبة", "sentence2": "AL ATHBAH", "label": 1, "kind": "same_place"}
+{"id": "p00484", "sentence1": "العذبة", "sentence2": "AL HUDAIBA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00485", "sentence1": "العذبة", "sentence2": "Al Hathmah", "label": 0, "kind": "nearest_english"}
+{"id": "p00486", "sentence1": "العسبق", "sentence2": "Al Asbaq", "label": 1, "kind": "same_place"}
+{"id": "p00487", "sentence1": "العسبق", "sentence2": "Al-Aweer", "label": 0, "kind": "nearest_english"}
+{"id": "p00488", "sentence1": "العشوش", "sentence2": "AL O'SHOOSH", "label": 1, "kind": "same_place"}
+{"id": "p00489", "sentence1": "العشوش", "sentence2": "Al Oshoosh", "label": 1, "kind": "same_place"}
+{"id": "p00490", "sentence1": "العشوش", "sentence2": "Al Wohoosh", "label": 0, "kind": "nearest_english"}
+{"id": "p00491", "sentence1": "العوير", "sentence2": "AL AWEER FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00492", "sentence1": "العوير", "sentence2": "AL AWEER SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00493", "sentence1": "العوير", "sentence2": "AL AWIR FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00494", "sentence1": "العوير", "sentence2": "AL AWIR SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00495", "sentence1": "العوير", "sentence2": "Al Aweer First", "label": 0, "kind": "nearest_english"}
+{"id": "p00496", "sentence1": "العوير", "sentence2": "Al-Aweer", "label": 1, "kind": "same_place"}
+{"id": "p00497", "sentence1": "العوير", "sentence2": "Tareeq Al Aweer", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00498", "sentence1": "العوير الأولى", "sentence2": "AL AWEER FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00499", "sentence1": "العوير الأولى", "sentence2": "AL AWIR FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00500", "sentence1": "العوير الأولى", "sentence2": "Al-Aweer", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00501", "sentence1": "العوير الثانية", "sentence2": "AL AWEER SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00502", "sentence1": "العوير الثانية", "sentence2": "AL AWIR SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00503", "sentence1": "العوير الثانية", "sentence2": "Al-Aweer", "label": 0, "kind": "nearest_english"}
+{"id": "p00504", "sentence1": "العوير الثانية", "sentence2": "UMM HURAIR SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00505", "sentence1": "العوير الثانية", "sentence2": "Um Hurair Second", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00506", "sentence1": "العياص", "sentence2": "ALEYAS", "label": 1, "kind": "same_place"}
+{"id": "p00507", "sentence1": "العياص", "sentence2": "Al Ain", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00508", "sentence1": "العياص", "sentence2": "Al Eyas", "label": 1, "kind": "same_place"}
+{"id": "p00509", "sentence1": "العياص", "sentence2": "Al Ras", "label": 0, "kind": "nearest_english"}
+{"id": "p00510", "sentence1": "العياص", "sentence2": "Al ‘Ayn", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00511", "sentence1": "العياص", "sentence2": "El Ain", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00512", "sentence1": "العياص", "sentence2": "‘Ain", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00513", "sentence1": "العين", "sentence2": "AL ATHBAH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00514", "sentence1": "العين", "sentence2": "AL O'SHOOSH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00515", "sentence1": "العين", "sentence2": "ALEYAS", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00516", "sentence1": "العين", "sentence2": "Al Ain", "label": 1, "kind": "same_place"}
+{"id": "p00517", "sentence1": "العين", "sentence2": "Al Asbaq", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00518", "sentence1": "العين", "sentence2": "Al Eyas", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00519", "sentence1": "العين", "sentence2": "Al Oshoosh", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00520", "sentence1": "العين", "sentence2": "Al Ras", "label": 0, "kind": "nearest_english"}
+{"id": "p00521", "sentence1": "العين", "sentence2": "Al ‘Ayn", "label": 1, "kind": "same_place"}
+{"id": "p00522", "sentence1": "العين", "sentence2": "El Ain", "label": 1, "kind": "same_place"}
+{"id": "p00523", "sentence1": "العين", "sentence2": "Yasmeen", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00524", "sentence1": "العين", "sentence2": "‘Ain", "label": 1, "kind": "same_place"}
+{"id": "p00525", "sentence1": "الفجيرة", "sentence2": "Al Fujayrah", "label": 1, "kind": "same_place"}
+{"id": "p00526", "sentence1": "الفجيرة", "sentence2": "Fujaira", "label": 1, "kind": "same_place"}
+{"id": "p00527", "sentence1": "الفجيرة", "sentence2": "Fujairah", "label": 1, "kind": "same_place"}
+{"id": "p00528", "sentence1": "الفجيرة", "sentence2": "Fujayrah", "label": 1, "kind": "same_place"}
+{"id": "p00529", "sentence1": "الفجيرة", "sentence2": "Fujeira", "label": 1, "kind": "same_place"}
+{"id": "p00530", "sentence1": "الفجيرة", "sentence2": "Jumeirah", "label": 0, "kind": "nearest_english"}
+{"id": "p00531", "sentence1": "الفقع", "sentence2": "AL FAGAA", "label": 1, "kind": "same_place"}
+{"id": "p00532", "sentence1": "الفقع", "sentence2": "AL FAGA`A", "label": 1, "kind": "same_place"}
+{"id": "p00533", "sentence1": "الفقع", "sentence2": "Al Faga'A", "label": 1, "kind": "same_place"}
+{"id": "p00534", "sentence1": "الفقع", "sentence2": "Al Fahidi", "label": 0, "kind": "nearest_english"}
+{"id": "p00535", "sentence1": "الفقع", "sentence2": "Al Fujayrah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00536", "sentence1": "الفقع", "sentence2": "Fujaira", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00537", "sentence1": "الفقع", "sentence2": "Fujairah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00538", "sentence1": "الفقع", "sentence2": "Fujayrah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00539", "sentence1": "الفقع", "sentence2": "Fujeira", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00540", "sentence1": "الفقع", "sentence2": "Tawi Alfuqa", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00541", "sentence1": "الفهيدى", "sentence2": "Al Faga'A", "label": 0, "kind": "nearest_english"}
+{"id": "p00542", "sentence1": "الفهيدى", "sentence2": "Al Fahidi", "label": 1, "kind": "same_place"}
+{"id": "p00543", "sentence1": "القرهود", "sentence2": "AL GARHOUD", "label": 1, "kind": "same_place"}
+{"id": "p00544", "sentence1": "القرهود", "sentence2": "Al Ras", "label": 0, "kind": "nearest_english"}
+{"id": "p00545", "sentence1": "القصيص", "sentence2": "AL QUSAIS", "label": 1, "kind": "same_place"}
+{"id": "p00546", "sentence1": "القصيص", "sentence2": "Al Qusais Old", "label": 0, "kind": "nearest_english"}
+{"id": "p00547", "sentence1": "القصيص الصناعية الأولى", "sentence2": "AL QUSAIS IND. FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00548", "sentence1": "القصيص الصناعية الأولى", "sentence2": "Al Qusais Industrial Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p00549", "sentence1": "القصيص الصناعية الأولى", "sentence2": "Al Qusais Industrial First", "label": 1, "kind": "same_place"}
+{"id": "p00550", "sentence1": "القصيص الصناعية الثالثة", "sentence2": "AL QUSAIS IND. THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00551", "sentence1": "القصيص الصناعية الثالثة", "sentence2": "Al Qusais Industrial Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p00552", "sentence1": "القصيص الصناعية الثالثة", "sentence2": "Al Qusais Industrial Third", "label": 1, "kind": "same_place"}
+{"id": "p00553", "sentence1": "القصيص الصناعية الثانية", "sentence2": "AL QUSAIS IND. SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00554", "sentence1": "القصيص الصناعية الثانية", "sentence2": "Al Qusais Industrial Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p00555", "sentence1": "القصيص الصناعية الثانية", "sentence2": "Al Qusais Industrial Second", "label": 1, "kind": "same_place"}
+{"id": "p00556", "sentence1": "القصيص الصناعية الخامسة", "sentence2": "AL QUSAIS IND. FIFTH", "label": 1, "kind": "same_place"}
+{"id": "p00557", "sentence1": "القصيص الصناعية الخامسة", "sentence2": "Al Qusais Industrial Fifth", "label": 1, "kind": "same_place"}
+{"id": "p00558", "sentence1": "القصيص الصناعية الخامسة", "sentence2": "Al Qusais Industrial First", "label": 0, "kind": "nearest_english"}
+{"id": "p00559", "sentence1": "القصيص الصناعية الرابعة", "sentence2": "AL QUSAIS IND. FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p00560", "sentence1": "القصيص الصناعية الرابعة", "sentence2": "Al Qusais Industrial Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p00561", "sentence1": "القصيص الصناعية الرابعة", "sentence2": "Al Qusais Industrial Fourth", "label": 1, "kind": "same_place"}
+{"id": "p00562", "sentence1": "القصيص الصناعيه الاولى", "sentence2": "AL QOUZ IND.FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00563", "sentence1": "القصيص الصناعيه الاولى", "sentence2": "AL QOUZE IND.FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00564", "sentence1": "القصيص الصناعيه الاولى", "sentence2": "AL QUOZ IND. FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00565", "sentence1": "القصيص الصناعيه الاولى", "sentence2": "AL QUSAIS IND. FIFTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00566", "sentence1": "القصيص الصناعيه الاولى", "sentence2": "AL QUSAIS IND. FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00567", "sentence1": "القصيص الصناعيه الاولى", "sentence2": "Al Goze Industrial First", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00568", "sentence1": "القصيص الصناعيه الاولى", "sentence2": "Al Qusais Industrial Fifth", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00569", "sentence1": "القصيص الصناعيه الاولى", "sentence2": "Al Qusais Industrial First", "label": 1, "kind": "same_place"}
+{"id": "p00570", "sentence1": "القصيص الصناعيه الثالثه", "sentence2": "AL QUSAIS IND. SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00571", "sentence1": "القصيص الصناعيه الثالثه", "sentence2": "AL QUSAIS IND. THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00572", "sentence1": "القصيص الصناعيه الثالثه", "sentence2": "Al Qusais Industrial Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p00573", "sentence1": "القصيص الصناعيه الثالثه", "sentence2": "Al Qusais Industrial Second", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00574", "sentence1": "القصيص الصناعيه الثالثه", "sentence2": "Al Qusais Industrial Third", "label": 1, "kind": "same_place"}
+{"id": "p00575", "sentence1": "القصيص الصناعيه الثانيه", "sentence2": "AL QUSAIS IND. SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00576", "sentence1": "القصيص الصناعيه الثانيه", "sentence2": "AL QUSAIS IND. THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00577", "sentence1": "القصيص الصناعيه الثانيه", "sentence2": "Al Qusais Industrial Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p00578", "sentence1": "القصيص الصناعيه الثانيه", "sentence2": "Al Qusais Industrial Second", "label": 1, "kind": "same_place"}
+{"id": "p00579", "sentence1": "القصيص الصناعيه الثانيه", "sentence2": "Al Qusais Industrial Third", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00580", "sentence1": "القصيص الصناعيه الخامسه", "sentence2": "AL QUSAIS IND. FIFTH", "label": 1, "kind": "same_place"}
+{"id": "p00581", "sentence1": "القصيص الصناعيه الخامسه", "sentence2": "Al Qusais Industrial Fifth", "label": 1, "kind": "same_place"}
+{"id": "p00582", "sentence1": "القصيص الصناعيه الخامسه", "sentence2": "Al Qusais Industrial First", "label": 0, "kind": "nearest_english"}
+{"id": "p00583", "sentence1": "القصيص الصناعيه الرابعه", "sentence2": "AL QOUZ IND.FOURTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00584", "sentence1": "القصيص الصناعيه الرابعه", "sentence2": "AL QOUZE IND.FOURTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00585", "sentence1": "القصيص الصناعيه الرابعه", "sentence2": "AL QUOZ IND. FOURTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00586", "sentence1": "القصيص الصناعيه الرابعه", "sentence2": "AL QUSAIS IND. FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p00587", "sentence1": "القصيص الصناعيه الرابعه", "sentence2": "Al Goze Industrial Fourth", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00588", "sentence1": "القصيص الصناعيه الرابعه", "sentence2": "Al Qusais Industrial Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p00589", "sentence1": "القصيص الصناعيه الرابعه", "sentence2": "Al Qusais Industrial Fourth", "label": 1, "kind": "same_place"}
+{"id": "p00590", "sentence1": "القصيص القديمة", "sentence2": "AL QUSAIS", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00591", "sentence1": "القصيص القديمة", "sentence2": "Al Qusais Old", "label": 1, "kind": "same_place"}
+{"id": "p00592", "sentence1": "القفاي", "sentence2": "Al Qaffay", "label": 1, "kind": "same_place"}
+{"id": "p00593", "sentence1": "القفاي", "sentence2": "Al Qaffāy", "label": 1, "kind": "same_place"}
+{"id": "p00594", "sentence1": "القفاي", "sentence2": "Al Qafāy", "label": 1, "kind": "same_place"}
+{"id": "p00595", "sentence1": "القفاي", "sentence2": "Al Raffa", "label": 0, "kind": "nearest_english"}
+{"id": "p00596", "sentence1": "القفاي", "sentence2": "Gaffai", "label": 1, "kind": "same_place"}
+{"id": "p00597", "sentence1": "القفاي", "sentence2": "Kafāi", "label": 1, "kind": "same_place"}
+{"id": "p00598", "sentence1": "القفاي", "sentence2": "Kafāy", "label": 1, "kind": "same_place"}
+{"id": "p00599", "sentence1": "القفاي", "sentence2": "Qaffai", "label": 1, "kind": "same_place"}
+{"id": "p00600", "sentence1": "القوز", "sentence2": "AL GARHOUD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00601", "sentence1": "القوز", "sentence2": "AL QUSAIS", "label": 0, "kind": "nearest_english"}
+{"id": "p00602", "sentence1": "القوز", "sentence2": "Al Qaffay", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00603", "sentence1": "القوز", "sentence2": "Al Qaffāy", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00604", "sentence1": "القوز", "sentence2": "Al Qafāy", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00605", "sentence1": "القوز", "sentence2": "Al Qoaz", "label": 1, "kind": "same_place"}
+{"id": "p00606", "sentence1": "القوز", "sentence2": "Al-Qiyadah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00607", "sentence1": "القوز", "sentence2": "Gaffai", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00608", "sentence1": "القوز", "sentence2": "Kafāi", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00609", "sentence1": "القوز", "sentence2": "Kafāy", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00610", "sentence1": "القوز", "sentence2": "Qaffai", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00611", "sentence1": "القوز الأولى", "sentence2": "AL QOUZ FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00612", "sentence1": "القوز الأولى", "sentence2": "AL QUOZ FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00613", "sentence1": "القوز الأولى", "sentence2": "Al Goze First", "label": 1, "kind": "same_place"}
+{"id": "p00614", "sentence1": "القوز الأولى", "sentence2": "Al Goze Industrial First", "label": 0, "kind": "nearest_english"}
+{"id": "p00615", "sentence1": "القوز الاولى", "sentence2": "AL QOUZ FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00616", "sentence1": "القوز الاولى", "sentence2": "AL QUOZ FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00617", "sentence1": "القوز الاولى", "sentence2": "Al Goze First", "label": 1, "kind": "same_place"}
+{"id": "p00618", "sentence1": "القوز الاولى", "sentence2": "Al Goze Industrial First", "label": 0, "kind": "nearest_english"}
+{"id": "p00619", "sentence1": "القوز الاولى", "sentence2": "Al Qoaz", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00620", "sentence1": "القوز الثالثة", "sentence2": "AL QOUZ THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00621", "sentence1": "القوز الثالثة", "sentence2": "AL QUOZ THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00622", "sentence1": "القوز الثالثة", "sentence2": "Al Goze Industrial Third", "label": 0, "kind": "nearest_english"}
+{"id": "p00623", "sentence1": "القوز الثالثة", "sentence2": "Al Goze Third", "label": 1, "kind": "same_place"}
+{"id": "p00624", "sentence1": "القوز الثالثه", "sentence2": "AL QOUZ THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00625", "sentence1": "القوز الثالثه", "sentence2": "AL QUOZ THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00626", "sentence1": "القوز الثالثه", "sentence2": "Al Goze Industrial Third", "label": 0, "kind": "nearest_english"}
+{"id": "p00627", "sentence1": "القوز الثالثه", "sentence2": "Al Goze Third", "label": 1, "kind": "same_place"}
+{"id": "p00628", "sentence1": "القوز الرابعة", "sentence2": "AL QOUZ FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p00629", "sentence1": "القوز الرابعة", "sentence2": "AL QUOZ FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p00630", "sentence1": "القوز الرابعة", "sentence2": "Al Goze Fourth", "label": 1, "kind": "same_place"}
+{"id": "p00631", "sentence1": "القوز الرابعة", "sentence2": "Al Goze Industrial Fourth", "label": 0, "kind": "nearest_english"}
+{"id": "p00632", "sentence1": "القوز الرابعه", "sentence2": "AL QOUZ FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p00633", "sentence1": "القوز الرابعه", "sentence2": "AL QUOZ FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p00634", "sentence1": "القوز الرابعه", "sentence2": "Al Goze Fourth", "label": 1, "kind": "same_place"}
+{"id": "p00635", "sentence1": "القوز الرابعه", "sentence2": "Al Goze Industrial Fourth", "label": 0, "kind": "nearest_english"}
+{"id": "p00636", "sentence1": "القوز الرابعه", "sentence2": "Emirates Hills Fourth", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00637", "sentence1": "القوز الصناعية الأولى", "sentence2": "AL QOUZ IND.FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00638", "sentence1": "القوز الصناعية الأولى", "sentence2": "AL QOUZE IND.FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00639", "sentence1": "القوز الصناعية الأولى", "sentence2": "AL QUOZ IND. FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00640", "sentence1": "القوز الصناعية الأولى", "sentence2": "Al Goze Industrial First", "label": 1, "kind": "same_place"}
+{"id": "p00641", "sentence1": "القوز الصناعية الأولى", "sentence2": "Al Goze Industrial Fourth", "label": 0, "kind": "nearest_english"}
+{"id": "p00642", "sentence1": "القوز الصناعية الثالثة", "sentence2": "AL QOUZ IND.THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00643", "sentence1": "القوز الصناعية الثالثة", "sentence2": "AL QOUZE IND.THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00644", "sentence1": "القوز الصناعية الثالثة", "sentence2": "AL QUOZ IND. THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00645", "sentence1": "القوز الصناعية الثالثة", "sentence2": "Al Goze Industrial First", "label": 0, "kind": "nearest_english"}
+{"id": "p00646", "sentence1": "القوز الصناعية الثالثة", "sentence2": "Al Goze Industrial Third", "label": 1, "kind": "same_place"}
+{"id": "p00647", "sentence1": "القوز الصناعية الثانية", "sentence2": "AL QOUZ IND.SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00648", "sentence1": "القوز الصناعية الثانية", "sentence2": "AL QOUZE IND.SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00649", "sentence1": "القوز الصناعية الثانية", "sentence2": "AL QUOZ IND. SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00650", "sentence1": "القوز الصناعية الثانية", "sentence2": "Al Goze Industrial First", "label": 0, "kind": "nearest_english"}
+{"id": "p00651", "sentence1": "القوز الصناعية الثانية", "sentence2": "Al Goze Industrial Second", "label": 1, "kind": "same_place"}
+{"id": "p00652", "sentence1": "القوز الصناعية الرابعة", "sentence2": "AL QOUZ IND.FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p00653", "sentence1": "القوز الصناعية الرابعة", "sentence2": "AL QOUZE IND.FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p00654", "sentence1": "القوز الصناعية الرابعة", "sentence2": "AL QUOZ IND. FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p00655", "sentence1": "القوز الصناعية الرابعة", "sentence2": "Al Goze Industrial First", "label": 0, "kind": "nearest_english"}
+{"id": "p00656", "sentence1": "القوز الصناعية الرابعة", "sentence2": "Al Goze Industrial Fourth", "label": 1, "kind": "same_place"}
+{"id": "p00657", "sentence1": "القوز الصناعيه الاولى", "sentence2": "AL QOUZ FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00658", "sentence1": "القوز الصناعيه الاولى", "sentence2": "AL QOUZ IND.FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00659", "sentence1": "القوز الصناعيه الاولى", "sentence2": "AL QOUZE IND.FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00660", "sentence1": "القوز الصناعيه الاولى", "sentence2": "AL QUOZ FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00661", "sentence1": "القوز الصناعيه الاولى", "sentence2": "AL QUOZ IND. FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00662", "sentence1": "القوز الصناعيه الاولى", "sentence2": "AL QUSAIS IND. FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00663", "sentence1": "القوز الصناعيه الاولى", "sentence2": "Al Goze First", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00664", "sentence1": "القوز الصناعيه الاولى", "sentence2": "Al Goze Industrial First", "label": 1, "kind": "same_place"}
+{"id": "p00665", "sentence1": "القوز الصناعيه الاولى", "sentence2": "Al Goze Industrial Fourth", "label": 0, "kind": "nearest_english"}
+{"id": "p00666", "sentence1": "القوز الصناعيه الاولى", "sentence2": "Al Qusais Industrial First", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00667", "sentence1": "القوز الصناعيه الثالثه", "sentence2": "AL QOUZ IND.SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00668", "sentence1": "القوز الصناعيه الثالثه", "sentence2": "AL QOUZ IND.THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00669", "sentence1": "القوز الصناعيه الثالثه", "sentence2": "AL QOUZ THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00670", "sentence1": "القوز الصناعيه الثالثه", "sentence2": "AL QOUZE IND.SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00671", "sentence1": "القوز الصناعيه الثالثه", "sentence2": "AL QOUZE IND.THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00672", "sentence1": "القوز الصناعيه الثالثه", "sentence2": "AL QUOZ IND. SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00673", "sentence1": "القوز الصناعيه الثالثه", "sentence2": "AL QUOZ IND. THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00674", "sentence1": "القوز الصناعيه الثالثه", "sentence2": "AL QUOZ THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00675", "sentence1": "القوز الصناعيه الثالثه", "sentence2": "Al Goze Industrial First", "label": 0, "kind": "nearest_english"}
+{"id": "p00676", "sentence1": "القوز الصناعيه الثالثه", "sentence2": "Al Goze Industrial Second", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00677", "sentence1": "القوز الصناعيه الثالثه", "sentence2": "Al Goze Industrial Third", "label": 1, "kind": "same_place"}
+{"id": "p00678", "sentence1": "القوز الصناعيه الثالثه", "sentence2": "Al Goze Third", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00679", "sentence1": "القوز الصناعيه الثانيه", "sentence2": "AL QOUZ IND.SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00680", "sentence1": "القوز الصناعيه الثانيه", "sentence2": "AL QOUZ IND.THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00681", "sentence1": "القوز الصناعيه الثانيه", "sentence2": "AL QOUZE IND.SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00682", "sentence1": "القوز الصناعيه الثانيه", "sentence2": "AL QOUZE IND.THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00683", "sentence1": "القوز الصناعيه الثانيه", "sentence2": "AL QUOZ IND. SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00684", "sentence1": "القوز الصناعيه الثانيه", "sentence2": "AL QUOZ IND. THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00685", "sentence1": "القوز الصناعيه الثانيه", "sentence2": "Al Goze Industrial First", "label": 0, "kind": "nearest_english"}
+{"id": "p00686", "sentence1": "القوز الصناعيه الثانيه", "sentence2": "Al Goze Industrial Second", "label": 1, "kind": "same_place"}
+{"id": "p00687", "sentence1": "القوز الصناعيه الثانيه", "sentence2": "Al Goze Industrial Third", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00688", "sentence1": "القوز الصناعيه الرابعه", "sentence2": "AL QOUZ FOURTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00689", "sentence1": "القوز الصناعيه الرابعه", "sentence2": "AL QOUZ IND.FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p00690", "sentence1": "القوز الصناعيه الرابعه", "sentence2": "AL QOUZE IND.FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p00691", "sentence1": "القوز الصناعيه الرابعه", "sentence2": "AL QUOZ FOURTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00692", "sentence1": "القوز الصناعيه الرابعه", "sentence2": "AL QUOZ IND. FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p00693", "sentence1": "القوز الصناعيه الرابعه", "sentence2": "AL QUSAIS IND. FOURTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00694", "sentence1": "القوز الصناعيه الرابعه", "sentence2": "Al Goze Fourth", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00695", "sentence1": "القوز الصناعيه الرابعه", "sentence2": "Al Goze Industrial First", "label": 0, "kind": "nearest_english"}
+{"id": "p00696", "sentence1": "القوز الصناعيه الرابعه", "sentence2": "Al Goze Industrial Fourth", "label": 1, "kind": "same_place"}
+{"id": "p00697", "sentence1": "القوز الصناعيه الرابعه", "sentence2": "Al Qusais Industrial Fourth", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00698", "sentence1": "القياده", "sentence2": "Al-Nahdah", "label": 0, "kind": "nearest_english"}
+{"id": "p00699", "sentence1": "القياده", "sentence2": "Al-Qiyadah", "label": 1, "kind": "same_place"}
+{"id": "p00700", "sentence1": "الكرامة", "sentence2": "AL KARAMA", "label": 1, "kind": "same_place"}
+{"id": "p00701", "sentence1": "الكرامة", "sentence2": "Al Kifaf", "label": 0, "kind": "nearest_english"}
+{"id": "p00702", "sentence1": "الكرامه", "sentence2": "AL KARAMA", "label": 1, "kind": "same_place"}
+{"id": "p00703", "sentence1": "الكرامه", "sentence2": "Al Kifaf", "label": 0, "kind": "nearest_english"}
+{"id": "p00704", "sentence1": "الكفاف", "sentence2": "AL JADAF", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00705", "sentence1": "الكفاف", "sentence2": "AL KIFAF", "label": 1, "kind": "same_place"}
+{"id": "p00706", "sentence1": "الكفاف", "sentence2": "Al Jadaf", "label": 0, "kind": "nearest_english"}
+{"id": "p00707", "sentence1": "الكورنيش", "sentence2": "AL CORNICHE", "label": 1, "kind": "same_place"}
+{"id": "p00708", "sentence1": "الكورنيش", "sentence2": "Al-Cornich", "label": 1, "kind": "same_place"}
+{"id": "p00709", "sentence1": "الكورنيش", "sentence2": "CORNICHE DEIRA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00710", "sentence1": "الكورنيش", "sentence2": "Cornich Deira", "label": 0, "kind": "nearest_english"}
+{"id": "p00711", "sentence1": "اللسيلى", "sentence2": "AL LESAILY", "label": 1, "kind": "same_place"}
+{"id": "p00712", "sentence1": "اللسيلى", "sentence2": "AL QUSAIS", "label": 0, "kind": "nearest_english"}
+{"id": "p00713", "sentence1": "اللسيلى", "sentence2": "Al Lusaily", "label": 1, "kind": "same_place"}
+{"id": "p00714", "sentence1": "اللسيلى", "sentence2": "EL LESAILIY", "label": 1, "kind": "same_place"}
+{"id": "p00715", "sentence1": "الليان 1", "sentence2": "AL LAYAN 1", "label": 1, "kind": "same_place"}
+{"id": "p00716", "sentence1": "الليان 1", "sentence2": "Al Layan 2", "label": 0, "kind": "nearest_english"}
+{"id": "p00717", "sentence1": "الليان 1", "sentence2": "Al Layan1", "label": 1, "kind": "same_place"}
+{"id": "p00718", "sentence1": "الليان 2", "sentence2": "AL LAYAN 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00719", "sentence1": "الليان 2", "sentence2": "AL LAYAN 2", "label": 1, "kind": "same_place"}
+{"id": "p00720", "sentence1": "الليان 2", "sentence2": "Al Layan1", "label": 0, "kind": "nearest_english"}
+{"id": "p00721", "sentence1": "الليان1", "sentence2": "AL LAYAN 1", "label": 1, "kind": "same_place"}
+{"id": "p00722", "sentence1": "الليان1", "sentence2": "AL LAYAN 2", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00723", "sentence1": "الليان1", "sentence2": "AL LESAILY", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00724", "sentence1": "الليان1", "sentence2": "Al Layan 2", "label": 0, "kind": "nearest_english"}
+{"id": "p00725", "sentence1": "الليان1", "sentence2": "Al Layan1", "label": 1, "kind": "same_place"}
+{"id": "p00726", "sentence1": "الليان1", "sentence2": "Al Lusaily", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00727", "sentence1": "الليان1", "sentence2": "EL LESAILIY", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00728", "sentence1": "الليسيلي", "sentence2": "AL LESAILY", "label": 1, "kind": "same_place"}
+{"id": "p00729", "sentence1": "الليسيلي", "sentence2": "AL QUSAIS", "label": 0, "kind": "nearest_english"}
+{"id": "p00730", "sentence1": "الليسيلي", "sentence2": "Al Lusaily", "label": 1, "kind": "same_place"}
+{"id": "p00731", "sentence1": "الليسيلي", "sentence2": "EL LESAILIY", "label": 1, "kind": "same_place"}
+{"id": "p00732", "sentence1": "المرر", "sentence2": "AL MAHA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00733", "sentence1": "المرر", "sentence2": "AL MERKADH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00734", "sentence1": "المرر", "sentence2": "AL MERYAL", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00735", "sentence1": "المرر", "sentence2": "AL MURAQQABAT", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00736", "sentence1": "المرر", "sentence2": "AL MURAR", "label": 1, "kind": "same_place"}
+{"id": "p00737", "sentence1": "المرر", "sentence2": "Al Manara", "label": 0, "kind": "nearest_english"}
+{"id": "p00738", "sentence1": "المرر", "sentence2": "Al Mararr", "label": 1, "kind": "same_place"}
+{"id": "p00739", "sentence1": "المرر", "sentence2": "Al Murqabat", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00740", "sentence1": "المرر", "sentence2": "Al-Murar Jadeed", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00741", "sentence1": "المرر", "sentence2": "Al-Murar Qadeem", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00742", "sentence1": "المرر الجديد", "sentence2": "AL MURAR", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00743", "sentence1": "المرر الجديد", "sentence2": "Al Mararr", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00744", "sentence1": "المرر الجديد", "sentence2": "Al-Dzahiyyah Al-Jadeedah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00745", "sentence1": "المرر الجديد", "sentence2": "Al-Murar Jadeed", "label": 1, "kind": "same_place"}
+{"id": "p00746", "sentence1": "المرر الجديد", "sentence2": "Al-Murar Qadeem", "label": 0, "kind": "nearest_english"}
+{"id": "p00747", "sentence1": "المرر القديم", "sentence2": "Al-Murar Jadeed", "label": 0, "kind": "nearest_english"}
+{"id": "p00748", "sentence1": "المرر القديم", "sentence2": "Al-Murar Qadeem", "label": 1, "kind": "same_place"}
+{"id": "p00749", "sentence1": "المرقبات", "sentence2": "AL MURAQQABAT", "label": 1, "kind": "same_place"}
+{"id": "p00750", "sentence1": "المرقبات", "sentence2": "Al Murqabat", "label": 1, "kind": "same_place"}
+{"id": "p00751", "sentence1": "المرقبات", "sentence2": "Al Muteena", "label": 0, "kind": "nearest_english"}
+{"id": "p00752", "sentence1": "المركاض", "sentence2": "AL MERKADH", "label": 1, "kind": "same_place"}
+{"id": "p00753", "sentence1": "المركاض", "sentence2": "Al Meryal", "label": 0, "kind": "nearest_english"}
+{"id": "p00754", "sentence1": "المركز التجارى الاولى", "sentence2": "BUSINESS BAY", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00755", "sentence1": "المركز التجارى الاولى", "sentence2": "TRADE CENTER FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00756", "sentence1": "المركز التجارى الاولى", "sentence2": "TRADE CENTER SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00757", "sentence1": "المركز التجارى الاولى", "sentence2": "Trade Center Second", "label": 0, "kind": "nearest_english"}
+{"id": "p00758", "sentence1": "المركز التجارى الثانيه", "sentence2": "TRADE CENTER FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00759", "sentence1": "المركز التجارى الثانيه", "sentence2": "TRADE CENTER SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00760", "sentence1": "المركز التجارى الثانيه", "sentence2": "Trade Center First", "label": 0, "kind": "nearest_english"}
+{"id": "p00761", "sentence1": "المركز التجاري الأولى", "sentence2": "TRADE CENTER FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00762", "sentence1": "المركز التجاري الأولى", "sentence2": "Trade Center Second", "label": 0, "kind": "nearest_english"}
+{"id": "p00763", "sentence1": "المركز التجاري الثانية", "sentence2": "TRADE CENTER SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00764", "sentence1": "المركز التجاري الثانية", "sentence2": "Trade Center First", "label": 0, "kind": "nearest_english"}
+{"id": "p00765", "sentence1": "المرموم", "sentence2": "AL MARMOOM", "label": 1, "kind": "same_place"}
+{"id": "p00766", "sentence1": "المرموم", "sentence2": "Al Mararr", "label": 0, "kind": "nearest_english"}
+{"id": "p00767", "sentence1": "المرموم", "sentence2": "Almarmum First", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00768", "sentence1": "المرموم", "sentence2": "Almarmum Third", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00769", "sentence1": "المرموم الاولى", "sentence2": "AL MARMOOM", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00770", "sentence1": "المرموم الاولى", "sentence2": "Almarmum First", "label": 1, "kind": "same_place"}
+{"id": "p00771", "sentence1": "المرموم الاولى", "sentence2": "Almarmum Third", "label": 0, "kind": "nearest_english"}
+{"id": "p00772", "sentence1": "المرموم الثالثة", "sentence2": "Almarmum First", "label": 0, "kind": "nearest_english"}
+{"id": "p00773", "sentence1": "المرموم الثالثة", "sentence2": "Almarmum Third", "label": 1, "kind": "same_place"}
+{"id": "p00774", "sentence1": "المريال", "sentence2": "AL MERYAL", "label": 1, "kind": "same_place"}
+{"id": "p00775", "sentence1": "المريال", "sentence2": "AYAL NASIR", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00776", "sentence1": "المريال", "sentence2": "Al Merkadh", "label": 0, "kind": "nearest_english"}
+{"id": "p00777", "sentence1": "المريال", "sentence2": "Al-Shumaal", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00778", "sentence1": "المريال", "sentence2": "Eyal Nasser", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00779", "sentence1": "المزهر", "sentence2": "AL MIZHAR FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00780", "sentence1": "المزهر", "sentence2": "AL MIZHAR FOURTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00781", "sentence1": "المزهر", "sentence2": "Al Mizhar", "label": 1, "kind": "same_place"}
+{"id": "p00782", "sentence1": "المزهر", "sentence2": "Al Mizhar First", "label": 0, "kind": "nearest_english"}
+{"id": "p00783", "sentence1": "المزهر الأولى", "sentence2": "AL MIZHAR FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00784", "sentence1": "المزهر الأولى", "sentence2": "Al Mizhar", "label": 0, "kind": "nearest_english"}
+{"id": "p00785", "sentence1": "المزهر الاولى", "sentence2": "AL MIZHAR FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00786", "sentence1": "المزهر الاولى", "sentence2": "Al Mizhar", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00787", "sentence1": "المزهر الثالثة", "sentence2": "AL MIZHAR SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00788", "sentence1": "المزهر الثالثة", "sentence2": "AL MIZHAR THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00789", "sentence1": "المزهر الثالثة", "sentence2": "Al Mizhar", "label": 0, "kind": "nearest_english"}
+{"id": "p00790", "sentence1": "المزهر الثانية", "sentence2": "AL MIZHAR SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00791", "sentence1": "المزهر الثانية", "sentence2": "Al Mizhar", "label": 0, "kind": "nearest_english"}
+{"id": "p00792", "sentence1": "المزهر الثانيه", "sentence2": "AL MIZHAR SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00793", "sentence1": "المزهر الثانيه", "sentence2": "AL MIZHAR THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00794", "sentence1": "المزهر الثانيه", "sentence2": "Al Mizhar", "label": 0, "kind": "nearest_english"}
+{"id": "p00795", "sentence1": "المزهر الرابعة", "sentence2": "AL MIZHAR FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p00796", "sentence1": "المزهر الرابعة", "sentence2": "Al Mizhar", "label": 0, "kind": "nearest_english"}
+{"id": "p00797", "sentence1": "المستشفى غرب", "sentence2": "Al-Mustashfa West", "label": 1, "kind": "same_place"}
+{"id": "p00798", "sentence1": "المستشفى غرب", "sentence2": "Al-Riqqa West", "label": 0, "kind": "nearest_english"}
+{"id": "p00799", "sentence1": "المصلى - دبي", "sentence2": "Al Musalla (Dubai)", "label": 1, "kind": "same_place"}
+{"id": "p00800", "sentence1": "المصلى - دبي", "sentence2": "Al-Musalla (Deira)", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00801", "sentence1": "المصلى - ديرة", "sentence2": "Al Musalla (Dubai)", "label": 0, "kind": "nearest_english"}
+{"id": "p00802", "sentence1": "المصلى - ديرة", "sentence2": "Al-Musalla (Deira)", "label": 1, "kind": "same_place"}
+{"id": "p00803", "sentence1": "المطينة", "sentence2": "AL MUTEENA", "label": 1, "kind": "same_place"}
+{"id": "p00804", "sentence1": "المطينة", "sentence2": "Oud Al Muteena", "label": 0, "kind": "nearest_english"}
+{"id": "p00805", "sentence1": "المطينه", "sentence2": "AL MUTEENA", "label": 1, "kind": "same_place"}
+{"id": "p00806", "sentence1": "المطينه", "sentence2": "Oud Al Muteena", "label": 0, "kind": "nearest_english"}
+{"id": "p00807", "sentence1": "الممزر", "sentence2": "AL MAMZAR", "label": 1, "kind": "same_place"}
+{"id": "p00808", "sentence1": "الممزر", "sentence2": "Al Maha", "label": 0, "kind": "nearest_english"}
+{"id": "p00809", "sentence1": "الممزر", "sentence2": "Al Mamzer", "label": 1, "kind": "same_place"}
+{"id": "p00810", "sentence1": "المنارة", "sentence2": "AL MANARA", "label": 1, "kind": "same_place"}
+{"id": "p00811", "sentence1": "المنارة", "sentence2": "Al Mararr", "label": 0, "kind": "nearest_english"}
+{"id": "p00812", "sentence1": "المناره", "sentence2": "AL MANARA", "label": 1, "kind": "same_place"}
+{"id": "p00813", "sentence1": "المناره", "sentence2": "Al Mararr", "label": 0, "kind": "nearest_english"}
+{"id": "p00814", "sentence1": "المنامة 1", "sentence2": "AL KARAMA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00815", "sentence1": "المنامة 1", "sentence2": "AL MANARA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00816", "sentence1": "المنامة 1", "sentence2": "Manama 1", "label": 1, "kind": "same_place"}
+{"id": "p00817", "sentence1": "المنامة 1", "sentence2": "Manama 10", "label": 0, "kind": "nearest_english"}
+{"id": "p00818", "sentence1": "المنامة 1", "sentence2": "Manama 11", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00819", "sentence1": "المنامة 1", "sentence2": "Manama 12", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00820", "sentence1": "المنامة 1", "sentence2": "Manama 13", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00821", "sentence1": "المنامة 1", "sentence2": "Manama 14", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00822", "sentence1": "المنامة 1", "sentence2": "Manama 15", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00823", "sentence1": "المنامة 1", "sentence2": "Manama 16", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00824", "sentence1": "المنامة 1", "sentence2": "Manama 2", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00825", "sentence1": "المنامة 1", "sentence2": "Manama 3", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00826", "sentence1": "المنامة 1", "sentence2": "Manama 4", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00827", "sentence1": "المنامة 1", "sentence2": "Manama 5", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00828", "sentence1": "المنامة 1", "sentence2": "Manama 6", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00829", "sentence1": "المنامة 1", "sentence2": "Manama 7", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00830", "sentence1": "المنامة 1", "sentence2": "Manama 8", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00831", "sentence1": "المنامة 1", "sentence2": "Manama 9", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00832", "sentence1": "المنامة 10", "sentence2": "Manama 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00833", "sentence1": "المنامة 10", "sentence2": "Manama 10", "label": 1, "kind": "same_place"}
+{"id": "p00834", "sentence1": "المنامة 11", "sentence2": "Manama 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00835", "sentence1": "المنامة 11", "sentence2": "Manama 11", "label": 1, "kind": "same_place"}
+{"id": "p00836", "sentence1": "المنامة 12", "sentence2": "Manama 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00837", "sentence1": "المنامة 12", "sentence2": "Manama 12", "label": 1, "kind": "same_place"}
+{"id": "p00838", "sentence1": "المنامة 13", "sentence2": "Manama 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00839", "sentence1": "المنامة 13", "sentence2": "Manama 13", "label": 1, "kind": "same_place"}
+{"id": "p00840", "sentence1": "المنامة 14", "sentence2": "Manama 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00841", "sentence1": "المنامة 14", "sentence2": "Manama 14", "label": 1, "kind": "same_place"}
+{"id": "p00842", "sentence1": "المنامة 15", "sentence2": "Manama 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00843", "sentence1": "المنامة 15", "sentence2": "Manama 15", "label": 1, "kind": "same_place"}
+{"id": "p00844", "sentence1": "المنامة 16", "sentence2": "Manama 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00845", "sentence1": "المنامة 16", "sentence2": "Manama 16", "label": 1, "kind": "same_place"}
+{"id": "p00846", "sentence1": "المنامة 2", "sentence2": "Manama 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00847", "sentence1": "المنامة 2", "sentence2": "Manama 2", "label": 1, "kind": "same_place"}
+{"id": "p00848", "sentence1": "المنامة 3", "sentence2": "Manama 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00849", "sentence1": "المنامة 3", "sentence2": "Manama 3", "label": 1, "kind": "same_place"}
+{"id": "p00850", "sentence1": "المنامة 4", "sentence2": "Manama 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00851", "sentence1": "المنامة 4", "sentence2": "Manama 4", "label": 1, "kind": "same_place"}
+{"id": "p00852", "sentence1": "المنامة 5", "sentence2": "Manama 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00853", "sentence1": "المنامة 5", "sentence2": "Manama 5", "label": 1, "kind": "same_place"}
+{"id": "p00854", "sentence1": "المنامة 6", "sentence2": "Manama 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00855", "sentence1": "المنامة 6", "sentence2": "Manama 6", "label": 1, "kind": "same_place"}
+{"id": "p00856", "sentence1": "المنامة 7", "sentence2": "Manama 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00857", "sentence1": "المنامة 7", "sentence2": "Manama 7", "label": 1, "kind": "same_place"}
+{"id": "p00858", "sentence1": "المنامة 8", "sentence2": "Manama 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00859", "sentence1": "المنامة 8", "sentence2": "Manama 8", "label": 1, "kind": "same_place"}
+{"id": "p00860", "sentence1": "المنامة 9", "sentence2": "Manama 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00861", "sentence1": "المنامة 9", "sentence2": "Manama 9", "label": 1, "kind": "same_place"}
+{"id": "p00862", "sentence1": "المها", "sentence2": "AL MAHA", "label": 1, "kind": "same_place"}
+{"id": "p00863", "sentence1": "المها", "sentence2": "AL MAMZAR", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00864", "sentence1": "المها", "sentence2": "Al Baraha", "label": 0, "kind": "nearest_english"}
+{"id": "p00865", "sentence1": "المها", "sentence2": "Al Mamzer", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00866", "sentence1": "المها", "sentence2": "Almeydan", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00867", "sentence1": "المويهات 1", "sentence2": "Mowaihat 1", "label": 1, "kind": "same_place"}
+{"id": "p00868", "sentence1": "المويهات 1", "sentence2": "Mowaihat 2", "label": 0, "kind": "nearest_english"}
+{"id": "p00869", "sentence1": "المويهات 1", "sentence2": "Mowaihat 3", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00870", "sentence1": "المويهات 2", "sentence2": "Mowaihat 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00871", "sentence1": "المويهات 2", "sentence2": "Mowaihat 2", "label": 1, "kind": "same_place"}
+{"id": "p00872", "sentence1": "المويهات 3", "sentence2": "Mowaihat 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00873", "sentence1": "المويهات 3", "sentence2": "Mowaihat 3", "label": 1, "kind": "same_place"}
+{"id": "p00874", "sentence1": "الميدان", "sentence2": "Al Kheeran", "label": 0, "kind": "nearest_english"}
+{"id": "p00875", "sentence1": "الميدان", "sentence2": "Almeydan", "label": 1, "kind": "same_place"}
+{"id": "p00876", "sentence1": "النبغا", "sentence2": "Al-Nabgha", "label": 1, "kind": "same_place"}
+{"id": "p00877", "sentence1": "النبغا", "sentence2": "Al-Nakhal", "label": 0, "kind": "nearest_english"}
+{"id": "p00878", "sentence1": "النخل", "sentence2": "Al-Nabgha", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00879", "sentence1": "النخل", "sentence2": "Al-Nakhal", "label": 1, "kind": "same_place"}
+{"id": "p00880", "sentence1": "النخل", "sentence2": "Anakhali", "label": 0, "kind": "nearest_english"}
+{"id": "p00881", "sentence1": "النخيل 1", "sentence2": "Al-Nakhal", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00882", "sentence1": "النخيل 1", "sentence2": "Nakheel 1", "label": 1, "kind": "same_place"}
+{"id": "p00883", "sentence1": "النخيل 1", "sentence2": "Nakheel 2", "label": 0, "kind": "nearest_english"}
+{"id": "p00884", "sentence1": "النخيل 2", "sentence2": "Nakheel 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00885", "sentence1": "النخيل 2", "sentence2": "Nakheel 2", "label": 1, "kind": "same_place"}
+{"id": "p00886", "sentence1": "النعيمية 1", "sentence2": "Nuaimeya 1", "label": 1, "kind": "same_place"}
+{"id": "p00887", "sentence1": "النعيمية 1", "sentence2": "Nuaimeya 2", "label": 0, "kind": "nearest_english"}
+{"id": "p00888", "sentence1": "النعيمية 1", "sentence2": "Nuaimeya 3", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00889", "sentence1": "النعيمية 2", "sentence2": "Nuaimeya 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00890", "sentence1": "النعيمية 2", "sentence2": "Nuaimeya 2", "label": 1, "kind": "same_place"}
+{"id": "p00891", "sentence1": "النعيمية 3", "sentence2": "Nuaimeya 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00892", "sentence1": "النعيمية 3", "sentence2": "Nuaimeya 3", "label": 1, "kind": "same_place"}
+{"id": "p00893", "sentence1": "النهدة الأولى", "sentence2": "AL NAHDA FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00894", "sentence1": "النهدة الأولى", "sentence2": "Al-Nahdah", "label": 0, "kind": "nearest_english"}
+{"id": "p00895", "sentence1": "النهدة الثانية", "sentence2": "AL NAHDA SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00896", "sentence1": "النهدة الثانية", "sentence2": "Al Saffa Second", "label": 0, "kind": "nearest_english"}
+{"id": "p00897", "sentence1": "النهده", "sentence2": "AL NAHDA FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00898", "sentence1": "النهده", "sentence2": "Al Nahda First", "label": 0, "kind": "nearest_english"}
+{"id": "p00899", "sentence1": "النهده", "sentence2": "Al-Nahdah", "label": 1, "kind": "same_place"}
+{"id": "p00900", "sentence1": "النهده الاولى", "sentence2": "AL NAHDA FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00901", "sentence1": "النهده الاولى", "sentence2": "Al-Nahdah", "label": 0, "kind": "nearest_english"}
+{"id": "p00902", "sentence1": "النهده الثانيه", "sentence2": "AL NAHDA SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00903", "sentence1": "النهده الثانيه", "sentence2": "Al Saffa Second", "label": 0, "kind": "nearest_english"}
+{"id": "p00904", "sentence1": "الواجهة البحرية", "sentence2": "AL WAJEHA AL BAHRIAH", "label": 1, "kind": "same_place"}
+{"id": "p00905", "sentence1": "الواجهة البحرية", "sentence2": "Al Wajehah Al Bhariyah", "label": 1, "kind": "same_place"}
+{"id": "p00906", "sentence1": "الواجهة البحرية", "sentence2": "Al-Bastakiyah", "label": 0, "kind": "nearest_english"}
+{"id": "p00907", "sentence1": "الوحوش", "sentence2": "AL WASL", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00908", "sentence1": "الوحوش", "sentence2": "AL WOHOOSH", "label": 1, "kind": "same_place"}
+{"id": "p00909", "sentence1": "الوحوش", "sentence2": "AL WUHEIDA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00910", "sentence1": "الوحوش", "sentence2": "Al Oshoosh", "label": 0, "kind": "nearest_english"}
+{"id": "p00911", "sentence1": "الوحوش", "sentence2": "Al Waheda", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00912", "sentence1": "الوحيدة", "sentence2": "AL WUHEIDA", "label": 1, "kind": "same_place"}
+{"id": "p00913", "sentence1": "الوحيدة", "sentence2": "Al Waheda", "label": 1, "kind": "same_place"}
+{"id": "p00914", "sentence1": "الوحيدة", "sentence2": "Al Wasl", "label": 0, "kind": "nearest_english"}
+{"id": "p00915", "sentence1": "الوحيده", "sentence2": "AL WOHOOSH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00916", "sentence1": "الوحيده", "sentence2": "AL WUHEIDA", "label": 1, "kind": "same_place"}
+{"id": "p00917", "sentence1": "الوحيده", "sentence2": "Al Waheda", "label": 1, "kind": "same_place"}
+{"id": "p00918", "sentence1": "الوحيده", "sentence2": "Al Wasl", "label": 0, "kind": "nearest_english"}
+{"id": "p00919", "sentence1": "الورقاء الأولى", "sentence2": "AL WARQA'A FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00920", "sentence1": "الورقاء الأولى", "sentence2": "AL WARQA`A FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00921", "sentence1": "الورقاء الأولى", "sentence2": "Al Warqa Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p00922", "sentence1": "الورقاء الأولى", "sentence2": "Al Warqa First", "label": 1, "kind": "same_place"}
+{"id": "p00923", "sentence1": "الورقاء الاولى", "sentence2": "AL WARQA'A FIFTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00924", "sentence1": "الورقاء الاولى", "sentence2": "AL WARQA'A FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00925", "sentence1": "الورقاء الاولى", "sentence2": "AL WARQA'A FOURTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00926", "sentence1": "الورقاء الاولى", "sentence2": "AL WARQA`A FIFTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00927", "sentence1": "الورقاء الاولى", "sentence2": "AL WARQA`A FIRST", "label": 1, "kind": "same_place"}
+{"id": "p00928", "sentence1": "الورقاء الاولى", "sentence2": "AL WARQA`A FOURTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00929", "sentence1": "الورقاء الاولى", "sentence2": "Al Warqa Fifth", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00930", "sentence1": "الورقاء الاولى", "sentence2": "Al Warqa First", "label": 1, "kind": "same_place"}
+{"id": "p00931", "sentence1": "الورقاء الاولى", "sentence2": "Al Warqa Fourth", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00932", "sentence1": "الورقاء الثالثة", "sentence2": "AL WARQA'A THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00933", "sentence1": "الورقاء الثالثة", "sentence2": "AL WARQA`A THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00934", "sentence1": "الورقاء الثالثة", "sentence2": "Al Warqa Third", "label": 1, "kind": "same_place"}
+{"id": "p00935", "sentence1": "الورقاء الثالثة", "sentence2": "Al Warsan Third", "label": 0, "kind": "nearest_english"}
+{"id": "p00936", "sentence1": "الورقاء الثالثه", "sentence2": "AL WARQA'A SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00937", "sentence1": "الورقاء الثالثه", "sentence2": "AL WARQA'A THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00938", "sentence1": "الورقاء الثالثه", "sentence2": "AL WARQA`A SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00939", "sentence1": "الورقاء الثالثه", "sentence2": "AL WARQA`A THIRD", "label": 1, "kind": "same_place"}
+{"id": "p00940", "sentence1": "الورقاء الثالثه", "sentence2": "Al Warqa Second", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00941", "sentence1": "الورقاء الثالثه", "sentence2": "Al Warqa Third", "label": 1, "kind": "same_place"}
+{"id": "p00942", "sentence1": "الورقاء الثالثه", "sentence2": "Al Warsan Third", "label": 0, "kind": "nearest_english"}
+{"id": "p00943", "sentence1": "الورقاء الثانية", "sentence2": "AL WARQA'A SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00944", "sentence1": "الورقاء الثانية", "sentence2": "AL WARQA`A SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00945", "sentence1": "الورقاء الثانية", "sentence2": "Al Warqa Second", "label": 1, "kind": "same_place"}
+{"id": "p00946", "sentence1": "الورقاء الثانية", "sentence2": "Al Warsan Second", "label": 0, "kind": "nearest_english"}
+{"id": "p00947", "sentence1": "الورقاء الثانيه", "sentence2": "AL WARQA'A SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00948", "sentence1": "الورقاء الثانيه", "sentence2": "AL WARQA'A THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00949", "sentence1": "الورقاء الثانيه", "sentence2": "AL WARQA`A SECOND", "label": 1, "kind": "same_place"}
+{"id": "p00950", "sentence1": "الورقاء الثانيه", "sentence2": "AL WARQA`A THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00951", "sentence1": "الورقاء الثانيه", "sentence2": "Al Warqa Second", "label": 1, "kind": "same_place"}
+{"id": "p00952", "sentence1": "الورقاء الثانيه", "sentence2": "Al Warqa Third", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00953", "sentence1": "الورقاء الثانيه", "sentence2": "Al Warsan Second", "label": 0, "kind": "nearest_english"}
+{"id": "p00954", "sentence1": "الورقاء الخامسة", "sentence2": "AL WARQA'A FIFTH", "label": 1, "kind": "same_place"}
+{"id": "p00955", "sentence1": "الورقاء الخامسة", "sentence2": "AL WARQA`A FIFTH", "label": 1, "kind": "same_place"}
+{"id": "p00956", "sentence1": "الورقاء الخامسة", "sentence2": "Al Warqa Fifth", "label": 1, "kind": "same_place"}
+{"id": "p00957", "sentence1": "الورقاء الخامسة", "sentence2": "Al Warqa First", "label": 0, "kind": "nearest_english"}
+{"id": "p00958", "sentence1": "الورقاء الرابعة", "sentence2": "AL WARQA'A FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p00959", "sentence1": "الورقاء الرابعة", "sentence2": "AL WARQA`A FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p00960", "sentence1": "الورقاء الرابعة", "sentence2": "Al Warqa Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p00961", "sentence1": "الورقاء الرابعة", "sentence2": "Al Warqa Fourth", "label": 1, "kind": "same_place"}
+{"id": "p00962", "sentence1": "الورقاء الرابعه", "sentence2": "AL WARQA'A FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p00963", "sentence1": "الورقاء الرابعه", "sentence2": "AL WARQA`A FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p00964", "sentence1": "الورقاء الرابعه", "sentence2": "Al Warqa Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p00965", "sentence1": "الورقاء الرابعه", "sentence2": "Al Warqa Fourth", "label": 1, "kind": "same_place"}
+{"id": "p00966", "sentence1": "الوصل", "sentence2": "AL WASL", "label": 1, "kind": "same_place"}
+{"id": "p00967", "sentence1": "الوصل", "sentence2": "Al Waheda", "label": 0, "kind": "nearest_english"}
+{"id": "p00968", "sentence1": "الياسمين", "sentence2": "Yas Island", "label": 0, "kind": "nearest_english"}
+{"id": "p00969", "sentence1": "الياسمين", "sentence2": "Yasmeen", "label": 1, "kind": "same_place"}
+{"id": "p00970", "sentence1": "اليفره 1", "sentence2": "AL YUFRAH 1", "label": 1, "kind": "same_place"}
+{"id": "p00971", "sentence1": "اليفره 1", "sentence2": "AL YUFRAH 2", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00972", "sentence1": "اليفره 1", "sentence2": "AL YUFRAH 3", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00973", "sentence1": "اليفره 1", "sentence2": "Al Yufrah 2", "label": 0, "kind": "nearest_english"}
+{"id": "p00974", "sentence1": "اليفره 1", "sentence2": "Al Yufrah 4", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00975", "sentence1": "اليفره 2", "sentence2": "AL YUFRAH 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00976", "sentence1": "اليفره 2", "sentence2": "AL YUFRAH 2", "label": 1, "kind": "same_place"}
+{"id": "p00977", "sentence1": "اليفره 2", "sentence2": "Al Yufrah 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00978", "sentence1": "اليفره 3", "sentence2": "AL YUFRAH 3", "label": 1, "kind": "same_place"}
+{"id": "p00979", "sentence1": "اليفره 3", "sentence2": "Al Yufrah 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00980", "sentence1": "اليفره 4", "sentence2": "Al Yufrah 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00981", "sentence1": "اليفره 4", "sentence2": "Al Yufrah 4", "label": 1, "kind": "same_place"}
+{"id": "p00982", "sentence1": "اليلايس 1", "sentence2": "AL YALAYIS 1", "label": 1, "kind": "same_place"}
+{"id": "p00983", "sentence1": "اليلايس 1", "sentence2": "AL YALAYIS 2", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00984", "sentence1": "اليلايس 1", "sentence2": "AL YALAYIS 3", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00985", "sentence1": "اليلايس 1", "sentence2": "AL YALAYIS 4", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00986", "sentence1": "اليلايس 1", "sentence2": "AL YALAYIS 5", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00987", "sentence1": "اليلايس 1", "sentence2": "Al Yelayiss 1", "label": 1, "kind": "same_place"}
+{"id": "p00988", "sentence1": "اليلايس 1", "sentence2": "Al Yelayiss 2", "label": 0, "kind": "nearest_english"}
+{"id": "p00989", "sentence1": "اليلايس 1", "sentence2": "Al Yelayiss 3", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00990", "sentence1": "اليلايس 1", "sentence2": "Al Yelayiss 4", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00991", "sentence1": "اليلايس 1", "sentence2": "Al Yelayiss 5", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00992", "sentence1": "اليلايس 2", "sentence2": "AL YALAYIS 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00993", "sentence1": "اليلايس 2", "sentence2": "AL YALAYIS 2", "label": 1, "kind": "same_place"}
+{"id": "p00994", "sentence1": "اليلايس 2", "sentence2": "Al Yelayiss 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p00995", "sentence1": "اليلايس 2", "sentence2": "Al Yelayiss 2", "label": 1, "kind": "same_place"}
+{"id": "p00996", "sentence1": "اليلايس 3", "sentence2": "AL YALAYIS 3", "label": 1, "kind": "same_place"}
+{"id": "p00997", "sentence1": "اليلايس 3", "sentence2": "Al Yelayiss 1", "label": 0, "kind": "nearest_english"}
+{"id": "p00998", "sentence1": "اليلايس 3", "sentence2": "Al Yelayiss 3", "label": 1, "kind": "same_place"}
+{"id": "p00999", "sentence1": "اليلايس 4", "sentence2": "AL YALAYIS 4", "label": 1, "kind": "same_place"}
+{"id": "p01000", "sentence1": "اليلايس 4", "sentence2": "Al Yelayiss 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01001", "sentence1": "اليلايس 4", "sentence2": "Al Yelayiss 4", "label": 1, "kind": "same_place"}
+{"id": "p01002", "sentence1": "اليلايس 5", "sentence2": "AL YALAYIS 5", "label": 1, "kind": "same_place"}
+{"id": "p01003", "sentence1": "اليلايس 5", "sentence2": "Al Yelayiss 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01004", "sentence1": "اليلايس 5", "sentence2": "Al Yelayiss 5", "label": 1, "kind": "same_place"}
+{"id": "p01005", "sentence1": "ام السلي", "sentence2": "Al Sil‘", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01006", "sentence1": "ام السلي", "sentence2": "As Sila‘", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01007", "sentence1": "ام السلي", "sentence2": "As Sil‘", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01008", "sentence1": "ام السلي", "sentence2": "Sila", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01009", "sentence1": "ام السلي", "sentence2": "UMM AL SHEIF", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01010", "sentence1": "ام السلي", "sentence2": "UMM ESELAY", "label": 1, "kind": "same_place"}
+{"id": "p01011", "sentence1": "ام السلي", "sentence2": "Um Al Sheif", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01012", "sentence1": "ام السلي", "sentence2": "Um Esalay", "label": 1, "kind": "same_place"}
+{"id": "p01013", "sentence1": "ام السلي", "sentence2": "Um Ramool", "label": 0, "kind": "nearest_english"}
+{"id": "p01014", "sentence1": "ام الشيف", "sentence2": "UMM ADDAMIN", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01015", "sentence1": "ام الشيف", "sentence2": "UMM AL DAMAN", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01016", "sentence1": "ام الشيف", "sentence2": "UMM AL SHEIF", "label": 1, "kind": "same_place"}
+{"id": "p01017", "sentence1": "ام الشيف", "sentence2": "UMM ESELAY", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01018", "sentence1": "ام الشيف", "sentence2": "Um Al Sheif", "label": 1, "kind": "same_place"}
+{"id": "p01019", "sentence1": "ام الشيف", "sentence2": "Um Esalay", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01020", "sentence1": "ام الشيف", "sentence2": "Umm Al Quwain", "label": 0, "kind": "nearest_english"}
+{"id": "p01021", "sentence1": "ام المؤمنين", "sentence2": "UM AL MOAMENEEN", "label": 1, "kind": "same_place"}
+{"id": "p01022", "sentence1": "ام المؤمنين", "sentence2": "UMM AL MO'MENEEN", "label": 1, "kind": "same_place"}
+{"id": "p01023", "sentence1": "ام المؤمنين", "sentence2": "UMM AL MO`MENEEN", "label": 1, "kind": "same_place"}
+{"id": "p01024", "sentence1": "ام المؤمنين", "sentence2": "Um Al Sheif", "label": 0, "kind": "nearest_english"}
+{"id": "p01025", "sentence1": "ام المؤمنين", "sentence2": "Um Almoameneen", "label": 1, "kind": "same_place"}
+{"id": "p01026", "sentence1": "ام المؤمنين", "sentence2": "Um al Qawain", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01027", "sentence1": "ام المؤمنين", "sentence2": "Umm Al Quwain", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01028", "sentence1": "ام المؤمنين", "sentence2": "Umm al Qaiwain", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01029", "sentence1": "ام المؤمنين", "sentence2": "Umm al Qaywayn", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01030", "sentence1": "ام المؤمنين", "sentence2": "Umm al Qiwain", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01031", "sentence1": "ام رمول", "sentence2": "UMM RAMOOL", "label": 1, "kind": "same_place"}
+{"id": "p01032", "sentence1": "ام رمول", "sentence2": "Um Esalay", "label": 0, "kind": "nearest_english"}
+{"id": "p01033", "sentence1": "ام رمول", "sentence2": "Um Ramool", "label": 1, "kind": "same_place"}
+{"id": "p01034", "sentence1": "ام سقيم", "sentence2": "UMM RAMOOL", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01035", "sentence1": "ام سقيم", "sentence2": "UMM SUQEIM FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01036", "sentence1": "ام سقيم", "sentence2": "Um Ramool", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01037", "sentence1": "ام سقيم", "sentence2": "Um Suqaim", "label": 1, "kind": "same_place"}
+{"id": "p01038", "sentence1": "ام سقيم", "sentence2": "Um Suqaim First", "label": 0, "kind": "nearest_english"}
+{"id": "p01039", "sentence1": "ام سقيم الاولى", "sentence2": "UMM SUQEIM FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01040", "sentence1": "ام سقيم الاولى", "sentence2": "Um Suqaim", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01041", "sentence1": "ام سقيم الاولى", "sentence2": "Um Suqaim First", "label": 1, "kind": "same_place"}
+{"id": "p01042", "sentence1": "ام سقيم الثالثه", "sentence2": "UMM SUQEIM SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01043", "sentence1": "ام سقيم الثالثه", "sentence2": "UMM SUQEIM THIRD", "label": 1, "kind": "same_place"}
+{"id": "p01044", "sentence1": "ام سقيم الثالثه", "sentence2": "Um Suqaim", "label": 0, "kind": "nearest_english"}
+{"id": "p01045", "sentence1": "ام سقيم الثالثه", "sentence2": "Um Suqaim Second", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01046", "sentence1": "ام سقيم الثالثه", "sentence2": "Um Suqaim Third", "label": 1, "kind": "same_place"}
+{"id": "p01047", "sentence1": "ام سقيم الثانيه", "sentence2": "UMM SUQEIM SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01048", "sentence1": "ام سقيم الثانيه", "sentence2": "UMM SUQEIM THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01049", "sentence1": "ام سقيم الثانيه", "sentence2": "Um Suqaim", "label": 0, "kind": "nearest_english"}
+{"id": "p01050", "sentence1": "ام سقيم الثانيه", "sentence2": "Um Suqaim Second", "label": 1, "kind": "same_place"}
+{"id": "p01051", "sentence1": "ام سقيم الثانيه", "sentence2": "Um Suqaim Third", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01052", "sentence1": "ام هرير", "sentence2": "UMM HURAIR FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01053", "sentence1": "ام هرير", "sentence2": "Um Hurair First", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01054", "sentence1": "ام هرير", "sentence2": "Umm Hurair", "label": 1, "kind": "same_place"}
+{"id": "p01055", "sentence1": "ام هرير الاولى", "sentence2": "UMM HURAIR FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01056", "sentence1": "ام هرير الاولى", "sentence2": "Um Hurair First", "label": 1, "kind": "same_place"}
+{"id": "p01057", "sentence1": "ام هرير الاولى", "sentence2": "Umm Hurair", "label": 0, "kind": "nearest_english"}
+{"id": "p01058", "sentence1": "ام هرير الثانيه", "sentence2": "UMM HURAIR SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01059", "sentence1": "ام هرير الثانيه", "sentence2": "Um Hurair Second", "label": 1, "kind": "same_place"}
+{"id": "p01060", "sentence1": "ام هرير الثانيه", "sentence2": "Umm Hurair", "label": 0, "kind": "nearest_english"}
+{"id": "p01061", "sentence1": "بر دبى", "sentence2": "Bur Dubai", "label": 1, "kind": "same_place"}
+{"id": "p01062", "sentence1": "بر دبى", "sentence2": "DUBAI INT'L AIRPORT", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01063", "sentence1": "بر دبى", "sentence2": "DUBAI INT`L AIRPORT", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01064", "sentence1": "بر دبى", "sentence2": "Dubai", "label": 0, "kind": "nearest_english"}
+{"id": "p01065", "sentence1": "بر دبى", "sentence2": "Dubai International Airport", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01066", "sentence1": "بر دبى", "sentence2": "Dubayy", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01067", "sentence1": "برج خليفة", "sentence2": "BURJ KHALIFA", "label": 1, "kind": "same_place"}
+{"id": "p01068", "sentence1": "برج خليفة", "sentence2": "Burj Nahar", "label": 0, "kind": "nearest_english"}
+{"id": "p01069", "sentence1": "برج نهار", "sentence2": "BURJ KHALIFA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01070", "sentence1": "برج نهار", "sentence2": "Burj Khalifa", "label": 0, "kind": "nearest_english"}
+{"id": "p01071", "sentence1": "برج نهار", "sentence2": "Burj Nahar", "label": 1, "kind": "same_place"}
+{"id": "p01072", "sentence1": "بو كدرة", "sentence2": "BU KADRA", "label": 1, "kind": "same_place"}
+{"id": "p01073", "sentence1": "بو كدرة", "sentence2": "Bukadra", "label": 1, "kind": "same_place"}
+{"id": "p01074", "sentence1": "بو كدرة", "sentence2": "Bur Dubai", "label": 0, "kind": "nearest_english"}
+{"id": "p01075", "sentence1": "بور سعيد", "sentence2": "Al Hamriya Port", "label": 0, "kind": "nearest_english"}
+{"id": "p01076", "sentence1": "بور سعيد", "sentence2": "BU KADRA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01077", "sentence1": "بور سعيد", "sentence2": "Bukadra", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01078", "sentence1": "بور سعيد", "sentence2": "PORT SAEED", "label": 1, "kind": "same_place"}
+{"id": "p01079", "sentence1": "بوكدرة", "sentence2": "BU KADRA", "label": 1, "kind": "same_place"}
+{"id": "p01080", "sentence1": "بوكدرة", "sentence2": "Bukadra", "label": 1, "kind": "same_place"}
+{"id": "p01081", "sentence1": "بوكدرة", "sentence2": "Bur Dubai", "label": 0, "kind": "nearest_english"}
+{"id": "p01082", "sentence1": "بوكدرة", "sentence2": "PORT SAEED", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01083", "sentence1": "تلال الامارات الرابعه", "sentence2": "Emirates Hills Fourth", "label": 1, "kind": "same_place"}
+{"id": "p01084", "sentence1": "تلال الامارات الرابعه", "sentence2": "Warsan Fourth", "label": 0, "kind": "nearest_english"}
+{"id": "p01085", "sentence1": "جبل على", "sentence2": "Jabal Ali", "label": 1, "kind": "same_place"}
+{"id": "p01086", "sentence1": "جبل على", "sentence2": "Jabal Ali First", "label": 0, "kind": "nearest_english"}
+{"id": "p01087", "sentence1": "جبل على", "sentence2": "MENA JABAL ALI", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01088", "sentence1": "جبل على", "sentence2": "NAKHLAT JABAL ALI", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01089", "sentence1": "جبل على", "sentence2": "Nakhla Jabal Ali", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01090", "sentence1": "جبل على", "sentence2": "Nakhlat Jabal ‘Alī", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01091", "sentence1": "جبل على", "sentence2": "Palm Jabal Ali", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01092", "sentence1": "جبل على", "sentence2": "Palm Jebel Ali", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01093", "sentence1": "جبل على الصناعية الأولى", "sentence2": "JABAL ALI FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01094", "sentence1": "جبل على الصناعية الأولى", "sentence2": "JABAL ALI INDUSTRIAL FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01095", "sentence1": "جبل على الصناعية الأولى", "sentence2": "Jabal Ali Industrial Third", "label": 0, "kind": "nearest_english"}
+{"id": "p01096", "sentence1": "جبل علي الأولى", "sentence2": "JABAL ALI FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01097", "sentence1": "جبل علي الأولى", "sentence2": "Jabal Ali", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01098", "sentence1": "جبل علي الثالثة", "sentence2": "JABAL ALI THIRD", "label": 1, "kind": "same_place"}
+{"id": "p01099", "sentence1": "جبل علي الثالثة", "sentence2": "Jabal Ali", "label": 0, "kind": "nearest_english"}
+{"id": "p01100", "sentence1": "جبل علي الثانية", "sentence2": "JABAL ALI SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01101", "sentence1": "جبل علي الثانية", "sentence2": "Jabal Ali", "label": 0, "kind": "nearest_english"}
+{"id": "p01102", "sentence1": "جبل علي الصناعية الأولى", "sentence2": "JABAL ALI INDUSTRIAL FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01103", "sentence1": "جبل علي الصناعية الأولى", "sentence2": "Jabal Ali Industrial Third", "label": 0, "kind": "nearest_english"}
+{"id": "p01104", "sentence1": "جبل علي الصناعية الثالثة", "sentence2": "JABAL ALI INDUSTRIAL SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01105", "sentence1": "جبل علي الصناعية الثالثة", "sentence2": "JABAL ALI INDUSTRIAL THIRD", "label": 1, "kind": "same_place"}
+{"id": "p01106", "sentence1": "جبل علي الصناعية الثالثة", "sentence2": "JABAL ALI THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01107", "sentence1": "جبل علي الصناعية الثالثة", "sentence2": "Jabal Ali Industrial First", "label": 0, "kind": "nearest_english"}
+{"id": "p01108", "sentence1": "جبل علي الصناعية الثانية", "sentence2": "JABAL ALI INDUSTRIAL FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01109", "sentence1": "جبل علي الصناعية الثانية", "sentence2": "JABAL ALI INDUSTRIAL SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01110", "sentence1": "جبل علي الصناعية الثانية", "sentence2": "JABAL ALI INDUSTRIAL THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01111", "sentence1": "جبل علي الصناعية الثانية", "sentence2": "JABAL ALI SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01112", "sentence1": "جبل علي الصناعية الثانية", "sentence2": "Jabal Ali Industrial First", "label": 0, "kind": "nearest_english"}
+{"id": "p01113", "sentence1": "جزر العالم", "sentence2": "Juzur al 'Alam", "label": 1, "kind": "same_place"}
+{"id": "p01114", "sentence1": "جزر العالم", "sentence2": "The World Islands", "label": 1, "kind": "same_place"}
+{"id": "p01115", "sentence1": "جزر العالم", "sentence2": "Universe Islands", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01116", "sentence1": "جزر العالم", "sentence2": "WORLD ISLANDS", "label": 1, "kind": "same_place"}
+{"id": "p01117", "sentence1": "جزر الكون", "sentence2": "Juzur al 'Alam", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01118", "sentence1": "جزر الكون", "sentence2": "The World Islands", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01119", "sentence1": "جزر الكون", "sentence2": "Universe Islands", "label": 1, "kind": "same_place"}
+{"id": "p01120", "sentence1": "جزر الكون", "sentence2": "WORLD ISLANDS", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01121", "sentence1": "جزر الكون", "sentence2": "World Islands", "label": 0, "kind": "nearest_english"}
+{"id": "p01122", "sentence1": "جزيرة 2", "sentence2": "Island 2", "label": 1, "kind": "same_place"}
+{"id": "p01123", "sentence1": "جزيرة 2", "sentence2": "JUMEIRA BAY", "label": 1, "kind": "same_place"}
+{"id": "p01124", "sentence1": "جزيرة 2", "sentence2": "Jumeira Island 2", "label": 0, "kind": "nearest_english"}
+{"id": "p01125", "sentence1": "جزيرة جميرا الأولى", "sentence2": "JUMEIRA FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01126", "sentence1": "جزيرة جميرا الأولى", "sentence2": "Jumeira Island 2", "label": 0, "kind": "nearest_english"}
+{"id": "p01127", "sentence1": "جزيرة جميرا الأولى", "sentence2": "Jumeira Island First", "label": 1, "kind": "same_place"}
+{"id": "p01128", "sentence1": "جزيرة جميرا الأولى", "sentence2": "Jumeirah First", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01129", "sentence1": "جزيرة جميرا الثانية", "sentence2": "JUMEIRA ISLAND 2", "label": 1, "kind": "same_place"}
+{"id": "p01130", "sentence1": "جزيرة جميرا الثانية", "sentence2": "JUMEIRA SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01131", "sentence1": "جزيرة جميرا الثانية", "sentence2": "Jumeira Island First", "label": 0, "kind": "nearest_english"}
+{"id": "p01132", "sentence1": "جزيرة جميرا الثانية", "sentence2": "Jumeirah Second", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01133", "sentence1": "جزيرة ياس", "sentence2": "Island 2", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01134", "sentence1": "جزيرة ياس", "sentence2": "JUMEIRA BAY", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01135", "sentence1": "جميرا", "sentence2": "Jumeirah", "label": 1, "kind": "same_place"}
+{"id": "p01136", "sentence1": "جميرا", "sentence2": "Jumeirah First", "label": 0, "kind": "nearest_english"}
+{"id": "p01137", "sentence1": "جميرا", "sentence2": "NAKHLAT JUMEIRA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01138", "sentence1": "جميرا", "sentence2": "Nakhlat Jumayrah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01139", "sentence1": "جميرا", "sentence2": "Naklah Jumayra", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01140", "sentence1": "جميرا", "sentence2": "Palm Jumeira", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01141", "sentence1": "جميرا", "sentence2": "Palm Jumeirah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01142", "sentence1": "جميرا الأولى", "sentence2": "JUMEIRA FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01143", "sentence1": "جميرا الأولى", "sentence2": "Jumeirah", "label": 0, "kind": "nearest_english"}
+{"id": "p01144", "sentence1": "جميرا الأولى", "sentence2": "Jumeirah First", "label": 1, "kind": "same_place"}
+{"id": "p01145", "sentence1": "جميرا الاولى", "sentence2": "JUMEIRA FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01146", "sentence1": "جميرا الاولى", "sentence2": "Jumeira Island First", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01147", "sentence1": "جميرا الاولى", "sentence2": "Jumeirah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01148", "sentence1": "جميرا الاولى", "sentence2": "Jumeirah First", "label": 1, "kind": "same_place"}
+{"id": "p01149", "sentence1": "جميرا الثالثة", "sentence2": "JUMEIRA THIRD", "label": 1, "kind": "same_place"}
+{"id": "p01150", "sentence1": "جميرا الثالثة", "sentence2": "Jumeirah", "label": 0, "kind": "nearest_english"}
+{"id": "p01151", "sentence1": "جميرا الثالثة", "sentence2": "Jumeirah Third", "label": 1, "kind": "same_place"}
+{"id": "p01152", "sentence1": "جميرا الثالثه", "sentence2": "JUMEIRA THIRD", "label": 1, "kind": "same_place"}
+{"id": "p01153", "sentence1": "جميرا الثالثه", "sentence2": "Jumeirah", "label": 0, "kind": "nearest_english"}
+{"id": "p01154", "sentence1": "جميرا الثالثه", "sentence2": "Jumeirah Third", "label": 1, "kind": "same_place"}
+{"id": "p01155", "sentence1": "جميرا الثانية", "sentence2": "JUMEIRA SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01156", "sentence1": "جميرا الثانية", "sentence2": "Jumeirah", "label": 0, "kind": "nearest_english"}
+{"id": "p01157", "sentence1": "جميرا الثانية", "sentence2": "Jumeirah Second", "label": 1, "kind": "same_place"}
+{"id": "p01158", "sentence1": "جميرا الثانيه", "sentence2": "JUMEIRA ISLAND 2", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01159", "sentence1": "جميرا الثانيه", "sentence2": "JUMEIRA SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01160", "sentence1": "جميرا الثانيه", "sentence2": "JUMEIRA THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01161", "sentence1": "جميرا الثانيه", "sentence2": "Jumeirah", "label": 0, "kind": "nearest_english"}
+{"id": "p01162", "sentence1": "جميرا الثانيه", "sentence2": "Jumeirah Second", "label": 1, "kind": "same_place"}
+{"id": "p01163", "sentence1": "جميرا الثانيه", "sentence2": "Jumeirah Third", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01164", "sentence1": "جميرا باي", "sentence2": "Island 2", "label": 1, "kind": "same_place"}
+{"id": "p01165", "sentence1": "جميرا باي", "sentence2": "JUMEIRA BAY", "label": 1, "kind": "same_place"}
+{"id": "p01166", "sentence1": "جميرا باي", "sentence2": "Jumeira Island 2", "label": 0, "kind": "nearest_english"}
+{"id": "p01167", "sentence1": "حتا", "sentence2": "HATTA", "label": 1, "kind": "same_place"}
+{"id": "p01168", "sentence1": "حتا", "sentence2": "HEFAIR", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01169", "sentence1": "حتا", "sentence2": "Hafair", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01170", "sentence1": "حدائق الشيخ محمد بن راشد", "sentence2": "HADAEQ SHEIKH MOHAMMED BIN RASHID", "label": 1, "kind": "same_place"}
+{"id": "p01171", "sentence1": "حدائق الشيخ محمد بن راشد", "sentence2": "Mohammed Bin Zayed 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01172", "sentence1": "حصيان الأولى", "sentence2": "HESSYAN FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01173", "sentence1": "حصيان الأولى", "sentence2": "Hessyan Second", "label": 0, "kind": "nearest_english"}
+{"id": "p01174", "sentence1": "حصيان الاولى", "sentence2": "HESSYAN FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01175", "sentence1": "حصيان الاولى", "sentence2": "Hessyan Second", "label": 0, "kind": "nearest_english"}
+{"id": "p01176", "sentence1": "حصيان الثانية", "sentence2": "HESSYAN SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01177", "sentence1": "حصيان الثانية", "sentence2": "Hessyan First", "label": 0, "kind": "nearest_english"}
+{"id": "p01178", "sentence1": "حفير", "sentence2": "HATTA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01179", "sentence1": "حفير", "sentence2": "HEFAIR", "label": 1, "kind": "same_place"}
+{"id": "p01180", "sentence1": "حفير", "sentence2": "Hafair", "label": 1, "kind": "same_place"}
+{"id": "p01181", "sentence1": "حفير", "sentence2": "Hatta", "label": 0, "kind": "nearest_english"}
+{"id": "p01182", "sentence1": "خور فكان", "sentence2": "Al Khawaneej", "label": 0, "kind": "nearest_english"}
+{"id": "p01183", "sentence1": "خور فكان", "sentence2": "Khawr Fakkān", "label": 1, "kind": "same_place"}
+{"id": "p01184", "sentence1": "خور فكان", "sentence2": "Khor Fakhan", "label": 1, "kind": "same_place"}
+{"id": "p01185", "sentence1": "خور فكان", "sentence2": "Khor Fakkan", "label": 1, "kind": "same_place"}
+{"id": "p01186", "sentence1": "خور فكان", "sentence2": "Khor al Fakhan", "label": 1, "kind": "same_place"}
+{"id": "p01187", "sentence1": "خور فكان", "sentence2": "Khor al Fakkan", "label": 1, "kind": "same_place"}
+{"id": "p01188", "sentence1": "خور فكان", "sentence2": "Khorfakan", "label": 1, "kind": "same_place"}
+{"id": "p01189", "sentence1": "داس", "sentence2": "Dalmah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01190", "sentence1": "داس", "sentence2": "Dalmā", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01191", "sentence1": "داس", "sentence2": "Dās", "label": 1, "kind": "same_place"}
+{"id": "p01192", "sentence1": "دبي", "sentence2": "Bur Dubai", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01193", "sentence1": "دبي", "sentence2": "Dubai", "label": 1, "kind": "same_place"}
+{"id": "p01194", "sentence1": "دبي", "sentence2": "Dubayy", "label": 1, "kind": "same_place"}
+{"id": "p01195", "sentence1": "دبي", "sentence2": "Dās", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01196", "sentence1": "دبي", "sentence2": "MARSA DUBAI", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01197", "sentence1": "دلما", "sentence2": "Dalmah", "label": 1, "kind": "same_place"}
+{"id": "p01198", "sentence1": "دلما", "sentence2": "Dalmā", "label": 1, "kind": "same_place"}
+{"id": "p01199", "sentence1": "دلما", "sentence2": "Dās", "label": 0, "kind": "nearest_english"}
+{"id": "p01200", "sentence1": "رأس الخور الصناعية الأولى", "sentence2": "RAS AL KHOR IND. FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01201", "sentence1": "رأس الخور الصناعية الأولى", "sentence2": "Ras Al Khor Industrial First", "label": 1, "kind": "same_place"}
+{"id": "p01202", "sentence1": "رأس الخور الصناعية الأولى", "sentence2": "Ras Al Khor Industrial Third", "label": 0, "kind": "nearest_english"}
+{"id": "p01203", "sentence1": "رأس الخور الصناعية الثالثة", "sentence2": "RAS AL KHOR IND. THIRD", "label": 1, "kind": "same_place"}
+{"id": "p01204", "sentence1": "رأس الخور الصناعية الثالثة", "sentence2": "Ras Al Khor Industrial First", "label": 0, "kind": "nearest_english"}
+{"id": "p01205", "sentence1": "رأس الخور الصناعية الثالثة", "sentence2": "Ras Al Khor Industrial Third", "label": 1, "kind": "same_place"}
+{"id": "p01206", "sentence1": "رأس الخور الصناعية الثانية", "sentence2": "RAS AL KHOR IND. SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01207", "sentence1": "رأس الخور الصناعية الثانية", "sentence2": "Ras Al Khor Industrial First", "label": 0, "kind": "nearest_english"}
+{"id": "p01208", "sentence1": "رأس الخور الصناعية الثانية", "sentence2": "Ras Al Khor Industrial Second", "label": 1, "kind": "same_place"}
+{"id": "p01209", "sentence1": "رأس الخيمة", "sentence2": "RAS AL KHOR", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01210", "sentence1": "رأس الخيمة", "sentence2": "Ras Al Khaimah", "label": 1, "kind": "same_place"}
+{"id": "p01211", "sentence1": "رأس الخيمة", "sentence2": "Ras Al Khor", "label": 0, "kind": "nearest_english"}
+{"id": "p01212", "sentence1": "رأس الخيمة", "sentence2": "Ras al Khaima", "label": 1, "kind": "same_place"}
+{"id": "p01213", "sentence1": "رأس الخيمة", "sentence2": "Ra’s al Khaymah", "label": 1, "kind": "same_place"}
+{"id": "p01214", "sentence1": "راس الخور", "sentence2": "Khawr Fakkān", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01215", "sentence1": "راس الخور", "sentence2": "Khor Fakhan", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01216", "sentence1": "راس الخور", "sentence2": "Khor Fakkan", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01217", "sentence1": "راس الخور", "sentence2": "Khor al Fakhan", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01218", "sentence1": "راس الخور", "sentence2": "Khor al Fakkan", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01219", "sentence1": "راس الخور", "sentence2": "Khorfakan", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01220", "sentence1": "راس الخور", "sentence2": "RAS AL KHOR", "label": 1, "kind": "same_place"}
+{"id": "p01221", "sentence1": "راس الخور", "sentence2": "Ras Al Khaimah", "label": 0, "kind": "nearest_english"}
+{"id": "p01222", "sentence1": "راس الخور", "sentence2": "Ras al Khaima", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01223", "sentence1": "راس الخور", "sentence2": "Ra’s al Khaymah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01224", "sentence1": "راس الخور الصناعيه الاولى", "sentence2": "RAS AL KHOR IND. FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01225", "sentence1": "راس الخور الصناعيه الاولى", "sentence2": "Ras Al Khor Industrial First", "label": 1, "kind": "same_place"}
+{"id": "p01226", "sentence1": "راس الخور الصناعيه الاولى", "sentence2": "Ras Al Khor Industrial Third", "label": 0, "kind": "nearest_english"}
+{"id": "p01227", "sentence1": "راس الخور الصناعيه الثالثه", "sentence2": "RAS AL KHOR IND. SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01228", "sentence1": "راس الخور الصناعيه الثالثه", "sentence2": "RAS AL KHOR IND. THIRD", "label": 1, "kind": "same_place"}
+{"id": "p01229", "sentence1": "راس الخور الصناعيه الثالثه", "sentence2": "Ras Al Khor Industrial First", "label": 0, "kind": "nearest_english"}
+{"id": "p01230", "sentence1": "راس الخور الصناعيه الثالثه", "sentence2": "Ras Al Khor Industrial Second", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01231", "sentence1": "راس الخور الصناعيه الثالثه", "sentence2": "Ras Al Khor Industrial Third", "label": 1, "kind": "same_place"}
+{"id": "p01232", "sentence1": "راس الخور الصناعيه الثانيه", "sentence2": "RAS AL KHOR IND. FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01233", "sentence1": "راس الخور الصناعيه الثانيه", "sentence2": "RAS AL KHOR IND. SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01234", "sentence1": "راس الخور الصناعيه الثانيه", "sentence2": "RAS AL KHOR IND. THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01235", "sentence1": "راس الخور الصناعيه الثانيه", "sentence2": "Ras Al Khor Industrial First", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01236", "sentence1": "راس الخور الصناعيه الثانيه", "sentence2": "Ras Al Khor Industrial Second", "label": 1, "kind": "same_place"}
+{"id": "p01237", "sentence1": "راس الخور الصناعيه الثانيه", "sentence2": "Ras Al Khor Industrial Third", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01238", "sentence1": "رقة البطين", "sentence2": "Al Buteen", "label": 0, "kind": "nearest_english"}
+{"id": "p01239", "sentence1": "رقة البطين", "sentence2": "RIGGAT AL BUTEEN", "label": 1, "kind": "same_place"}
+{"id": "p01240", "sentence1": "رقة البطين", "sentence2": "Rega Al Buteen", "label": 1, "kind": "same_place"}
+{"id": "p01241", "sentence1": "رقعه مسالى", "sentence2": "Anakhali", "label": 0, "kind": "nearest_english"}
+{"id": "p01242", "sentence1": "رقعه مسالى", "sentence2": "Riqat Masali", "label": 1, "kind": "same_place"}
+{"id": "p01243", "sentence1": "رقه البطين", "sentence2": "AL BUTEEN", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01244", "sentence1": "رقه البطين", "sentence2": "Al Buteen", "label": 0, "kind": "nearest_english"}
+{"id": "p01245", "sentence1": "رقه البطين", "sentence2": "RIGGAT AL BUTEEN", "label": 1, "kind": "same_place"}
+{"id": "p01246", "sentence1": "رقه البطين", "sentence2": "Rega Al Buteen", "label": 1, "kind": "same_place"}
+{"id": "p01247", "sentence1": "رقه البطين", "sentence2": "Riqat Masali", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01248", "sentence1": "رماح", "sentence2": "REMAH", "label": 1, "kind": "same_place"}
+{"id": "p01249", "sentence1": "رماح", "sentence2": "Ras Al Khaimah", "label": 0, "kind": "nearest_english"}
+{"id": "p01250", "sentence1": "رماح", "sentence2": "YARAAH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01251", "sentence1": "زركوه", "sentence2": "Az Zarqā’", "label": 1, "kind": "same_place"}
+{"id": "p01252", "sentence1": "زركوه", "sentence2": "Zahya", "label": 0, "kind": "nearest_english"}
+{"id": "p01253", "sentence1": "زركوه", "sentence2": "Zareeba Duviya", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01254", "sentence1": "زركوه", "sentence2": "Zarkā", "label": 1, "kind": "same_place"}
+{"id": "p01255", "sentence1": "زركوه", "sentence2": "Zirko", "label": 1, "kind": "same_place"}
+{"id": "p01256", "sentence1": "زركوه", "sentence2": "Zirkūh", "label": 1, "kind": "same_place"}
+{"id": "p01257", "sentence1": "زركوه", "sentence2": "Zīrkū", "label": 1, "kind": "same_place"}
+{"id": "p01258", "sentence1": "زريبه دوييه", "sentence2": "Az Zarqā’", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01259", "sentence1": "زريبه دوييه", "sentence2": "Zahya", "label": 0, "kind": "nearest_english"}
+{"id": "p01260", "sentence1": "زريبه دوييه", "sentence2": "Zareeba Duviya", "label": 1, "kind": "same_place"}
+{"id": "p01261", "sentence1": "زريبه دوييه", "sentence2": "Zarkā", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01262", "sentence1": "زريبه دوييه", "sentence2": "Zirko", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01263", "sentence1": "زريبه دوييه", "sentence2": "Zirkūh", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01264", "sentence1": "زريبه دوييه", "sentence2": "Zīrkū", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01265", "sentence1": "زعبيل الأولى", "sentence2": "ZAA'BEEL FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01266", "sentence1": "زعبيل الأولى", "sentence2": "ZAA`BEEL FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01267", "sentence1": "زعبيل الأولى", "sentence2": "ZA`ABEEL FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01268", "sentence1": "زعبيل الأولى", "sentence2": "Zaabeel First", "label": 1, "kind": "same_place"}
+{"id": "p01269", "sentence1": "زعبيل الأولى", "sentence2": "Zaabeel Second", "label": 0, "kind": "nearest_english"}
+{"id": "p01270", "sentence1": "زعبيل الاولى", "sentence2": "ZAA'BEEL FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01271", "sentence1": "زعبيل الاولى", "sentence2": "ZAA'BEEL SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01272", "sentence1": "زعبيل الاولى", "sentence2": "ZAA`BEEL FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01273", "sentence1": "زعبيل الاولى", "sentence2": "ZAA`BEEL SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01274", "sentence1": "زعبيل الاولى", "sentence2": "ZA`ABEEL FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01275", "sentence1": "زعبيل الاولى", "sentence2": "ZA`ABEEL SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01276", "sentence1": "زعبيل الاولى", "sentence2": "Zaabeel First", "label": 1, "kind": "same_place"}
+{"id": "p01277", "sentence1": "زعبيل الاولى", "sentence2": "Zaabeel Second", "label": 0, "kind": "nearest_english"}
+{"id": "p01278", "sentence1": "زعبيل الاولى", "sentence2": "Zabeel East", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01279", "sentence1": "زعبيل الثانية", "sentence2": "ZAA'BEEL SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01280", "sentence1": "زعبيل الثانية", "sentence2": "ZAA`BEEL SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01281", "sentence1": "زعبيل الثانية", "sentence2": "ZA`ABEEL SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01282", "sentence1": "زعبيل الثانية", "sentence2": "Zaabeel First", "label": 0, "kind": "nearest_english"}
+{"id": "p01283", "sentence1": "زعبيل الثانية", "sentence2": "Zaabeel Second", "label": 1, "kind": "same_place"}
+{"id": "p01284", "sentence1": "زعبيل الثانيه", "sentence2": "ZAA'BEEL FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01285", "sentence1": "زعبيل الثانيه", "sentence2": "ZAA'BEEL SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01286", "sentence1": "زعبيل الثانيه", "sentence2": "ZAA`BEEL FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01287", "sentence1": "زعبيل الثانيه", "sentence2": "ZAA`BEEL SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01288", "sentence1": "زعبيل الثانيه", "sentence2": "ZA`ABEEL FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01289", "sentence1": "زعبيل الثانيه", "sentence2": "ZA`ABEEL SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01290", "sentence1": "زعبيل الثانيه", "sentence2": "Zaabeel First", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01291", "sentence1": "زعبيل الثانيه", "sentence2": "Zaabeel Second", "label": 1, "kind": "same_place"}
+{"id": "p01292", "sentence1": "زعبيل شرق", "sentence2": "Zaabeel First", "label": 0, "kind": "nearest_english"}
+{"id": "p01293", "sentence1": "زعبيل شرق", "sentence2": "Zabeel East", "label": 1, "kind": "same_place"}
+{"id": "p01294", "sentence1": "سكه الخيل", "sentence2": "Sikka Al Khail", "label": 1, "kind": "same_place"}
+{"id": "p01295", "sentence1": "سكه الخيل", "sentence2": "Sikkat Al Khail North", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01296", "sentence1": "سكه الخيل", "sentence2": "Sikkat Al Khail South", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01297", "sentence1": "سكه الخيل", "sentence2": "Souq Sikkat Al Khail", "label": 0, "kind": "nearest_english"}
+{"id": "p01298", "sentence1": "سكه الخيل جنوب", "sentence2": "Sikkat Al Khail South", "label": 1, "kind": "same_place"}
+{"id": "p01299", "sentence1": "سكه الخيل جنوب", "sentence2": "Souq Sikkat Al Khail", "label": 0, "kind": "nearest_english"}
+{"id": "p01300", "sentence1": "سكه الخيل شمال", "sentence2": "Sikkat Al Khail North", "label": 1, "kind": "same_place"}
+{"id": "p01301", "sentence1": "سكه الخيل شمال", "sentence2": "Sikkat Al Khail South", "label": 0, "kind": "nearest_english"}
+{"id": "p01302", "sentence1": "سوق التمر", "sentence2": "Al-Souq Al-Muqayatah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01303", "sentence1": "سوق التمر", "sentence2": "Souq Al-Lariyyah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01304", "sentence1": "سوق التمر", "sentence2": "Souq Al-Tamar", "label": 1, "kind": "same_place"}
+{"id": "p01305", "sentence1": "سوق اللاريه", "sentence2": "Souq Al-Lariyyah", "label": 1, "kind": "same_place"}
+{"id": "p01306", "sentence1": "سوق اللاريه", "sentence2": "Souq Al-Tamar", "label": 0, "kind": "nearest_english"}
+{"id": "p01307", "sentence1": "سوق المخايطه", "sentence2": "Al-Souq Al-Muqayatah", "label": 1, "kind": "same_place"}
+{"id": "p01308", "sentence1": "سوق المخايطه", "sentence2": "Souq Al-Lariyyah", "label": 0, "kind": "nearest_english"}
+{"id": "p01309", "sentence1": "سوق سكه الخيل", "sentence2": "Sikka Al Khail", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01310", "sentence1": "سوق سكه الخيل", "sentence2": "Sikkat Al Khail South", "label": 0, "kind": "nearest_english"}
+{"id": "p01311", "sentence1": "سوق سكه الخيل", "sentence2": "Souq Sikkat Al Khail", "label": 1, "kind": "same_place"}
+{"id": "p01312", "sentence1": "سيح الدحل", "sentence2": "Al Yas", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01313", "sentence1": "سيح الدحل", "sentence2": "Jezirat Yas", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01314", "sentence1": "سيح الدحل", "sentence2": "SAIH AL DAHAL", "label": 1, "kind": "same_place"}
+{"id": "p01315", "sentence1": "سيح الدحل", "sentence2": "SAIH AL SALAM", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01316", "sentence1": "سيح الدحل", "sentence2": "Saih Aldahal", "label": 1, "kind": "same_place"}
+{"id": "p01317", "sentence1": "سيح الدحل", "sentence2": "Saih Alsalam", "label": 0, "kind": "nearest_english"}
+{"id": "p01318", "sentence1": "سيح الدحل", "sentence2": "Sir Banias", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01319", "sentence1": "سيح الدحل", "sentence2": "Sir Beni Yas", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01320", "sentence1": "سيح الدحل", "sentence2": "Sīr Banī Yās", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01321", "sentence1": "سيح الدحل", "sentence2": "Yas", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01322", "sentence1": "سيح السلم", "sentence2": "SAIH AL DAHAL", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01323", "sentence1": "سيح السلم", "sentence2": "SAIH AL SALAM", "label": 1, "kind": "same_place"}
+{"id": "p01324", "sentence1": "سيح السلم", "sentence2": "Saih Aldahal", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01325", "sentence1": "سيح السلم", "sentence2": "Saih Alsalam", "label": 1, "kind": "same_place"}
+{"id": "p01326", "sentence1": "سيح شعيب 1", "sentence2": "SAIH ASHAEIB 2", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01327", "sentence1": "سيح شعيب 1", "sentence2": "SAIH SHUA'ALAH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01328", "sentence1": "سيح شعيب 1", "sentence2": "SAIH SHUAIB 1", "label": 1, "kind": "same_place"}
+{"id": "p01329", "sentence1": "سيح شعيب 1", "sentence2": "SAIH SHUAIB 2", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01330", "sentence1": "سيح شعيب 1", "sentence2": "SAIH SHUAIB 3", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01331", "sentence1": "سيح شعيب 1", "sentence2": "SAIH SHUAIB 4", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01332", "sentence1": "سيح شعيب 1", "sentence2": "Saih Shuaelah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01333", "sentence1": "سيح شعيب 1", "sentence2": "Saih Shuaib 2", "label": 0, "kind": "nearest_english"}
+{"id": "p01334", "sentence1": "سيح شعيب 2", "sentence2": "SAIH ASHAEIB 2", "label": 1, "kind": "same_place"}
+{"id": "p01335", "sentence1": "سيح شعيب 2", "sentence2": "SAIH SHUAIB 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01336", "sentence1": "سيح شعيب 2", "sentence2": "SAIH SHUAIB 2", "label": 1, "kind": "same_place"}
+{"id": "p01337", "sentence1": "سيح شعيب 2", "sentence2": "Saih Shuaib 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01338", "sentence1": "سيح شعيب 3", "sentence2": "SAIH SHUAIB 3", "label": 1, "kind": "same_place"}
+{"id": "p01339", "sentence1": "سيح شعيب 3", "sentence2": "Saih Shuaib 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01340", "sentence1": "سيح شعيب 4", "sentence2": "SAIH SHUAIB 4", "label": 1, "kind": "same_place"}
+{"id": "p01341", "sentence1": "سيح شعيب 4", "sentence2": "Saih Shuaib 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01342", "sentence1": "سيح شعيله", "sentence2": "SAIH SHUA'ALAH", "label": 1, "kind": "same_place"}
+{"id": "p01343", "sentence1": "سيح شعيله", "sentence2": "Saih Shuaelah", "label": 1, "kind": "same_place"}
+{"id": "p01344", "sentence1": "سيح شعيله", "sentence2": "Saih Shuaib 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01345", "sentence1": "سير بني ياس", "sentence2": "Al Yas", "label": 1, "kind": "same_place"}
+{"id": "p01346", "sentence1": "سير بني ياس", "sentence2": "Jezirat Yas", "label": 1, "kind": "same_place"}
+{"id": "p01347", "sentence1": "سير بني ياس", "sentence2": "Sir Banias", "label": 1, "kind": "same_place"}
+{"id": "p01348", "sentence1": "سير بني ياس", "sentence2": "Sir Beni Yas", "label": 1, "kind": "same_place"}
+{"id": "p01349", "sentence1": "سير بني ياس", "sentence2": "Sīr Banī Yās", "label": 1, "kind": "same_place"}
+{"id": "p01350", "sentence1": "سير بني ياس", "sentence2": "Yas", "label": 1, "kind": "same_place"}
+{"id": "p01351", "sentence1": "سير بني ياس", "sentence2": "Yasmeen", "label": 0, "kind": "nearest_english"}
+{"id": "p01352", "sentence1": "طريق ابوظبى", "sentence2": "Abu Dhabi", "label": 0, "kind": "nearest_english"}
+{"id": "p01353", "sentence1": "طريق ابوظبى", "sentence2": "Tareeq Abu Dhabi", "label": 1, "kind": "same_place"}
+{"id": "p01354", "sentence1": "طريق العوير", "sentence2": "Al-Aweer", "label": 0, "kind": "nearest_english"}
+{"id": "p01355", "sentence1": "طريق العوير", "sentence2": "Tareeq Abu Dhabi", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01356", "sentence1": "طريق العوير", "sentence2": "Tareeq Al Aweer", "label": 1, "kind": "same_place"}
+{"id": "p01357", "sentence1": "طوى الصايغ", "sentence2": "Al Safaa", "label": 0, "kind": "nearest_english"}
+{"id": "p01358", "sentence1": "طوى الصايغ", "sentence2": "Tawaa Al Sayegh", "label": 1, "kind": "same_place"}
+{"id": "p01359", "sentence1": "طوى الفقع", "sentence2": "AL FAGAA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01360", "sentence1": "طوى الفقع", "sentence2": "AL FAGA`A", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01361", "sentence1": "طوى الفقع", "sentence2": "Al Faga'A", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01362", "sentence1": "طوى الفقع", "sentence2": "Tawaa Al Sayegh", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01363", "sentence1": "طوى الفقع", "sentence2": "Tawi Al Muraqqab", "label": 0, "kind": "nearest_english"}
+{"id": "p01364", "sentence1": "طوى الفقع", "sentence2": "Tawi Alfuqa", "label": 1, "kind": "same_place"}
+{"id": "p01365", "sentence1": "طوى مرقب", "sentence2": "MARGAB", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01366", "sentence1": "طوى مرقب", "sentence2": "Muragab", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01367", "sentence1": "طوى مرقب", "sentence2": "Tawi Al Muraqqab", "label": 1, "kind": "same_place"}
+{"id": "p01368", "sentence1": "طوى مرقب", "sentence2": "Tawi Alfuqa", "label": 0, "kind": "nearest_english"}
+{"id": "p01369", "sentence1": "عجمان", "sentence2": "Ajman", "label": 1, "kind": "same_place"}
+{"id": "p01370", "sentence1": "عجمان", "sentence2": "Ajman Industrial 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01371", "sentence1": "عجمان", "sentence2": "‘Ajmān", "label": 1, "kind": "same_place"}
+{"id": "p01372", "sentence1": "عجمان الصناعية 1", "sentence2": "Ajman", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01373", "sentence1": "عجمان الصناعية 1", "sentence2": "Ajman Industrial 1", "label": 1, "kind": "same_place"}
+{"id": "p01374", "sentence1": "عجمان الصناعية 1", "sentence2": "Ajman Industrial 2", "label": 0, "kind": "nearest_english"}
+{"id": "p01375", "sentence1": "عجمان الصناعية 1", "sentence2": "‘Ajmān", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01376", "sentence1": "عجمان الصناعية 2", "sentence2": "Ajman Industrial 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01377", "sentence1": "عجمان الصناعية 2", "sentence2": "Ajman Industrial 2", "label": 1, "kind": "same_place"}
+{"id": "p01378", "sentence1": "عود المطينة", "sentence2": "OUD AL MUTEENA", "label": 1, "kind": "same_place"}
+{"id": "p01379", "sentence1": "عود المطينة", "sentence2": "Oud Al Muteena", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01380", "sentence1": "عود المطينه", "sentence2": "AL MUTEENA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01381", "sentence1": "عود المطينه", "sentence2": "OUD AL MUTEENA", "label": 0, "kind": "nearest_english"}
+{"id": "p01382", "sentence1": "عود المطينه", "sentence2": "OUD METHA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01383", "sentence1": "عود المطينه", "sentence2": "Oud Al Muteena", "label": 1, "kind": "same_place"}
+{"id": "p01384", "sentence1": "عود ميثا", "sentence2": "OUD METHA", "label": 1, "kind": "same_place"}
+{"id": "p01385", "sentence1": "عود ميثا", "sentence2": "Oud Al Muteena", "label": 0, "kind": "nearest_english"}
+{"id": "p01386", "sentence1": "عود ميثاء", "sentence2": "OUD METHA", "label": 1, "kind": "same_place"}
+{"id": "p01387", "sentence1": "عود ميثاء", "sentence2": "Oud Al Muteena", "label": 0, "kind": "nearest_english"}
+{"id": "p01388", "sentence1": "عيال ناصر", "sentence2": "AYAL NASIR", "label": 1, "kind": "same_place"}
+{"id": "p01389", "sentence1": "عيال ناصر", "sentence2": "Al Eyas", "label": 0, "kind": "nearest_english"}
+{"id": "p01390", "sentence1": "عيال ناصر", "sentence2": "Eyal Nasser", "label": 1, "kind": "same_place"}
+{"id": "p01391", "sentence1": "غدير الطير", "sentence2": "GHADEER AL TAIR", "label": 1, "kind": "same_place"}
+{"id": "p01392", "sentence1": "غدير الطير", "sentence2": "GHADEER BARASHY", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01393", "sentence1": "غدير الطير", "sentence2": "Ghadeer Barashy", "label": 0, "kind": "nearest_english"}
+{"id": "p01394", "sentence1": "غدير براشي", "sentence2": "GHADEER AL TAIR", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01395", "sentence1": "غدير براشي", "sentence2": "GHADEER BARASHY", "label": 1, "kind": "same_place"}
+{"id": "p01396", "sentence1": "غدير براشي", "sentence2": "Ghadeer Al tair", "label": 0, "kind": "nearest_english"}
+{"id": "p01397", "sentence1": "قريطيسه", "sentence2": "GRAYTEESAH", "label": 1, "kind": "same_place"}
+{"id": "p01398", "sentence1": "قريطيسه", "sentence2": "Zorah", "label": 0, "kind": "nearest_english"}
+{"id": "p01399", "sentence1": "كلبا", "sentence2": "Al Karama", "label": 0, "kind": "nearest_english"}
+{"id": "p01400", "sentence1": "كلبا", "sentence2": "Kalbah", "label": 1, "kind": "same_place"}
+{"id": "p01401", "sentence1": "كلبا", "sentence2": "Kalbā", "label": 1, "kind": "same_place"}
+{"id": "p01402", "sentence1": "كورنيش ديره", "sentence2": "AL CORNICHE", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01403", "sentence1": "كورنيش ديره", "sentence2": "Al-Cornich", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01404", "sentence1": "كورنيش ديره", "sentence2": "CORNICHE DEIRA", "label": 1, "kind": "same_place"}
+{"id": "p01405", "sentence1": "كورنيش ديره", "sentence2": "Cornich Deira", "label": 1, "kind": "same_place"}
+{"id": "p01406", "sentence1": "لهباب", "sentence2": "LEHBAB FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01407", "sentence1": "لهباب", "sentence2": "LEHBAB SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01408", "sentence1": "لهباب", "sentence2": "Lehbab", "label": 1, "kind": "same_place"}
+{"id": "p01409", "sentence1": "لهباب", "sentence2": "Lehbab First", "label": 0, "kind": "nearest_english"}
+{"id": "p01410", "sentence1": "لهباب الأولى", "sentence2": "LEHBAB FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01411", "sentence1": "لهباب الأولى", "sentence2": "Lehbab", "label": 0, "kind": "nearest_english"}
+{"id": "p01412", "sentence1": "لهباب الاولى", "sentence2": "LEHBAB FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01413", "sentence1": "لهباب الاولى", "sentence2": "Lehbab", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01414", "sentence1": "لهباب الثانية", "sentence2": "LEHBAB SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01415", "sentence1": "لهباب الثانية", "sentence2": "Lehbab", "label": 0, "kind": "nearest_english"}
+{"id": "p01416", "sentence1": "ليوارة 1", "sentence2": "Liwara 1", "label": 1, "kind": "same_place"}
+{"id": "p01417", "sentence1": "ليوارة 1", "sentence2": "Liwara 2", "label": 0, "kind": "nearest_english"}
+{"id": "p01418", "sentence1": "ليوارة 2", "sentence2": "Liwara 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01419", "sentence1": "ليوارة 2", "sentence2": "Liwara 2", "label": 1, "kind": "same_place"}
+{"id": "p01420", "sentence1": "مجمع دبي للاستثمار الأول", "sentence2": "DUBAI INVESTMENT PARK FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01421", "sentence1": "مجمع دبي للاستثمار الأول", "sentence2": "Dubai Investment Park Second", "label": 0, "kind": "nearest_english"}
+{"id": "p01422", "sentence1": "مجمع دبي للاستثمار الاول", "sentence2": "DUBAI INVESTMENT PARK FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01423", "sentence1": "مجمع دبي للاستثمار الاول", "sentence2": "DUBAI INVESTMENT PARK SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01424", "sentence1": "مجمع دبي للاستثمار الاول", "sentence2": "Dubai Investment Park Second", "label": 0, "kind": "nearest_english"}
+{"id": "p01425", "sentence1": "مجمع دبي للاستثمار الثاني", "sentence2": "DUBAI INVESTMENT PARK FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01426", "sentence1": "مجمع دبي للاستثمار الثاني", "sentence2": "DUBAI INVESTMENT PARK SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01427", "sentence1": "مجمع دبي للاستثمار الثاني", "sentence2": "Dubai Investment Park First", "label": 0, "kind": "nearest_english"}
+{"id": "p01428", "sentence1": "محمد بن زايد 1", "sentence2": "HADAEQ SHEIKH MOHAMMED BIN RASHID", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01429", "sentence1": "محمد بن زايد 1", "sentence2": "Mohammed Bin Zayed 1", "label": 1, "kind": "same_place"}
+{"id": "p01430", "sentence1": "محمد بن زايد 1", "sentence2": "Mohammed Bin Zayed 2", "label": 0, "kind": "nearest_english"}
+{"id": "p01431", "sentence1": "محمد بن زايد 2", "sentence2": "Mohammed Bin Zayed 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01432", "sentence1": "محمد بن زايد 2", "sentence2": "Mohammed Bin Zayed 2", "label": 1, "kind": "same_place"}
+{"id": "p01433", "sentence1": "محيصنة الأولى", "sentence2": "MUHAISNAH FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01434", "sentence1": "محيصنة الأولى", "sentence2": "Muhaisanah Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p01435", "sentence1": "محيصنة الأولى", "sentence2": "Muhaisanah First", "label": 1, "kind": "same_place"}
+{"id": "p01436", "sentence1": "محيصنة الثالثة", "sentence2": "MUHAISANAH THIRD", "label": 1, "kind": "same_place"}
+{"id": "p01437", "sentence1": "محيصنة الثالثة", "sentence2": "Muhaisanah Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p01438", "sentence1": "محيصنة الثانية", "sentence2": "MUHAISANAH SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01439", "sentence1": "محيصنة الثانية", "sentence2": "Muhaisanah Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p01440", "sentence1": "محيصنة الخامسة", "sentence2": "MUHAISANAH FIFTH", "label": 1, "kind": "same_place"}
+{"id": "p01441", "sentence1": "محيصنة الخامسة", "sentence2": "Muhaisanah First", "label": 0, "kind": "nearest_english"}
+{"id": "p01442", "sentence1": "محيصنة الرابعة", "sentence2": "MUHAISANAH FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p01443", "sentence1": "محيصنة الرابعة", "sentence2": "Muhaisanah Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p01444", "sentence1": "محيصنه", "sentence2": "Al-Muhaisnah North", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01445", "sentence1": "محيصنه", "sentence2": "MUHAISANAH FIFTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01446", "sentence1": "محيصنه", "sentence2": "MUHAISANAH FOURTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01447", "sentence1": "محيصنه", "sentence2": "MUHAISNAH FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01448", "sentence1": "محيصنه", "sentence2": "Muhaisanah First", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01449", "sentence1": "محيصنه", "sentence2": "Muhaisna", "label": 1, "kind": "same_place"}
+{"id": "p01450", "sentence1": "محيصنه الاولى", "sentence2": "MUHAISNAH FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01451", "sentence1": "محيصنه الاولى", "sentence2": "Muhaisanah Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p01452", "sentence1": "محيصنه الاولى", "sentence2": "Muhaisanah First", "label": 1, "kind": "same_place"}
+{"id": "p01453", "sentence1": "محيصنه الثالثه", "sentence2": "MUHAISANAH SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01454", "sentence1": "محيصنه الثالثه", "sentence2": "MUHAISANAH THIRD", "label": 1, "kind": "same_place"}
+{"id": "p01455", "sentence1": "محيصنه الثالثه", "sentence2": "Muhaisanah Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p01456", "sentence1": "محيصنه الثانيه", "sentence2": "MUHAISANAH SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01457", "sentence1": "محيصنه الثانيه", "sentence2": "MUHAISANAH THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01458", "sentence1": "محيصنه الثانيه", "sentence2": "Muhaisanah Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p01459", "sentence1": "محيصنه الرابعه", "sentence2": "MUHAISANAH FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p01460", "sentence1": "محيصنه الرابعه", "sentence2": "Muhaisanah Fifth", "label": 0, "kind": "nearest_english"}
+{"id": "p01461", "sentence1": "محيصنه شمال", "sentence2": "Al-Muhaisnah North", "label": 1, "kind": "same_place"}
+{"id": "p01462", "sentence1": "محيصنه شمال", "sentence2": "Muhaisna", "label": 0, "kind": "nearest_english"}
+{"id": "p01463", "sentence1": "مدينة المطار", "sentence2": "Festival City First", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01464", "sentence1": "مدينة المطار", "sentence2": "MADINAT AL MATAAR", "label": 1, "kind": "same_place"}
+{"id": "p01465", "sentence1": "مدينة المطار", "sentence2": "MADINAT DUBAI AL MELAHEYAH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01466", "sentence1": "مدينة المطار", "sentence2": "Madinat Dubai Almelaheyah", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01467", "sentence1": "مدينة المطار", "sentence2": "Madinat Hind 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01468", "sentence1": "مدينة المهرجان الأولى", "sentence2": "Al Goze First", "label": 0, "kind": "nearest_english"}
+{"id": "p01469", "sentence1": "مدينة المهرجان الأولى", "sentence2": "Festival City First", "label": 1, "kind": "same_place"}
+{"id": "p01470", "sentence1": "مدينة المهرجان الأولى", "sentence2": "MADINAT AL MATAAR", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01471", "sentence1": "مدينة دبي الملاحية", "sentence2": "MADINAT DUBAI AL MELAHEYAH", "label": 1, "kind": "same_place"}
+{"id": "p01472", "sentence1": "مدينة دبي الملاحية", "sentence2": "Madinat Al Mataar", "label": 0, "kind": "nearest_english"}
+{"id": "p01473", "sentence1": "مدينة دبي الملاحية", "sentence2": "Madinat Dubai Almelaheyah", "label": 1, "kind": "same_place"}
+{"id": "p01474", "sentence1": "مدينة لطيفة", "sentence2": "MADINAT LATIFA", "label": 1, "kind": "same_place"}
+{"id": "p01475", "sentence1": "مدينة لطيفة", "sentence2": "Madinat Hind 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01476", "sentence1": "مدينة هند 1", "sentence2": "MADINAT HIND 1", "label": 1, "kind": "same_place"}
+{"id": "p01477", "sentence1": "مدينة هند 1", "sentence2": "MADINAT HIND 2", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01478", "sentence1": "مدينة هند 1", "sentence2": "MADINAT HIND 3", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01479", "sentence1": "مدينة هند 1", "sentence2": "MADINAT HIND 4", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01480", "sentence1": "مدينة هند 1", "sentence2": "MADINAT LATIFA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01481", "sentence1": "مدينة هند 1", "sentence2": "Madinat Hind 2", "label": 0, "kind": "nearest_english"}
+{"id": "p01482", "sentence1": "مدينة هند 2", "sentence2": "MADINAT HIND 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01483", "sentence1": "مدينة هند 2", "sentence2": "MADINAT HIND 2", "label": 1, "kind": "same_place"}
+{"id": "p01484", "sentence1": "مدينة هند 2", "sentence2": "Madinat Hind 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01485", "sentence1": "مدينة هند 3", "sentence2": "MADINAT HIND 3", "label": 1, "kind": "same_place"}
+{"id": "p01486", "sentence1": "مدينة هند 3", "sentence2": "Madinat Hind 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01487", "sentence1": "مدينة هند 4", "sentence2": "MADINAT HIND 4", "label": 1, "kind": "same_place"}
+{"id": "p01488", "sentence1": "مدينة هند 4", "sentence2": "Madinat Hind 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01489", "sentence1": "مردف", "sentence2": "MARGHAM", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01490", "sentence1": "مردف", "sentence2": "MIRDIF", "label": 1, "kind": "same_place"}
+{"id": "p01491", "sentence1": "مردف", "sentence2": "Mushrif", "label": 0, "kind": "nearest_english"}
+{"id": "p01492", "sentence1": "مرسى دبي", "sentence2": "Dubai", "label": 0, "kind": "nearest_english"}
+{"id": "p01493", "sentence1": "مرسى دبي", "sentence2": "MARSA DUBAI", "label": 1, "kind": "same_place"}
+{"id": "p01494", "sentence1": "مرغم", "sentence2": "MARGHAM", "label": 1, "kind": "same_place"}
+{"id": "p01495", "sentence1": "مرغم", "sentence2": "MEREIYEEL", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01496", "sentence1": "مرغم", "sentence2": "MIRDIF", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01497", "sentence1": "مرغم", "sentence2": "Marsa Dubai", "label": 0, "kind": "nearest_english"}
+{"id": "p01498", "sentence1": "مرقب", "sentence2": "MARGAB", "label": 1, "kind": "same_place"}
+{"id": "p01499", "sentence1": "مرقب", "sentence2": "Muragab", "label": 1, "kind": "same_place"}
+{"id": "p01500", "sentence1": "مرقب", "sentence2": "Tawi Al Muraqqab", "label": 0, "kind": "nearest_english"}
+{"id": "p01501", "sentence1": "مرييل", "sentence2": "Al Meryal", "label": 0, "kind": "nearest_english"}
+{"id": "p01502", "sentence1": "مرييل", "sentence2": "MEREIYEEL", "label": 1, "kind": "same_place"}
+{"id": "p01503", "sentence1": "مشرف", "sentence2": "Mushairif", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01504", "sentence1": "مشيرف", "sentence2": "Mushairif", "label": 1, "kind": "same_place"}
+{"id": "p01505", "sentence1": "مشيرف", "sentence2": "Mushrif", "label": 0, "kind": "nearest_english"}
+{"id": "p01506", "sentence1": "مصفوت 1", "sentence2": "Masfout 1", "label": 1, "kind": "same_place"}
+{"id": "p01507", "sentence1": "مصفوت 1", "sentence2": "Masfout 10", "label": 0, "kind": "nearest_english"}
+{"id": "p01508", "sentence1": "مصفوت 1", "sentence2": "Masfout 11", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01509", "sentence1": "مصفوت 1", "sentence2": "Masfout 12", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01510", "sentence1": "مصفوت 1", "sentence2": "Masfout 13", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01511", "sentence1": "مصفوت 1", "sentence2": "Masfout 14", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01512", "sentence1": "مصفوت 1", "sentence2": "Masfout 15", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01513", "sentence1": "مصفوت 1", "sentence2": "Masfout 2", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01514", "sentence1": "مصفوت 1", "sentence2": "Masfout 3", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01515", "sentence1": "مصفوت 1", "sentence2": "Masfout 4", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01516", "sentence1": "مصفوت 1", "sentence2": "Masfout 6", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01517", "sentence1": "مصفوت 1", "sentence2": "Masfout 7", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01518", "sentence1": "مصفوت 1", "sentence2": "Masfout 8", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01519", "sentence1": "مصفوت 1", "sentence2": "Masfout 9", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01520", "sentence1": "مصفوت 10", "sentence2": "Masfout 1", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01521", "sentence1": "مصفوت 10", "sentence2": "Masfout 10", "label": 1, "kind": "same_place"}
+{"id": "p01522", "sentence1": "مصفوت 11", "sentence2": "Masfout 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01523", "sentence1": "مصفوت 11", "sentence2": "Masfout 11", "label": 1, "kind": "same_place"}
+{"id": "p01524", "sentence1": "مصفوت 12", "sentence2": "Masfout 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01525", "sentence1": "مصفوت 12", "sentence2": "Masfout 12", "label": 1, "kind": "same_place"}
+{"id": "p01526", "sentence1": "مصفوت 13", "sentence2": "Masfout 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01527", "sentence1": "مصفوت 13", "sentence2": "Masfout 13", "label": 1, "kind": "same_place"}
+{"id": "p01528", "sentence1": "مصفوت 14", "sentence2": "Masfout 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01529", "sentence1": "مصفوت 14", "sentence2": "Masfout 14", "label": 1, "kind": "same_place"}
+{"id": "p01530", "sentence1": "مصفوت 15", "sentence2": "Masfout 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01531", "sentence1": "مصفوت 15", "sentence2": "Masfout 15", "label": 1, "kind": "same_place"}
+{"id": "p01532", "sentence1": "مصفوت 2", "sentence2": "Masfout 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01533", "sentence1": "مصفوت 2", "sentence2": "Masfout 2", "label": 1, "kind": "same_place"}
+{"id": "p01534", "sentence1": "مصفوت 3", "sentence2": "Masfout 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01535", "sentence1": "مصفوت 3", "sentence2": "Masfout 3", "label": 1, "kind": "same_place"}
+{"id": "p01536", "sentence1": "مصفوت 4", "sentence2": "Masfout 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01537", "sentence1": "مصفوت 4", "sentence2": "Masfout 4", "label": 1, "kind": "same_place"}
+{"id": "p01538", "sentence1": "مصفوت 6", "sentence2": "Masfout 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01539", "sentence1": "مصفوت 6", "sentence2": "Masfout 6", "label": 1, "kind": "same_place"}
+{"id": "p01540", "sentence1": "مصفوت 7", "sentence2": "Masfout 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01541", "sentence1": "مصفوت 7", "sentence2": "Masfout 7", "label": 1, "kind": "same_place"}
+{"id": "p01542", "sentence1": "مصفوت 8", "sentence2": "Masfout 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01543", "sentence1": "مصفوت 8", "sentence2": "Masfout 8", "label": 1, "kind": "same_place"}
+{"id": "p01544", "sentence1": "مصفوت 9", "sentence2": "Masfout 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01545", "sentence1": "مصفوت 9", "sentence2": "Masfout 9", "label": 1, "kind": "same_place"}
+{"id": "p01546", "sentence1": "مطار دبي الدولي", "sentence2": "DUBAI INT'L AIRPORT", "label": 1, "kind": "same_place"}
+{"id": "p01547", "sentence1": "مطار دبي الدولي", "sentence2": "DUBAI INT`L AIRPORT", "label": 1, "kind": "same_place"}
+{"id": "p01548", "sentence1": "مطار دبي الدولي", "sentence2": "Dubai", "label": 0, "kind": "nearest_english"}
+{"id": "p01549", "sentence1": "مطار دبي الدولي", "sentence2": "Dubai International Airport", "label": 1, "kind": "same_place"}
+{"id": "p01550", "sentence1": "معشره البحارنه", "sentence2": "Al Baharna", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01551", "sentence1": "معشره البحارنه", "sentence2": "MUGATRAH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01552", "sentence1": "معشره البحارنه", "sentence2": "Muashrah Al Bahraana", "label": 1, "kind": "same_place"}
+{"id": "p01553", "sentence1": "معيصم الأول", "sentence2": "MANKHOOL", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01554", "sentence1": "معيصم الأول", "sentence2": "ME'AISEM FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01555", "sentence1": "معيصم الأول", "sentence2": "ME'AISEM SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01556", "sentence1": "معيصم الأول", "sentence2": "ME`AISEM FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01557", "sentence1": "معيصم الأول", "sentence2": "ME`AISEM SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01558", "sentence1": "معيصم الأول", "sentence2": "Me'Aisem Second", "label": 0, "kind": "nearest_english"}
+{"id": "p01559", "sentence1": "معيصم الأولى", "sentence2": "ME'AISEM FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01560", "sentence1": "معيصم الأولى", "sentence2": "ME`AISEM FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01561", "sentence1": "معيصم الأولى", "sentence2": "Me'Aisem Second", "label": 0, "kind": "nearest_english"}
+{"id": "p01562", "sentence1": "معيصم الثانية", "sentence2": "ME'AISEM FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01563", "sentence1": "معيصم الثانية", "sentence2": "ME'AISEM SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01564", "sentence1": "معيصم الثانية", "sentence2": "ME`AISEM FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01565", "sentence1": "معيصم الثانية", "sentence2": "ME`AISEM SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01566", "sentence1": "معيصم الثانية", "sentence2": "Me'Aisem First", "label": 0, "kind": "nearest_english"}
+{"id": "p01567", "sentence1": "مقطرة", "sentence2": "MUGATRAH", "label": 1, "kind": "same_place"}
+{"id": "p01568", "sentence1": "مقطرة", "sentence2": "Muashrah Al Bahraana", "label": 0, "kind": "nearest_english"}
+{"id": "p01569", "sentence1": "مقطره", "sentence2": "MUGATRAH", "label": 1, "kind": "same_place"}
+{"id": "p01570", "sentence1": "مقطره", "sentence2": "Muashrah Al Bahraana", "label": 0, "kind": "nearest_english"}
+{"id": "p01571", "sentence1": "منخول", "sentence2": "MANKHOOL", "label": 1, "kind": "same_place"}
+{"id": "p01572", "sentence1": "منخول", "sentence2": "Manama 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01573", "sentence1": "ميناء الحمرية", "sentence2": "AL HAMRIYA PORT", "label": 1, "kind": "same_place"}
+{"id": "p01574", "sentence1": "ميناء الحمرية", "sentence2": "Al Hamriya", "label": 0, "kind": "nearest_english"}
+{"id": "p01575", "sentence1": "ميناء الحمريه", "sentence2": "AL HAMRIYA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01576", "sentence1": "ميناء الحمريه", "sentence2": "AL HAMRIYA PORT", "label": 1, "kind": "same_place"}
+{"id": "p01577", "sentence1": "ميناء الحمريه", "sentence2": "Al Hamriya", "label": 0, "kind": "nearest_english"}
+{"id": "p01578", "sentence1": "ميناء جبل علي", "sentence2": "Jabal Ali", "label": 0, "kind": "nearest_english"}
+{"id": "p01579", "sentence1": "ميناء جبل علي", "sentence2": "MENA JABAL ALI", "label": 1, "kind": "same_place"}
+{"id": "p01580", "sentence1": "نايف", "sentence2": "NAIF", "label": 1, "kind": "same_place"}
+{"id": "p01581", "sentence1": "نايف", "sentence2": "Naif North", "label": 0, "kind": "nearest_english"}
+{"id": "p01582", "sentence1": "نايف", "sentence2": "Naif South", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01583", "sentence1": "نايف جنوب", "sentence2": "Naif", "label": 0, "kind": "nearest_english"}
+{"id": "p01584", "sentence1": "نايف جنوب", "sentence2": "Naif South", "label": 1, "kind": "same_place"}
+{"id": "p01585", "sentence1": "نايف شمال", "sentence2": "NAIF", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01586", "sentence1": "نايف شمال", "sentence2": "Naif", "label": 0, "kind": "nearest_english"}
+{"id": "p01587", "sentence1": "نايف شمال", "sentence2": "Naif North", "label": 1, "kind": "same_place"}
+{"id": "p01588", "sentence1": "نخلة جبل علي", "sentence2": "Anakhali", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01589", "sentence1": "نخلة جبل علي", "sentence2": "ENKHALI", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01590", "sentence1": "نخلة جبل علي", "sentence2": "Jabal Ali", "label": 0, "kind": "nearest_english"}
+{"id": "p01591", "sentence1": "نخلة جبل علي", "sentence2": "NAKHLAT JABAL ALI", "label": 1, "kind": "same_place"}
+{"id": "p01592", "sentence1": "نخلة جبل علي", "sentence2": "Nakhla Jabal Ali", "label": 1, "kind": "same_place"}
+{"id": "p01593", "sentence1": "نخلة جبل علي", "sentence2": "Nakhlat Jabal ‘Alī", "label": 1, "kind": "same_place"}
+{"id": "p01594", "sentence1": "نخلة جبل علي", "sentence2": "Palm Jabal Ali", "label": 1, "kind": "same_place"}
+{"id": "p01595", "sentence1": "نخلة جبل علي", "sentence2": "Palm Jebel Ali", "label": 1, "kind": "same_place"}
+{"id": "p01596", "sentence1": "نخلة جميرا", "sentence2": "Jumeirah", "label": 0, "kind": "nearest_english"}
+{"id": "p01597", "sentence1": "نخلة جميرا", "sentence2": "NAKHLAT DEIRA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01598", "sentence1": "نخلة جميرا", "sentence2": "NAKHLAT JUMEIRA", "label": 1, "kind": "same_place"}
+{"id": "p01599", "sentence1": "نخلة جميرا", "sentence2": "Nakhlat Jumayrah", "label": 1, "kind": "same_place"}
+{"id": "p01600", "sentence1": "نخلة جميرا", "sentence2": "Naklah Jumayra", "label": 1, "kind": "same_place"}
+{"id": "p01601", "sentence1": "نخلة جميرا", "sentence2": "Palm Deira", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01602", "sentence1": "نخلة جميرا", "sentence2": "Palm Jumeira", "label": 1, "kind": "same_place"}
+{"id": "p01603", "sentence1": "نخلة جميرا", "sentence2": "Palm Jumeirah", "label": 1, "kind": "same_place"}
+{"id": "p01604", "sentence1": "نخلة جميرة", "sentence2": "Jumeirah", "label": 0, "kind": "nearest_english"}
+{"id": "p01605", "sentence1": "نخلة جميرة", "sentence2": "NAKHLAT JUMEIRA", "label": 1, "kind": "same_place"}
+{"id": "p01606", "sentence1": "نخلة جميرة", "sentence2": "Nakhlat Jumayrah", "label": 1, "kind": "same_place"}
+{"id": "p01607", "sentence1": "نخلة جميرة", "sentence2": "Naklah Jumayra", "label": 1, "kind": "same_place"}
+{"id": "p01608", "sentence1": "نخلة جميرة", "sentence2": "Palm Jumeira", "label": 1, "kind": "same_place"}
+{"id": "p01609", "sentence1": "نخلة جميرة", "sentence2": "Palm Jumeirah", "label": 1, "kind": "same_place"}
+{"id": "p01610", "sentence1": "نخلة ديرة", "sentence2": "NAKHLAT DEIRA", "label": 1, "kind": "same_place"}
+{"id": "p01611", "sentence1": "نخلة ديرة", "sentence2": "Palm Deira", "label": 1, "kind": "same_place"}
+{"id": "p01612", "sentence1": "نخلة ديرة", "sentence2": "Palm Jumeirah", "label": 0, "kind": "nearest_english"}
+{"id": "p01613", "sentence1": "نخلة ديره", "sentence2": "NAKHLAT DEIRA", "label": 1, "kind": "same_place"}
+{"id": "p01614", "sentence1": "نخلة ديره", "sentence2": "Palm Deira", "label": 1, "kind": "same_place"}
+{"id": "p01615", "sentence1": "نخلة ديره", "sentence2": "Palm Jumeirah", "label": 0, "kind": "nearest_english"}
+{"id": "p01616", "sentence1": "نخلي", "sentence2": "Al-Nakhal", "label": 0, "kind": "nearest_english"}
+{"id": "p01617", "sentence1": "نخلي", "sentence2": "Anakhali", "label": 1, "kind": "same_place"}
+{"id": "p01618", "sentence1": "نخلي", "sentence2": "ENKHALI", "label": 1, "kind": "same_place"}
+{"id": "p01619", "sentence1": "نخلي", "sentence2": "NAZWAH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01620", "sentence1": "ند الحمر", "sentence2": "NADD AL HAMAR", "label": 1, "kind": "same_place"}
+{"id": "p01621", "sentence1": "ند الحمر", "sentence2": "Nad Al Hamar", "label": 1, "kind": "same_place"}
+{"id": "p01622", "sentence1": "ند الحمر", "sentence2": "Nad Al Shiba", "label": 0, "kind": "nearest_english"}
+{"id": "p01623", "sentence1": "ند الشبا", "sentence2": "NAD AL SHIBA", "label": 1, "kind": "same_place"}
+{"id": "p01624", "sentence1": "ند الشبا", "sentence2": "NADD AL HAMAR", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01625", "sentence1": "ند الشبا", "sentence2": "NADD AL SHIBA FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01626", "sentence1": "ند الشبا", "sentence2": "NADD AL SHIBA FOURTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01627", "sentence1": "ند الشبا", "sentence2": "Nad Al Hamar", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01628", "sentence1": "ند الشبا", "sentence2": "Nad Al Shiba First", "label": 0, "kind": "nearest_english"}
+{"id": "p01629", "sentence1": "ند الشبا", "sentence2": "Nad Al Shiba Fourth", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01630", "sentence1": "ند الشبا الأولى", "sentence2": "NADD AL SHIBA FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01631", "sentence1": "ند الشبا الأولى", "sentence2": "Nad Al Shiba", "label": 0, "kind": "nearest_english"}
+{"id": "p01632", "sentence1": "ند الشبا الأولى", "sentence2": "Nad Al Shiba First", "label": 1, "kind": "same_place"}
+{"id": "p01633", "sentence1": "ند الشبا الاولى", "sentence2": "NAD AL SHIBA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01634", "sentence1": "ند الشبا الاولى", "sentence2": "NADD AL SHIBA FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01635", "sentence1": "ند الشبا الاولى", "sentence2": "Nad Al Shiba", "label": 0, "kind": "nearest_english"}
+{"id": "p01636", "sentence1": "ند الشبا الاولى", "sentence2": "Nad Al Shiba First", "label": 1, "kind": "same_place"}
+{"id": "p01637", "sentence1": "ند الشبا الثالثة", "sentence2": "NADD AL SHIBA THIRD", "label": 1, "kind": "same_place"}
+{"id": "p01638", "sentence1": "ند الشبا الثالثة", "sentence2": "Nad Al Shiba", "label": 0, "kind": "nearest_english"}
+{"id": "p01639", "sentence1": "ند الشبا الثالثة", "sentence2": "Nad Al Shiba Third", "label": 1, "kind": "same_place"}
+{"id": "p01640", "sentence1": "ند الشبا الثالثه", "sentence2": "NADD AL SHIBA SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01641", "sentence1": "ند الشبا الثالثه", "sentence2": "NADD AL SHIBA THIRD", "label": 1, "kind": "same_place"}
+{"id": "p01642", "sentence1": "ند الشبا الثالثه", "sentence2": "Nad Al Shiba", "label": 0, "kind": "nearest_english"}
+{"id": "p01643", "sentence1": "ند الشبا الثالثه", "sentence2": "Nad Al Shiba Second", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01644", "sentence1": "ند الشبا الثالثه", "sentence2": "Nad Al Shiba Third", "label": 1, "kind": "same_place"}
+{"id": "p01645", "sentence1": "ند الشبا الثانية", "sentence2": "NADD AL SHIBA SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01646", "sentence1": "ند الشبا الثانية", "sentence2": "Nad Al Shiba", "label": 0, "kind": "nearest_english"}
+{"id": "p01647", "sentence1": "ند الشبا الثانية", "sentence2": "Nad Al Shiba Second", "label": 1, "kind": "same_place"}
+{"id": "p01648", "sentence1": "ند الشبا الثانيه", "sentence2": "NADD AL SHIBA SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01649", "sentence1": "ند الشبا الثانيه", "sentence2": "NADD AL SHIBA THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01650", "sentence1": "ند الشبا الثانيه", "sentence2": "Nad Al Shiba", "label": 0, "kind": "nearest_english"}
+{"id": "p01651", "sentence1": "ند الشبا الثانيه", "sentence2": "Nad Al Shiba Second", "label": 1, "kind": "same_place"}
+{"id": "p01652", "sentence1": "ند الشبا الثانيه", "sentence2": "Nad Al Shiba Third", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01653", "sentence1": "ند الشبا الرابعة", "sentence2": "NADD AL SHIBA FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p01654", "sentence1": "ند الشبا الرابعة", "sentence2": "Nad Al Shiba", "label": 0, "kind": "nearest_english"}
+{"id": "p01655", "sentence1": "ند الشبا الرابعة", "sentence2": "Nad Al Shiba Fourth", "label": 1, "kind": "same_place"}
+{"id": "p01656", "sentence1": "ند الشبا الرابعه", "sentence2": "NADD AL SHIBA FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p01657", "sentence1": "ند الشبا الرابعه", "sentence2": "Nad Al Shiba", "label": 0, "kind": "nearest_english"}
+{"id": "p01658", "sentence1": "ند الشبا الرابعه", "sentence2": "Nad Al Shiba Fourth", "label": 1, "kind": "same_place"}
+{"id": "p01659", "sentence1": "ند حصة", "sentence2": "NADD HESSA", "label": 1, "kind": "same_place"}
+{"id": "p01660", "sentence1": "ند حصة", "sentence2": "NADD SHAMMA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01661", "sentence1": "ند حصة", "sentence2": "Nad Rashid", "label": 0, "kind": "nearest_english"}
+{"id": "p01662", "sentence1": "ند حصة", "sentence2": "Nad Shamma", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01663", "sentence1": "ند حصه", "sentence2": "NADD HESSA", "label": 1, "kind": "same_place"}
+{"id": "p01664", "sentence1": "ند حصه", "sentence2": "Nad Rashid", "label": 0, "kind": "nearest_english"}
+{"id": "p01665", "sentence1": "ند راشد", "sentence2": "Nad Rashid", "label": 1, "kind": "same_place"}
+{"id": "p01666", "sentence1": "ند راشد", "sentence2": "Rashideya 1", "label": 0, "kind": "nearest_english"}
+{"id": "p01667", "sentence1": "ند شما", "sentence2": "NADD HESSA", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01668", "sentence1": "ند شما", "sentence2": "NADD SHAMMA", "label": 1, "kind": "same_place"}
+{"id": "p01669", "sentence1": "ند شما", "sentence2": "Nad Al Hamar", "label": 0, "kind": "nearest_english"}
+{"id": "p01670", "sentence1": "ند شما", "sentence2": "Nad Rashid", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01671", "sentence1": "ند شما", "sentence2": "Nad Shamma", "label": 1, "kind": "same_place"}
+{"id": "p01672", "sentence1": "نزوه", "sentence2": "NAZWAH", "label": 1, "kind": "same_place"}
+{"id": "p01673", "sentence1": "نزوه", "sentence2": "Naif", "label": 0, "kind": "nearest_english"}
+{"id": "p01674", "sentence1": "هور العنز", "sentence2": "HOR AL ANZ", "label": 1, "kind": "same_place"}
+{"id": "p01675", "sentence1": "هور العنز", "sentence2": "HOR AL ANZ EAST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01676", "sentence1": "هور العنز", "sentence2": "Hor Al Anz East", "label": 0, "kind": "nearest_english"}
+{"id": "p01677", "sentence1": "هور العنز شرق", "sentence2": "HOR AL ANZ", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01678", "sentence1": "هور العنز شرق", "sentence2": "HOR AL ANZ EAST", "label": 1, "kind": "same_place"}
+{"id": "p01679", "sentence1": "هور العنز شرق", "sentence2": "Hor Al Anz", "label": 0, "kind": "nearest_english"}
+{"id": "p01680", "sentence1": "وادي الصفا 2", "sentence2": "WADI AL ASAFA 6", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01681", "sentence1": "وادي الصفا 2", "sentence2": "WADI AL ASAFA 7", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01682", "sentence1": "وادي الصفا 2", "sentence2": "WADI AL SAFA 2", "label": 1, "kind": "same_place"}
+{"id": "p01683", "sentence1": "وادي الصفا 2", "sentence2": "WADI AL SAFA 3", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01684", "sentence1": "وادي الصفا 2", "sentence2": "WADI AL SAFA 4", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01685", "sentence1": "وادي الصفا 2", "sentence2": "WADI AL SAFA 5", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01686", "sentence1": "وادي الصفا 2", "sentence2": "WADI AL SAFA 6", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01687", "sentence1": "وادي الصفا 2", "sentence2": "WADI AL SAFA 7", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01688", "sentence1": "وادي الصفا 2", "sentence2": "WADI ALAMARDI", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01689", "sentence1": "وادي الصفا 2", "sentence2": "Wadi Al Amardi", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01690", "sentence1": "وادي الصفا 2", "sentence2": "Wadi Al Safa 3", "label": 0, "kind": "nearest_english"}
+{"id": "p01691", "sentence1": "وادي الصفا 3", "sentence2": "WADI AL SAFA 2", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01692", "sentence1": "وادي الصفا 3", "sentence2": "WADI AL SAFA 3", "label": 1, "kind": "same_place"}
+{"id": "p01693", "sentence1": "وادي الصفا 3", "sentence2": "Wadi Al Safa 2", "label": 0, "kind": "nearest_english"}
+{"id": "p01694", "sentence1": "وادي الصفا 4", "sentence2": "WADI AL SAFA 4", "label": 1, "kind": "same_place"}
+{"id": "p01695", "sentence1": "وادي الصفا 4", "sentence2": "Wadi Al Safa 2", "label": 0, "kind": "nearest_english"}
+{"id": "p01696", "sentence1": "وادي الصفا 5", "sentence2": "WADI AL SAFA 5", "label": 1, "kind": "same_place"}
+{"id": "p01697", "sentence1": "وادي الصفا 5", "sentence2": "Wadi Al Safa 2", "label": 0, "kind": "nearest_english"}
+{"id": "p01698", "sentence1": "وادي الصفا 6", "sentence2": "WADI AL ASAFA 6", "label": 1, "kind": "same_place"}
+{"id": "p01699", "sentence1": "وادي الصفا 6", "sentence2": "WADI AL SAFA 6", "label": 1, "kind": "same_place"}
+{"id": "p01700", "sentence1": "وادي الصفا 6", "sentence2": "Wadi Al Safa 2", "label": 0, "kind": "nearest_english"}
+{"id": "p01701", "sentence1": "وادي الصفا 7", "sentence2": "WADI AL ASAFA 7", "label": 1, "kind": "same_place"}
+{"id": "p01702", "sentence1": "وادي الصفا 7", "sentence2": "WADI AL SAFA 7", "label": 1, "kind": "same_place"}
+{"id": "p01703", "sentence1": "وادي الصفا 7", "sentence2": "Wadi Al Safa 2", "label": 0, "kind": "nearest_english"}
+{"id": "p01704", "sentence1": "وادي العمردي", "sentence2": "WADI ALAMARDI", "label": 1, "kind": "same_place"}
+{"id": "p01705", "sentence1": "وادي العمردي", "sentence2": "Wadi Al Amardi", "label": 1, "kind": "same_place"}
+{"id": "p01706", "sentence1": "وادي العمردي", "sentence2": "Wadi Al Safa 2", "label": 0, "kind": "nearest_english"}
+{"id": "p01707", "sentence1": "ورسان الأولى", "sentence2": "Al Warqa First", "label": 0, "kind": "nearest_english"}
+{"id": "p01708", "sentence1": "ورسان الأولى", "sentence2": "Al Warsan First", "label": 1, "kind": "same_place"}
+{"id": "p01709", "sentence1": "ورسان الأولى", "sentence2": "WARSAN FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01710", "sentence1": "ورسان الاولى", "sentence2": "Al Warqa First", "label": 0, "kind": "nearest_english"}
+{"id": "p01711", "sentence1": "ورسان الاولى", "sentence2": "Al Warsan First", "label": 1, "kind": "same_place"}
+{"id": "p01712", "sentence1": "ورسان الاولى", "sentence2": "HESSYAN FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01713", "sentence1": "ورسان الاولى", "sentence2": "WARSAN FIRST", "label": 1, "kind": "same_place"}
+{"id": "p01714", "sentence1": "ورسان الاولى", "sentence2": "WARSAN FOURTH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01715", "sentence1": "ورسان الثالثة", "sentence2": "Al Warqa Third", "label": 0, "kind": "nearest_english"}
+{"id": "p01716", "sentence1": "ورسان الثالثة", "sentence2": "Al Warsan Third", "label": 1, "kind": "same_place"}
+{"id": "p01717", "sentence1": "ورسان الثالثة", "sentence2": "WARSAN THIRD", "label": 1, "kind": "same_place"}
+{"id": "p01718", "sentence1": "ورسان الثالثه", "sentence2": "Al Warqa Third", "label": 0, "kind": "nearest_english"}
+{"id": "p01719", "sentence1": "ورسان الثالثه", "sentence2": "Al Warsan First", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01720", "sentence1": "ورسان الثالثه", "sentence2": "Al Warsan Second", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01721", "sentence1": "ورسان الثالثه", "sentence2": "Al Warsan Third", "label": 1, "kind": "same_place"}
+{"id": "p01722", "sentence1": "ورسان الثالثه", "sentence2": "WARSAN FIRST", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01723", "sentence1": "ورسان الثالثه", "sentence2": "WARSAN SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01724", "sentence1": "ورسان الثالثه", "sentence2": "WARSAN THIRD", "label": 1, "kind": "same_place"}
+{"id": "p01725", "sentence1": "ورسان الثانية", "sentence2": "Al Warqa Second", "label": 0, "kind": "nearest_english"}
+{"id": "p01726", "sentence1": "ورسان الثانية", "sentence2": "Al Warsan Second", "label": 1, "kind": "same_place"}
+{"id": "p01727", "sentence1": "ورسان الثانية", "sentence2": "WARSAN SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01728", "sentence1": "ورسان الثانيه", "sentence2": "Al Warqa Second", "label": 0, "kind": "nearest_english"}
+{"id": "p01729", "sentence1": "ورسان الثانيه", "sentence2": "Al Warsan Second", "label": 1, "kind": "same_place"}
+{"id": "p01730", "sentence1": "ورسان الثانيه", "sentence2": "Al Warsan Third", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01731", "sentence1": "ورسان الثانيه", "sentence2": "HESSYAN SECOND", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01732", "sentence1": "ورسان الثانيه", "sentence2": "WARSAN SECOND", "label": 1, "kind": "same_place"}
+{"id": "p01733", "sentence1": "ورسان الثانيه", "sentence2": "WARSAN THIRD", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01734", "sentence1": "ورسان الرابعة", "sentence2": "Al Warqa Fourth", "label": 0, "kind": "nearest_english"}
+{"id": "p01735", "sentence1": "ورسان الرابعة", "sentence2": "WARSAN FOURTH", "label": 1, "kind": "same_place"}
+{"id": "p01736", "sentence1": "يراح", "sentence2": "REMAH", "label": 0, "kind": "nearest_arabic"}
+{"id": "p01737", "sentence1": "يراح", "sentence2": "YARAAH", "label": 1, "kind": "same_place"}
+{"id": "p01738", "sentence1": "يراح", "sentence2": "Yasmeen", "label": 0, "kind": "nearest_english"}

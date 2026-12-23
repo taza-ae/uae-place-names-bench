@@ -1,0 +1,713 @@
+{"_id": "qen0001", "text": "ABU HAIL"}
+{"_id": "qen0002", "text": "AL ATHBAH"}
+{"_id": "qen0003", "text": "AL AWEER FIRST"}
+{"_id": "qen0004", "text": "AL AWEER SECOND"}
+{"_id": "qen0005", "text": "AL AWIR FIRST"}
+{"_id": "qen0006", "text": "AL AWIR SECOND"}
+{"_id": "qen0007", "text": "AL Athbah"}
+{"_id": "qen0008", "text": "AL BADA"}
+{"_id": "qen0009", "text": "AL BADA'"}
+{"_id": "qen0010", "text": "AL BADA`"}
+{"_id": "qen0011", "text": "AL BADA`A"}
+{"_id": "qen0012", "text": "AL BARAHA"}
+{"_id": "qen0013", "text": "AL BARSHA FIRST"}
+{"_id": "qen0014", "text": "AL BARSHA SECOND"}
+{"_id": "qen0015", "text": "AL BARSHA SOUTH FIFTH"}
+{"_id": "qen0016", "text": "AL BARSHA SOUTH FIRST"}
+{"_id": "qen0017", "text": "AL BARSHA SOUTH FOURTH"}
+{"_id": "qen0018", "text": "AL BARSHA SOUTH SECOND"}
+{"_id": "qen0019", "text": "AL BARSHA SOUTH THIRD"}
+{"_id": "qen0020", "text": "AL BARSHA THIRD"}
+{"_id": "qen0021", "text": "AL BUTEEN"}
+{"_id": "qen0022", "text": "AL CORNICHE"}
+{"_id": "qen0023", "text": "AL DAGHAYA"}
+{"_id": "qen0024", "text": "AL FAGAA"}
+{"_id": "qen0025", "text": "AL FAGA`A"}
+{"_id": "qen0026", "text": "AL GARHOUD"}
+{"_id": "qen0027", "text": "AL HAMRIYA"}
+{"_id": "qen0028", "text": "AL HAMRIYA PORT"}
+{"_id": "qen0029", "text": "AL HATHMAH"}
+{"_id": "qen0030", "text": "AL HEBIAH FIFTH"}
+{"_id": "qen0031", "text": "AL HEBIAH FIRST"}
+{"_id": "qen0032", "text": "AL HEBIAH FOURTH"}
+{"_id": "qen0033", "text": "AL HEBIAH SECOND"}
+{"_id": "qen0034", "text": "AL HEBIAH SIXTH"}
+{"_id": "qen0035", "text": "AL HEBIAH THIRD"}
+{"_id": "qen0036", "text": "AL HUDAIBA"}
+{"_id": "qen0037", "text": "AL JADAF"}
+{"_id": "qen0038", "text": "AL JAFILIYA"}
+{"_id": "qen0039", "text": "AL KARAMA"}
+{"_id": "qen0040", "text": "AL KHABAISI"}
+{"_id": "qen0041", "text": "AL KHAIRAN"}
+{"_id": "qen0042", "text": "AL KHEERAN"}
+{"_id": "qen0043", "text": "AL KHEERAN FIRST"}
+{"_id": "qen0044", "text": "AL KHWANEEJ FIRST"}
+{"_id": "qen0045", "text": "AL KHWANEEJ SECOND"}
+{"_id": "qen0046", "text": "AL KIFAF"}
+{"_id": "qen0047", "text": "AL LAYAN 1"}
+{"_id": "qen0048", "text": "AL LAYAN 2"}
+{"_id": "qen0049", "text": "AL LESAILY"}
+{"_id": "qen0050", "text": "AL MAHA"}
+{"_id": "qen0051", "text": "AL MAMZAR"}
+{"_id": "qen0052", "text": "AL MANARA"}
+{"_id": "qen0053", "text": "AL MARMOOM"}
+{"_id": "qen0054", "text": "AL MERKADH"}
+{"_id": "qen0055", "text": "AL MERYAL"}
+{"_id": "qen0056", "text": "AL MIZHAR FIRST"}
+{"_id": "qen0057", "text": "AL MIZHAR FOURTH"}
+{"_id": "qen0058", "text": "AL MIZHAR SECOND"}
+{"_id": "qen0059", "text": "AL MIZHAR THIRD"}
+{"_id": "qen0060", "text": "AL MURAQQABAT"}
+{"_id": "qen0061", "text": "AL MURAR"}
+{"_id": "qen0062", "text": "AL MUTEENA"}
+{"_id": "qen0063", "text": "AL NAHDA FIRST"}
+{"_id": "qen0064", "text": "AL NAHDA SECOND"}
+{"_id": "qen0065", "text": "AL O'SHOOSH"}
+{"_id": "qen0066", "text": "AL QOUZ FIRST"}
+{"_id": "qen0067", "text": "AL QOUZ FOURTH"}
+{"_id": "qen0068", "text": "AL QOUZ IND.FIRST"}
+{"_id": "qen0069", "text": "AL QOUZ IND.FOURTH"}
+{"_id": "qen0070", "text": "AL QOUZ IND.SECOND"}
+{"_id": "qen0071", "text": "AL QOUZ IND.THIRD"}
+{"_id": "qen0072", "text": "AL QOUZ THIRD"}
+{"_id": "qen0073", "text": "AL QOUZE IND.FIRST"}
+{"_id": "qen0074", "text": "AL QOUZE IND.FOURTH"}
+{"_id": "qen0075", "text": "AL QOUZE IND.SECOND"}
+{"_id": "qen0076", "text": "AL QOUZE IND.THIRD"}
+{"_id": "qen0077", "text": "AL QUOZ FIRST"}
+{"_id": "qen0078", "text": "AL QUOZ FOURTH"}
+{"_id": "qen0079", "text": "AL QUOZ IND. FIRST"}
+{"_id": "qen0080", "text": "AL QUOZ IND. FOURTH"}
+{"_id": "qen0081", "text": "AL QUOZ IND. SECOND"}
+{"_id": "qen0082", "text": "AL QUOZ IND. THIRD"}
+{"_id": "qen0083", "text": "AL QUOZ THIRD"}
+{"_id": "qen0084", "text": "AL QUSAIS"}
+{"_id": "qen0085", "text": "AL QUSAIS IND. FIFTH"}
+{"_id": "qen0086", "text": "AL QUSAIS IND. FIRST"}
+{"_id": "qen0087", "text": "AL QUSAIS IND. FOURTH"}
+{"_id": "qen0088", "text": "AL QUSAIS IND. SECOND"}
+{"_id": "qen0089", "text": "AL QUSAIS IND. THIRD"}
+{"_id": "qen0090", "text": "AL RAFFA"}
+{"_id": "qen0091", "text": "AL RAS"}
+{"_id": "qen0092", "text": "AL RASHIDIYA"}
+{"_id": "qen0093", "text": "AL RIGGA"}
+{"_id": "qen0094", "text": "AL ROWAIYAH FIRST"}
+{"_id": "qen0095", "text": "AL ROWAIYAH SECOND"}
+{"_id": "qen0096", "text": "AL ROWAIYAH THIRD"}
+{"_id": "qen0097", "text": "AL SABKHA"}
+{"_id": "qen0098", "text": "AL SAFA FIRST"}
+{"_id": "qen0099", "text": "AL SAFA SECOND"}
+{"_id": "qen0100", "text": "AL SAFOUH FIRST"}
+{"_id": "qen0101", "text": "AL SAFOUH SECOND"}
+{"_id": "qen0102", "text": "AL SATWA"}
+{"_id": "qen0103", "text": "AL SHINDAGHA"}
+{"_id": "qen0104", "text": "AL SOUQ AL KABEER"}
+{"_id": "qen0105", "text": "AL THANYAH FIFTH"}
+{"_id": "qen0106", "text": "AL THANYAH FIRST"}
+{"_id": "qen0107", "text": "AL THANYAH FOURTH"}
+{"_id": "qen0108", "text": "AL THANYAH SECOND"}
+{"_id": "qen0109", "text": "AL THANYAH THIRD"}
+{"_id": "qen0110", "text": "AL TTAY"}
+{"_id": "qen0111", "text": "AL TWAR FIFTH"}
+{"_id": "qen0112", "text": "AL TWAR FIRST"}
+{"_id": "qen0113", "text": "AL TWAR FOURTH"}
+{"_id": "qen0114", "text": "AL TWAR SECOND"}
+{"_id": "qen0115", "text": "AL TWAR THIRD"}
+{"_id": "qen0116", "text": "AL WAJEHA AL BAHRIAH"}
+{"_id": "qen0117", "text": "AL WARQA'A FIFTH"}
+{"_id": "qen0118", "text": "AL WARQA'A FIRST"}
+{"_id": "qen0119", "text": "AL WARQA'A FOURTH"}
+{"_id": "qen0120", "text": "AL WARQA'A SECOND"}
+{"_id": "qen0121", "text": "AL WARQA'A THIRD"}
+{"_id": "qen0122", "text": "AL WARQA`A FIFTH"}
+{"_id": "qen0123", "text": "AL WARQA`A FIRST"}
+{"_id": "qen0124", "text": "AL WARQA`A FOURTH"}
+{"_id": "qen0125", "text": "AL WARQA`A SECOND"}
+{"_id": "qen0126", "text": "AL WARQA`A THIRD"}
+{"_id": "qen0127", "text": "AL WASL"}
+{"_id": "qen0128", "text": "AL WOHOOSH"}
+{"_id": "qen0129", "text": "AL WUHEIDA"}
+{"_id": "qen0130", "text": "AL YALAYIS 1"}
+{"_id": "qen0131", "text": "AL YALAYIS 2"}
+{"_id": "qen0132", "text": "AL YALAYIS 3"}
+{"_id": "qen0133", "text": "AL YALAYIS 4"}
+{"_id": "qen0134", "text": "AL YALAYIS 5"}
+{"_id": "qen0135", "text": "AL YUFRAH 1"}
+{"_id": "qen0136", "text": "AL YUFRAH 2"}
+{"_id": "qen0137", "text": "AL YUFRAH 3"}
+{"_id": "qen0138", "text": "ALEYAS"}
+{"_id": "qen0139", "text": "AYAL NASIR"}
+{"_id": "qen0140", "text": "Aalia"}
+{"_id": "qen0141", "text": "Aamra"}
+{"_id": "qen0142", "text": "Abu Dhabi"}
+{"_id": "qen0143", "text": "Abu Hail"}
+{"_id": "qen0144", "text": "Abul Abyad"}
+{"_id": "qen0145", "text": "Abul Abyadh"}
+{"_id": "qen0146", "text": "Abū Z̧aby"}
+{"_id": "qen0147", "text": "Abū al Abyaḑ"}
+{"_id": "qen0148", "text": "Ajman"}
+{"_id": "qen0149", "text": "Ajman Industrial 1"}
+{"_id": "qen0150", "text": "Ajman Industrial 2"}
+{"_id": "qen0151", "text": "Al Ain"}
+{"_id": "qen0152", "text": "Al Asbaq"}
+{"_id": "qen0153", "text": "Al Athbah"}
+{"_id": "qen0154", "text": "Al Aweer First"}
+{"_id": "qen0155", "text": "Al Aweer Second"}
+{"_id": "qen0156", "text": "Al Baagh"}
+{"_id": "qen0157", "text": "Al Bada"}
+{"_id": "qen0158", "text": "Al Baharna"}
+{"_id": "qen0159", "text": "Al Baraha"}
+{"_id": "qen0160", "text": "Al Barsha"}
+{"_id": "qen0161", "text": "Al Barsha First"}
+{"_id": "qen0162", "text": "Al Barsha Second"}
+{"_id": "qen0163", "text": "Al Barsha South Fifth"}
+{"_id": "qen0164", "text": "Al Barsha South Fourth"}
+{"_id": "qen0165", "text": "Al Barsha Third"}
+{"_id": "qen0166", "text": "Al Barshaa South First"}
+{"_id": "qen0167", "text": "Al Barshaa South Second"}
+{"_id": "qen0168", "text": "Al Barshaa South Third"}
+{"_id": "qen0169", "text": "Al Buteen"}
+{"_id": "qen0170", "text": "Al Dhagaya"}
+{"_id": "qen0171", "text": "Al Eyas"}
+{"_id": "qen0172", "text": "Al Faga'A"}
+{"_id": "qen0173", "text": "Al Fahidi"}
+{"_id": "qen0174", "text": "Al Fujayrah"}
+{"_id": "qen0175", "text": "Al Garhoud"}
+{"_id": "qen0176", "text": "Al Goze First"}
+{"_id": "qen0177", "text": "Al Goze Fourth"}
+{"_id": "qen0178", "text": "Al Goze Industrial First"}
+{"_id": "qen0179", "text": "Al Goze Industrial Fourth"}
+{"_id": "qen0180", "text": "Al Goze Industrial Second"}
+{"_id": "qen0181", "text": "Al Goze Industrial Third"}
+{"_id": "qen0182", "text": "Al Goze Third"}
+{"_id": "qen0183", "text": "Al Hamriya"}
+{"_id": "qen0184", "text": "Al Hamriya Port"}
+{"_id": "qen0185", "text": "Al Hathmah"}
+{"_id": "qen0186", "text": "Al Hebiah Fifth"}
+{"_id": "qen0187", "text": "Al Hebiah First"}
+{"_id": "qen0188", "text": "Al Hebiah Fourth"}
+{"_id": "qen0189", "text": "Al Hebiah Second"}
+{"_id": "qen0190", "text": "Al Hebiah Sixth"}
+{"_id": "qen0191", "text": "Al Hebiah Third"}
+{"_id": "qen0192", "text": "Al Hlew 1"}
+{"_id": "qen0193", "text": "Al Hlew 2"}
+{"_id": "qen0194", "text": "Al Hudaiba"}
+{"_id": "qen0195", "text": "Al Jadaf"}
+{"_id": "qen0196", "text": "Al Jafliya"}
+{"_id": "qen0197", "text": "Al Karama"}
+{"_id": "qen0198", "text": "Al Khabeesi"}
+{"_id": "qen0199", "text": "Al Khairan First"}
+{"_id": "qen0200", "text": "Al Khairan Second"}
+{"_id": "qen0201", "text": "Al Khawaneej"}
+{"_id": "qen0202", "text": "Al Khawaneej First"}
+{"_id": "qen0203", "text": "Al Khawaneej Second"}
+{"_id": "qen0204", "text": "Al Kheeran"}
+{"_id": "qen0205", "text": "Al Kifaf"}
+{"_id": "qen0206", "text": "Al Layan 2"}
+{"_id": "qen0207", "text": "Al Layan1"}
+{"_id": "qen0208", "text": "Al Lusaily"}
+{"_id": "qen0209", "text": "Al Maha"}
+{"_id": "qen0210", "text": "Al Mamzer"}
+{"_id": "qen0211", "text": "Al Manara"}
+{"_id": "qen0212", "text": "Al Mararr"}
+{"_id": "qen0213", "text": "Al Marmoom"}
+{"_id": "qen0214", "text": "Al Merkadh"}
+{"_id": "qen0215", "text": "Al Meryal"}
+{"_id": "qen0216", "text": "Al Mizhar"}
+{"_id": "qen0217", "text": "Al Mizhar First"}
+{"_id": "qen0218", "text": "Al Mizhar Second"}
+{"_id": "qen0219", "text": "Al Mizhar Third"}
+{"_id": "qen0220", "text": "Al Murqabat"}
+{"_id": "qen0221", "text": "Al Musalla (Dubai)"}
+{"_id": "qen0222", "text": "Al Muteena"}
+{"_id": "qen0223", "text": "Al Nahda First"}
+{"_id": "qen0224", "text": "Al Nahda Second"}
+{"_id": "qen0225", "text": "Al Oshoosh"}
+{"_id": "qen0226", "text": "Al Qaffay"}
+{"_id": "qen0227", "text": "Al Qaffāy"}
+{"_id": "qen0228", "text": "Al Qafāy"}
+{"_id": "qen0229", "text": "Al Qoaz"}
+{"_id": "qen0230", "text": "Al Qusais Industrial Fifth"}
+{"_id": "qen0231", "text": "Al Qusais Industrial First"}
+{"_id": "qen0232", "text": "Al Qusais Industrial Fourth"}
+{"_id": "qen0233", "text": "Al Qusais Industrial Second"}
+{"_id": "qen0234", "text": "Al Qusais Industrial Third"}
+{"_id": "qen0235", "text": "Al Qusais Old"}
+{"_id": "qen0236", "text": "Al Raffa"}
+{"_id": "qen0237", "text": "Al Ras"}
+{"_id": "qen0238", "text": "Al Rashidiya"}
+{"_id": "qen0239", "text": "Al Rega"}
+{"_id": "qen0240", "text": "Al Rowaiyah First"}
+{"_id": "qen0241", "text": "Al Rowaiyah Second"}
+{"_id": "qen0242", "text": "Al Rowaiyah Third"}
+{"_id": "qen0243", "text": "Al Ruwayyah"}
+{"_id": "qen0244", "text": "Al Sabkha"}
+{"_id": "qen0245", "text": "Al Safaa"}
+{"_id": "qen0246", "text": "Al Saffa First"}
+{"_id": "qen0247", "text": "Al Saffa Second"}
+{"_id": "qen0248", "text": "Al Safouh First"}
+{"_id": "qen0249", "text": "Al Safouh Second"}
+{"_id": "qen0250", "text": "Al Sanaiyya"}
+{"_id": "qen0251", "text": "Al Satwa"}
+{"_id": "qen0252", "text": "Al Sil‘"}
+{"_id": "qen0253", "text": "Al Suq Al Kabeer"}
+{"_id": "qen0254", "text": "Al Thanayah Fourth"}
+{"_id": "qen0255", "text": "Al Thanyah Fifth"}
+{"_id": "qen0256", "text": "Al Thanyah First"}
+{"_id": "qen0257", "text": "Al Thanyah Second"}
+{"_id": "qen0258", "text": "Al Thanyah Third"}
+{"_id": "qen0259", "text": "Al Ttay"}
+{"_id": "qen0260", "text": "Al Twar First"}
+{"_id": "qen0261", "text": "Al Twar Fourth"}
+{"_id": "qen0262", "text": "Al Twar Second"}
+{"_id": "qen0263", "text": "Al Twar Third"}
+{"_id": "qen0264", "text": "Al Waheda"}
+{"_id": "qen0265", "text": "Al Wajehah Al Bhariyah"}
+{"_id": "qen0266", "text": "Al Warqa Fifth"}
+{"_id": "qen0267", "text": "Al Warqa First"}
+{"_id": "qen0268", "text": "Al Warqa Fourth"}
+{"_id": "qen0269", "text": "Al Warqa Second"}
+{"_id": "qen0270", "text": "Al Warqa Third"}
+{"_id": "qen0271", "text": "Al Warsan First"}
+{"_id": "qen0272", "text": "Al Warsan Second"}
+{"_id": "qen0273", "text": "Al Warsan Third"}
+{"_id": "qen0274", "text": "Al Wasl"}
+{"_id": "qen0275", "text": "Al Wohoosh"}
+{"_id": "qen0276", "text": "Al Yas"}
+{"_id": "qen0277", "text": "Al Yelayiss 1"}
+{"_id": "qen0278", "text": "Al Yelayiss 2"}
+{"_id": "qen0279", "text": "Al Yelayiss 3"}
+{"_id": "qen0280", "text": "Al Yelayiss 4"}
+{"_id": "qen0281", "text": "Al Yelayiss 5"}
+{"_id": "qen0282", "text": "Al Yufrah 1"}
+{"_id": "qen0283", "text": "Al Yufrah 2"}
+{"_id": "qen0284", "text": "Al Yufrah 3"}
+{"_id": "qen0285", "text": "Al Yufrah 4"}
+{"_id": "qen0286", "text": "Al Zaroob"}
+{"_id": "qen0287", "text": "Al ‘Ayn"}
+{"_id": "qen0288", "text": "Al-Aweer"}
+{"_id": "qen0289", "text": "Al-Baloosh"}
+{"_id": "qen0290", "text": "Al-Bastakiyah"}
+{"_id": "qen0291", "text": "Al-Cornich"}
+{"_id": "qen0292", "text": "Al-Dzahiyyah Al-Jadeedah"}
+{"_id": "qen0293", "text": "Al-Muhaisnah North"}
+{"_id": "qen0294", "text": "Al-Murar Jadeed"}
+{"_id": "qen0295", "text": "Al-Murar Qadeem"}
+{"_id": "qen0296", "text": "Al-Musalla (Deira)"}
+{"_id": "qen0297", "text": "Al-Mustashfa West"}
+{"_id": "qen0298", "text": "Al-Nabgha"}
+{"_id": "qen0299", "text": "Al-Nahdah"}
+{"_id": "qen0300", "text": "Al-Nakhal"}
+{"_id": "qen0301", "text": "Al-Qiyadah"}
+{"_id": "qen0302", "text": "Al-Raulah"}
+{"_id": "qen0303", "text": "Al-Riqqa East"}
+{"_id": "qen0304", "text": "Al-Riqqa West"}
+{"_id": "qen0305", "text": "Al-Safiyyah"}
+{"_id": "qen0306", "text": "Al-Shumaal"}
+{"_id": "qen0307", "text": "Al-Souq Al Kabeer (Deira)"}
+{"_id": "qen0308", "text": "Al-Souq Al-Muqayatah"}
+{"_id": "qen0309", "text": "Al-Tawar"}
+{"_id": "qen0310", "text": "Al-Zarouniyyah"}
+{"_id": "qen0311", "text": "Almarmum First"}
+{"_id": "qen0312", "text": "Almarmum Third"}
+{"_id": "qen0313", "text": "Almeydan"}
+{"_id": "qen0314", "text": "Anakhali"}
+{"_id": "qen0315", "text": "Ar Ruways"}
+{"_id": "qen0316", "text": "Ar Ruwways"}
+{"_id": "qen0317", "text": "Ar Ru’ays"}
+{"_id": "qen0318", "text": "As Sila‘"}
+{"_id": "qen0319", "text": "As Sil‘"}
+{"_id": "qen0320", "text": "Ash Shāriqah"}
+{"_id": "qen0321", "text": "Az Zarqā’"}
+{"_id": "qen0322", "text": "BU KADRA"}
+{"_id": "qen0323", "text": "BURJ KHALIFA"}
+{"_id": "qen0324", "text": "BUSINESS BAY"}
+{"_id": "qen0325", "text": "Bahya"}
+{"_id": "qen0326", "text": "Bukadra"}
+{"_id": "qen0327", "text": "Bur Dubai"}
+{"_id": "qen0328", "text": "Burj Khalifa"}
+{"_id": "qen0329", "text": "Burj Nahar"}
+{"_id": "qen0330", "text": "Business Bay"}
+{"_id": "qen0331", "text": "CORNICHE DEIRA"}
+{"_id": "qen0332", "text": "Cornich Deira"}
+{"_id": "qen0333", "text": "DUBAI INT'L AIRPORT"}
+{"_id": "qen0334", "text": "DUBAI INT`L AIRPORT"}
+{"_id": "qen0335", "text": "DUBAI INVESTMENT PARK FIRST"}
+{"_id": "qen0336", "text": "DUBAI INVESTMENT PARK SECOND"}
+{"_id": "qen0337", "text": "Dalmah"}
+{"_id": "qen0338", "text": "Dalmā"}
+{"_id": "qen0339", "text": "Dubai"}
+{"_id": "qen0340", "text": "Dubai International Airport"}
+{"_id": "qen0341", "text": "Dubai Investment Park First"}
+{"_id": "qen0342", "text": "Dubai Investment Park Second"}
+{"_id": "qen0343", "text": "Dubayy"}
+{"_id": "qen0344", "text": "Dās"}
+{"_id": "qen0345", "text": "EL LESAILIY"}
+{"_id": "qen0346", "text": "ENKHALI"}
+{"_id": "qen0347", "text": "El Ain"}
+{"_id": "qen0348", "text": "Emirates Hills Fourth"}
+{"_id": "qen0349", "text": "Eyal Nasser"}
+{"_id": "qen0350", "text": "Festival City First"}
+{"_id": "qen0351", "text": "Fujaira"}
+{"_id": "qen0352", "text": "Fujairah"}
+{"_id": "qen0353", "text": "Fujayrah"}
+{"_id": "qen0354", "text": "Fujeira"}
+{"_id": "qen0355", "text": "GHADEER AL TAIR"}
+{"_id": "qen0356", "text": "GHADEER BARASHY"}
+{"_id": "qen0357", "text": "GRAYTEESAH"}
+{"_id": "qen0358", "text": "Gaffai"}
+{"_id": "qen0359", "text": "Ghadeer Al tair"}
+{"_id": "qen0360", "text": "Ghadeer Barashy"}
+{"_id": "qen0361", "text": "Grayteesah"}
+{"_id": "qen0362", "text": "HADAEQ SHEIKH MOHAMMED BIN RASHID"}
+{"_id": "qen0363", "text": "HATTA"}
+{"_id": "qen0364", "text": "HEFAIR"}
+{"_id": "qen0365", "text": "HESSYAN FIRST"}
+{"_id": "qen0366", "text": "HESSYAN SECOND"}
+{"_id": "qen0367", "text": "HOR AL ANZ"}
+{"_id": "qen0368", "text": "HOR AL ANZ EAST"}
+{"_id": "qen0369", "text": "Hadaeq Sheikh Mohammed Bin Rashid"}
+{"_id": "qen0370", "text": "Hafair"}
+{"_id": "qen0371", "text": "Hatta"}
+{"_id": "qen0372", "text": "Hessyan First"}
+{"_id": "qen0373", "text": "Hessyan Second"}
+{"_id": "qen0374", "text": "Hor Al Anz"}
+{"_id": "qen0375", "text": "Hor Al Anz East"}
+{"_id": "qen0376", "text": "Humaideya 1"}
+{"_id": "qen0377", "text": "Humaideya 2"}
+{"_id": "qen0378", "text": "Island 2"}
+{"_id": "qen0379", "text": "JABAL ALI FIRST"}
+{"_id": "qen0380", "text": "JABAL ALI INDUSTRIAL FIRST"}
+{"_id": "qen0381", "text": "JABAL ALI INDUSTRIAL SECOND"}
+{"_id": "qen0382", "text": "JABAL ALI INDUSTRIAL THIRD"}
+{"_id": "qen0383", "text": "JABAL ALI SECOND"}
+{"_id": "qen0384", "text": "JABAL ALI THIRD"}
+{"_id": "qen0385", "text": "JUMEIRA BAY"}
+{"_id": "qen0386", "text": "JUMEIRA FIRST"}
+{"_id": "qen0387", "text": "JUMEIRA ISLAND 2"}
+{"_id": "qen0388", "text": "JUMEIRA SECOND"}
+{"_id": "qen0389", "text": "JUMEIRA THIRD"}
+{"_id": "qen0390", "text": "Jabal Ali"}
+{"_id": "qen0391", "text": "Jabal Ali First"}
+{"_id": "qen0392", "text": "Jabal Ali Industrial First"}
+{"_id": "qen0393", "text": "Jabal Ali Industrial Second"}
+{"_id": "qen0394", "text": "Jabal Ali Industrial Third"}
+{"_id": "qen0395", "text": "Jabal Ali Second"}
+{"_id": "qen0396", "text": "Jabal Ali Third"}
+{"_id": "qen0397", "text": "Jezirat Yas"}
+{"_id": "qen0398", "text": "Jumeira Island 2"}
+{"_id": "qen0399", "text": "Jumeira Island First"}
+{"_id": "qen0400", "text": "Jumeirah"}
+{"_id": "qen0401", "text": "Jumeirah First"}
+{"_id": "qen0402", "text": "Jumeirah Second"}
+{"_id": "qen0403", "text": "Jumeirah Third"}
+{"_id": "qen0404", "text": "Jurf 1"}
+{"_id": "qen0405", "text": "Jurf 2"}
+{"_id": "qen0406", "text": "Jurf Industrial 1"}
+{"_id": "qen0407", "text": "Jurf Industrial 2"}
+{"_id": "qen0408", "text": "Jurf Industrial 3"}
+{"_id": "qen0409", "text": "Juzur al 'Alam"}
+{"_id": "qen0410", "text": "Kafāi"}
+{"_id": "qen0411", "text": "Kafāy"}
+{"_id": "qen0412", "text": "Kalbah"}
+{"_id": "qen0413", "text": "Kalbā"}
+{"_id": "qen0414", "text": "Khawr Fakkān"}
+{"_id": "qen0415", "text": "Khor Fakhan"}
+{"_id": "qen0416", "text": "Khor Fakkan"}
+{"_id": "qen0417", "text": "Khor al Fakhan"}
+{"_id": "qen0418", "text": "Khor al Fakkan"}
+{"_id": "qen0419", "text": "Khorfakan"}
+{"_id": "qen0420", "text": "LE HEMAIRA"}
+{"_id": "qen0421", "text": "LEHBAB FIRST"}
+{"_id": "qen0422", "text": "LEHBAB SECOND"}
+{"_id": "qen0423", "text": "Le Hemaira"}
+{"_id": "qen0424", "text": "Lehbab"}
+{"_id": "qen0425", "text": "Lehbab First"}
+{"_id": "qen0426", "text": "Lehbab Second"}
+{"_id": "qen0427", "text": "Liwara 1"}
+{"_id": "qen0428", "text": "Liwara 2"}
+{"_id": "qen0429", "text": "MADINAT AL MATAAR"}
+{"_id": "qen0430", "text": "MADINAT DUBAI AL MELAHEYAH"}
+{"_id": "qen0431", "text": "MADINAT HIND 1"}
+{"_id": "qen0432", "text": "MADINAT HIND 2"}
+{"_id": "qen0433", "text": "MADINAT HIND 3"}
+{"_id": "qen0434", "text": "MADINAT HIND 4"}
+{"_id": "qen0435", "text": "MADINAT LATIFA"}
+{"_id": "qen0436", "text": "MANKHOOL"}
+{"_id": "qen0437", "text": "MARGAB"}
+{"_id": "qen0438", "text": "MARGHAM"}
+{"_id": "qen0439", "text": "MARSA DUBAI"}
+{"_id": "qen0440", "text": "ME'AISEM FIRST"}
+{"_id": "qen0441", "text": "ME'AISEM SECOND"}
+{"_id": "qen0442", "text": "MENA JABAL ALI"}
+{"_id": "qen0443", "text": "MEREIYEEL"}
+{"_id": "qen0444", "text": "ME`AISEM FIRST"}
+{"_id": "qen0445", "text": "ME`AISEM SECOND"}
+{"_id": "qen0446", "text": "MIRDIF"}
+{"_id": "qen0447", "text": "MUGATRAH"}
+{"_id": "qen0448", "text": "MUHAISANAH FIFTH"}
+{"_id": "qen0449", "text": "MUHAISANAH FOURTH"}
+{"_id": "qen0450", "text": "MUHAISANAH SECOND"}
+{"_id": "qen0451", "text": "MUHAISANAH THIRD"}
+{"_id": "qen0452", "text": "MUHAISNAH FIRST"}
+{"_id": "qen0453", "text": "MUSHRAIF"}
+{"_id": "qen0454", "text": "Madinat Al Mataar"}
+{"_id": "qen0455", "text": "Madinat Dubai Almelaheyah"}
+{"_id": "qen0456", "text": "Madinat Hind 1"}
+{"_id": "qen0457", "text": "Madinat Hind 2"}
+{"_id": "qen0458", "text": "Madinat Hind 3"}
+{"_id": "qen0459", "text": "Madinat Hind 4"}
+{"_id": "qen0460", "text": "Madinat Latifa"}
+{"_id": "qen0461", "text": "Manama 1"}
+{"_id": "qen0462", "text": "Manama 10"}
+{"_id": "qen0463", "text": "Manama 11"}
+{"_id": "qen0464", "text": "Manama 12"}
+{"_id": "qen0465", "text": "Manama 13"}
+{"_id": "qen0466", "text": "Manama 14"}
+{"_id": "qen0467", "text": "Manama 15"}
+{"_id": "qen0468", "text": "Manama 16"}
+{"_id": "qen0469", "text": "Manama 2"}
+{"_id": "qen0470", "text": "Manama 3"}
+{"_id": "qen0471", "text": "Manama 4"}
+{"_id": "qen0472", "text": "Manama 5"}
+{"_id": "qen0473", "text": "Manama 6"}
+{"_id": "qen0474", "text": "Manama 7"}
+{"_id": "qen0475", "text": "Manama 8"}
+{"_id": "qen0476", "text": "Manama 9"}
+{"_id": "qen0477", "text": "Mankhool"}
+{"_id": "qen0478", "text": "Margham"}
+{"_id": "qen0479", "text": "Marsa Dubai"}
+{"_id": "qen0480", "text": "Masfout 1"}
+{"_id": "qen0481", "text": "Masfout 10"}
+{"_id": "qen0482", "text": "Masfout 11"}
+{"_id": "qen0483", "text": "Masfout 12"}
+{"_id": "qen0484", "text": "Masfout 13"}
+{"_id": "qen0485", "text": "Masfout 14"}
+{"_id": "qen0486", "text": "Masfout 15"}
+{"_id": "qen0487", "text": "Masfout 2"}
+{"_id": "qen0488", "text": "Masfout 3"}
+{"_id": "qen0489", "text": "Masfout 4"}
+{"_id": "qen0490", "text": "Masfout 6"}
+{"_id": "qen0491", "text": "Masfout 7"}
+{"_id": "qen0492", "text": "Masfout 8"}
+{"_id": "qen0493", "text": "Masfout 9"}
+{"_id": "qen0494", "text": "Me'Aisem First"}
+{"_id": "qen0495", "text": "Me'Aisem Second"}
+{"_id": "qen0496", "text": "Mena Jabal Ali"}
+{"_id": "qen0497", "text": "Mereiyeel"}
+{"_id": "qen0498", "text": "Mirdif"}
+{"_id": "qen0499", "text": "Mohammed Bin Zayed 1"}
+{"_id": "qen0500", "text": "Mohammed Bin Zayed 2"}
+{"_id": "qen0501", "text": "Mowaihat 1"}
+{"_id": "qen0502", "text": "Mowaihat 2"}
+{"_id": "qen0503", "text": "Mowaihat 3"}
+{"_id": "qen0504", "text": "Muashrah Al Bahraana"}
+{"_id": "qen0505", "text": "Mugatrah"}
+{"_id": "qen0506", "text": "Muhaisanah Fifth"}
+{"_id": "qen0507", "text": "Muhaisanah First"}
+{"_id": "qen0508", "text": "Muhaisanah Fourth"}
+{"_id": "qen0509", "text": "Muhaisanah Second"}
+{"_id": "qen0510", "text": "Muhaisanah Third"}
+{"_id": "qen0511", "text": "Muhaisna"}
+{"_id": "qen0512", "text": "Muragab"}
+{"_id": "qen0513", "text": "Mushairif"}
+{"_id": "qen0514", "text": "Mushrif"}
+{"_id": "qen0515", "text": "NAD AL SHIBA"}
+{"_id": "qen0516", "text": "NADD AL HAMAR"}
+{"_id": "qen0517", "text": "NADD AL SHIBA FIRST"}
+{"_id": "qen0518", "text": "NADD AL SHIBA FOURTH"}
+{"_id": "qen0519", "text": "NADD AL SHIBA SECOND"}
+{"_id": "qen0520", "text": "NADD AL SHIBA THIRD"}
+{"_id": "qen0521", "text": "NADD HESSA"}
+{"_id": "qen0522", "text": "NADD SHAMMA"}
+{"_id": "qen0523", "text": "NAIF"}
+{"_id": "qen0524", "text": "NAKHLAT DEIRA"}
+{"_id": "qen0525", "text": "NAKHLAT JABAL ALI"}
+{"_id": "qen0526", "text": "NAKHLAT JUMEIRA"}
+{"_id": "qen0527", "text": "NAZWAH"}
+{"_id": "qen0528", "text": "Nad Al Hamar"}
+{"_id": "qen0529", "text": "Nad Al Shiba"}
+{"_id": "qen0530", "text": "Nad Al Shiba First"}
+{"_id": "qen0531", "text": "Nad Al Shiba Fourth"}
+{"_id": "qen0532", "text": "Nad Al Shiba Second"}
+{"_id": "qen0533", "text": "Nad Al Shiba Third"}
+{"_id": "qen0534", "text": "Nad Rashid"}
+{"_id": "qen0535", "text": "Nad Shamma"}
+{"_id": "qen0536", "text": "Nadd Hessa"}
+{"_id": "qen0537", "text": "Naif"}
+{"_id": "qen0538", "text": "Naif North"}
+{"_id": "qen0539", "text": "Naif South"}
+{"_id": "qen0540", "text": "Nakheel 1"}
+{"_id": "qen0541", "text": "Nakheel 2"}
+{"_id": "qen0542", "text": "Nakhla Jabal Ali"}
+{"_id": "qen0543", "text": "Nakhlat Jabal ‘Alī"}
+{"_id": "qen0544", "text": "Nakhlat Jumayrah"}
+{"_id": "qen0545", "text": "Naklah Jumayra"}
+{"_id": "qen0546", "text": "Nazwah"}
+{"_id": "qen0547", "text": "Nuaimeya 1"}
+{"_id": "qen0548", "text": "Nuaimeya 2"}
+{"_id": "qen0549", "text": "Nuaimeya 3"}
+{"_id": "qen0550", "text": "OUD AL MUTEENA"}
+{"_id": "qen0551", "text": "OUD METHA"}
+{"_id": "qen0552", "text": "Oud Al Muteena"}
+{"_id": "qen0553", "text": "Oud Metha"}
+{"_id": "qen0554", "text": "PORT SAEED"}
+{"_id": "qen0555", "text": "Palm Deira"}
+{"_id": "qen0556", "text": "Palm Jabal Ali"}
+{"_id": "qen0557", "text": "Palm Jebel Ali"}
+{"_id": "qen0558", "text": "Palm Jumeira"}
+{"_id": "qen0559", "text": "Palm Jumeirah"}
+{"_id": "qen0560", "text": "Port Saeed"}
+{"_id": "qen0561", "text": "Qaffai"}
+{"_id": "qen0562", "text": "RAS AL KHOR"}
+{"_id": "qen0563", "text": "RAS AL KHOR IND. FIRST"}
+{"_id": "qen0564", "text": "RAS AL KHOR IND. SECOND"}
+{"_id": "qen0565", "text": "RAS AL KHOR IND. THIRD"}
+{"_id": "qen0566", "text": "REMAH"}
+{"_id": "qen0567", "text": "RIGGAT AL BUTEEN"}
+{"_id": "qen0568", "text": "Ragayeb 1"}
+{"_id": "qen0569", "text": "Ragayeb 2"}
+{"_id": "qen0570", "text": "Ras Al Khaimah"}
+{"_id": "qen0571", "text": "Ras Al Khor"}
+{"_id": "qen0572", "text": "Ras Al Khor Industrial First"}
+{"_id": "qen0573", "text": "Ras Al Khor Industrial Second"}
+{"_id": "qen0574", "text": "Ras Al Khor Industrial Third"}
+{"_id": "qen0575", "text": "Ras al Khaima"}
+{"_id": "qen0576", "text": "Rashideya 1"}
+{"_id": "qen0577", "text": "Rashideya 2"}
+{"_id": "qen0578", "text": "Rashideya 3"}
+{"_id": "qen0579", "text": "Rawdha 1"}
+{"_id": "qen0580", "text": "Rawdha 2"}
+{"_id": "qen0581", "text": "Rawdha 3"}
+{"_id": "qen0582", "text": "Ra’s al Khaymah"}
+{"_id": "qen0583", "text": "Rega Al Buteen"}
+{"_id": "qen0584", "text": "Remah"}
+{"_id": "qen0585", "text": "Riqat Masali"}
+{"_id": "qen0586", "text": "Rumaila 1"}
+{"_id": "qen0587", "text": "Rumaila 2"}
+{"_id": "qen0588", "text": "Rumaila 3"}
+{"_id": "qen0589", "text": "Ruwais"}
+{"_id": "qen0590", "text": "Ruweis"}
+{"_id": "qen0591", "text": "SAIH AL DAHAL"}
+{"_id": "qen0592", "text": "SAIH AL SALAM"}
+{"_id": "qen0593", "text": "SAIH ASHAEIB 2"}
+{"_id": "qen0594", "text": "SAIH SHUA'ALAH"}
+{"_id": "qen0595", "text": "SAIH SHUAIB 1"}
+{"_id": "qen0596", "text": "SAIH SHUAIB 2"}
+{"_id": "qen0597", "text": "SAIH SHUAIB 3"}
+{"_id": "qen0598", "text": "SAIH SHUAIB 4"}
+{"_id": "qen0599", "text": "Safia"}
+{"_id": "qen0600", "text": "Saih Aldahal"}
+{"_id": "qen0601", "text": "Saih Alsalam"}
+{"_id": "qen0602", "text": "Saih Shuaelah"}
+{"_id": "qen0603", "text": "Saih Shuaib 1"}
+{"_id": "qen0604", "text": "Saih Shuaib 2"}
+{"_id": "qen0605", "text": "Saih Shuaib 3"}
+{"_id": "qen0606", "text": "Saih Shuaib 4"}
+{"_id": "qen0607", "text": "Shaja"}
+{"_id": "qen0608", "text": "Shandagha"}
+{"_id": "qen0609", "text": "Shandagha East"}
+{"_id": "qen0610", "text": "Shandagha West"}
+{"_id": "qen0611", "text": "Shargah"}
+{"_id": "qen0612", "text": "Sharjah"}
+{"_id": "qen0613", "text": "Shārijah"}
+{"_id": "qen0614", "text": "Sikka Al Khail"}
+{"_id": "qen0615", "text": "Sikkat Al Khail North"}
+{"_id": "qen0616", "text": "Sikkat Al Khail South"}
+{"_id": "qen0617", "text": "Sila"}
+{"_id": "qen0618", "text": "Sir Banias"}
+{"_id": "qen0619", "text": "Sir Beni Yas"}
+{"_id": "qen0620", "text": "Souq Al-Lariyyah"}
+{"_id": "qen0621", "text": "Souq Al-Tamar"}
+{"_id": "qen0622", "text": "Souq Sikkat Al Khail"}
+{"_id": "qen0623", "text": "Sīr Banī Yās"}
+{"_id": "qen0624", "text": "TRADE CENTER FIRST"}
+{"_id": "qen0625", "text": "TRADE CENTER SECOND"}
+{"_id": "qen0626", "text": "Tallah 2"}
+{"_id": "qen0627", "text": "Tareeq Abu Dhabi"}
+{"_id": "qen0628", "text": "Tareeq Al Aweer"}
+{"_id": "qen0629", "text": "Tawaa Al Sayegh"}
+{"_id": "qen0630", "text": "Tawi Al Muraqqab"}
+{"_id": "qen0631", "text": "Tawi Alfuqa"}
+{"_id": "qen0632", "text": "The World Islands"}
+{"_id": "qen0633", "text": "Trade Center First"}
+{"_id": "qen0634", "text": "Trade Center Second"}
+{"_id": "qen0635", "text": "UM AL MOAMENEEN"}
+{"_id": "qen0636", "text": "UMM ADDAMIN"}
+{"_id": "qen0637", "text": "UMM AL DAMAN"}
+{"_id": "qen0638", "text": "UMM AL MO'MENEEN"}
+{"_id": "qen0639", "text": "UMM AL MO`MENEEN"}
+{"_id": "qen0640", "text": "UMM AL SHEIF"}
+{"_id": "qen0641", "text": "UMM ESELAY"}
+{"_id": "qen0642", "text": "UMM HURAIR FIRST"}
+{"_id": "qen0643", "text": "UMM HURAIR SECOND"}
+{"_id": "qen0644", "text": "UMM RAMOOL"}
+{"_id": "qen0645", "text": "UMM SUQEIM FIRST"}
+{"_id": "qen0646", "text": "UMM SUQEIM SECOND"}
+{"_id": "qen0647", "text": "UMM SUQEIM THIRD"}
+{"_id": "qen0648", "text": "Um Al Sheif"}
+{"_id": "qen0649", "text": "Um Almoameneen"}
+{"_id": "qen0650", "text": "Um Esalay"}
+{"_id": "qen0651", "text": "Um Hurair First"}
+{"_id": "qen0652", "text": "Um Hurair Second"}
+{"_id": "qen0653", "text": "Um Ramool"}
+{"_id": "qen0654", "text": "Um Suqaim"}
+{"_id": "qen0655", "text": "Um Suqaim First"}
+{"_id": "qen0656", "text": "Um Suqaim Second"}
+{"_id": "qen0657", "text": "Um Suqaim Third"}
+{"_id": "qen0658", "text": "Um al Qawain"}
+{"_id": "qen0659", "text": "Umm Addamin"}
+{"_id": "qen0660", "text": "Umm Al Quwain"}
+{"_id": "qen0661", "text": "Umm Hurair"}
+{"_id": "qen0662", "text": "Umm al Qaiwain"}
+{"_id": "qen0663", "text": "Umm al Qaywayn"}
+{"_id": "qen0664", "text": "Umm al Qiwain"}
+{"_id": "qen0665", "text": "Universe Islands"}
+{"_id": "qen0666", "text": "WADI AL ASAFA 6"}
+{"_id": "qen0667", "text": "WADI AL ASAFA 7"}
+{"_id": "qen0668", "text": "WADI AL SAFA 2"}
+{"_id": "qen0669", "text": "WADI AL SAFA 3"}
+{"_id": "qen0670", "text": "WADI AL SAFA 4"}
+{"_id": "qen0671", "text": "WADI AL SAFA 5"}
+{"_id": "qen0672", "text": "WADI AL SAFA 6"}
+{"_id": "qen0673", "text": "WADI AL SAFA 7"}
+{"_id": "qen0674", "text": "WADI ALAMARDI"}
+{"_id": "qen0675", "text": "WARSAN FIRST"}
+{"_id": "qen0676", "text": "WARSAN FOURTH"}
+{"_id": "qen0677", "text": "WARSAN SECOND"}
+{"_id": "qen0678", "text": "WARSAN THIRD"}
+{"_id": "qen0679", "text": "WORLD ISLANDS"}
+{"_id": "qen0680", "text": "Wadi Al Amardi"}
+{"_id": "qen0681", "text": "Wadi Al Safa 2"}
+{"_id": "qen0682", "text": "Wadi Al Safa 3"}
+{"_id": "qen0683", "text": "Wadi Al Safa 4"}
+{"_id": "qen0684", "text": "Wadi Al Safa 5"}
+{"_id": "qen0685", "text": "Wadi Al Safa 6"}
+{"_id": "qen0686", "text": "Wadi Al Safa 7"}
+{"_id": "qen0687", "text": "Warsan Fourth"}
+{"_id": "qen0688", "text": "World Islands"}
+{"_id": "qen0689", "text": "YARAAH"}
+{"_id": "qen0690", "text": "Yaraah"}
+{"_id": "qen0691", "text": "Yas"}
+{"_id": "qen0692", "text": "Yas Island"}
+{"_id": "qen0693", "text": "Yasmeen"}
+{"_id": "qen0694", "text": "Yās"}
+{"_id": "qen0695", "text": "ZAA'BEEL FIRST"}
+{"_id": "qen0696", "text": "ZAA'BEEL SECOND"}
+{"_id": "qen0697", "text": "ZAA`BEEL FIRST"}
+{"_id": "qen0698", "text": "ZAA`BEEL SECOND"}
+{"_id": "qen0699", "text": "ZA`ABEEL FIRST"}
+{"_id": "qen0700", "text": "ZA`ABEEL SECOND"}
+{"_id": "qen0701", "text": "Zaabeel First"}
+{"_id": "qen0702", "text": "Zaabeel Second"}
+{"_id": "qen0703", "text": "Zabeel East"}
+{"_id": "qen0704", "text": "Zahya"}
+{"_id": "qen0705", "text": "Zahya 2"}
+{"_id": "qen0706", "text": "Zareeba Duviya"}
+{"_id": "qen0707", "text": "Zarkā"}
+{"_id": "qen0708", "text": "Zirko"}
+{"_id": "qen0709", "text": "Zirkūh"}
+{"_id": "qen0710", "text": "Zorah"}
+{"_id": "qen0711", "text": "Zīrkū"}
+{"_id": "qen0712", "text": "‘Ain"}
+{"_id": "qen0713", "text": "‘Ajmān"}

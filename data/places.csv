@@ -1,0 +1,395 @@
+place_id,emirate,kind,name_en,name_ar,family,siblings,source,source_id
+ajm-aalia,Ajman,district,Aalia,العالية,aalia,0,ajman-open-data,
+ajm-aamra,Ajman,district,Aamra,العامرة,aamra,0,ajman-open-data,
+ajm-ajman-industrial-1,Ajman,district,Ajman Industrial 1,عجمان الصناعية 1,ajman industrial,1,ajman-open-data,
+ajm-ajman-industrial-2,Ajman,district,Ajman Industrial 2,عجمان الصناعية 2,ajman industrial,1,ajman-open-data,
+ajm-al-hlew-1,Ajman,district,Al Hlew 1,الحليو 1,al hlew,1,ajman-open-data,
+ajm-al-hlew-2,Ajman,district,Al Hlew 2,الحليو 2,al hlew,1,ajman-open-data,
+ajm-bahya,Ajman,district,Bahya,الباهية,bahya,0,ajman-open-data,
+ajm-humaideya-1,Ajman,district,Humaideya 1,الحميدية 1,humaideya,1,ajman-open-data,
+ajm-humaideya-2,Ajman,district,Humaideya 2,الحميدية 2,humaideya,1,ajman-open-data,
+ajm-jurf-1,Ajman,district,Jurf 1,الجرف 1,jurf,1,ajman-open-data,
+ajm-jurf-2,Ajman,district,Jurf 2,الجرف 2,jurf,1,ajman-open-data,
+ajm-jurf-industrial-1,Ajman,district,Jurf Industrial 1,الجرف الصناعية 1,jurf industrial,2,ajman-open-data,
+ajm-jurf-industrial-2,Ajman,district,Jurf Industrial 2,الجرف الصناعية 2,jurf industrial,2,ajman-open-data,
+ajm-jurf-industrial-3,Ajman,district,Jurf Industrial 3,الجرف الصناعية 3,jurf industrial,2,ajman-open-data,
+ajm-liwara-1,Ajman,district,Liwara 1,ليوارة 1,liwara,1,ajman-open-data,
+ajm-liwara-2,Ajman,district,Liwara 2,ليوارة 2,liwara,1,ajman-open-data,
+ajm-manama-1,Ajman,district,Manama 1,المنامة 1,manama,15,ajman-open-data,
+ajm-manama-10,Ajman,district,Manama 10,المنامة 10,manama,15,ajman-open-data,
+ajm-manama-11,Ajman,district,Manama 11,المنامة 11,manama,15,ajman-open-data,
+ajm-manama-12,Ajman,district,Manama 12,المنامة 12,manama,15,ajman-open-data,
+ajm-manama-13,Ajman,district,Manama 13,المنامة 13,manama,15,ajman-open-data,
+ajm-manama-14,Ajman,district,Manama 14,المنامة 14,manama,15,ajman-open-data,
+ajm-manama-15,Ajman,district,Manama 15,المنامة 15,manama,15,ajman-open-data,
+ajm-manama-16,Ajman,district,Manama 16,المنامة 16,manama,15,ajman-open-data,
+ajm-manama-2,Ajman,district,Manama 2,المنامة 2,manama,15,ajman-open-data,
+ajm-manama-3,Ajman,district,Manama 3,المنامة 3,manama,15,ajman-open-data,
+ajm-manama-4,Ajman,district,Manama 4,المنامة 4,manama,15,ajman-open-data,
+ajm-manama-5,Ajman,district,Manama 5,المنامة 5,manama,15,ajman-open-data,
+ajm-manama-6,Ajman,district,Manama 6,المنامة 6,manama,15,ajman-open-data,
+ajm-manama-7,Ajman,district,Manama 7,المنامة 7,manama,15,ajman-open-data,
+ajm-manama-8,Ajman,district,Manama 8,المنامة 8,manama,15,ajman-open-data,
+ajm-manama-9,Ajman,district,Manama 9,المنامة 9,manama,15,ajman-open-data,
+ajm-masfout-1,Ajman,district,Masfout 1,مصفوت 1,masfout,13,ajman-open-data,
+ajm-masfout-10,Ajman,district,Masfout 10,مصفوت 10,masfout,13,ajman-open-data,
+ajm-masfout-11,Ajman,district,Masfout 11,مصفوت 11,masfout,13,ajman-open-data,
+ajm-masfout-12,Ajman,district,Masfout 12,مصفوت 12,masfout,13,ajman-open-data,
+ajm-masfout-13,Ajman,district,Masfout 13,مصفوت 13,masfout,13,ajman-open-data,
+ajm-masfout-14,Ajman,district,Masfout 14,مصفوت 14,masfout,13,ajman-open-data,
+ajm-masfout-15,Ajman,district,Masfout 15,مصفوت 15,masfout,13,ajman-open-data,
+ajm-masfout-2,Ajman,district,Masfout 2,مصفوت 2,masfout,13,ajman-open-data,
+ajm-masfout-3,Ajman,district,Masfout 3,مصفوت 3,masfout,13,ajman-open-data,
+ajm-masfout-4,Ajman,district,Masfout 4,مصفوت 4,masfout,13,ajman-open-data,
+ajm-masfout-6,Ajman,district,Masfout 6,مصفوت 6,masfout,13,ajman-open-data,
+ajm-masfout-7,Ajman,district,Masfout 7,مصفوت 7,masfout,13,ajman-open-data,
+ajm-masfout-8,Ajman,district,Masfout 8,مصفوت 8,masfout,13,ajman-open-data,
+ajm-masfout-9,Ajman,district,Masfout 9,مصفوت 9,masfout,13,ajman-open-data,
+ajm-mohammed-bin-zayed-1,Ajman,district,Mohammed Bin Zayed 1,محمد بن زايد 1,mohammed bin zayed,1,ajman-open-data,
+ajm-mohammed-bin-zayed-2,Ajman,district,Mohammed Bin Zayed 2,محمد بن زايد 2,mohammed bin zayed,1,ajman-open-data,
+ajm-mowaihat-1,Ajman,district,Mowaihat 1,المويهات 1,mowaihat,2,ajman-open-data,
+ajm-mowaihat-2,Ajman,district,Mowaihat 2,المويهات 2,mowaihat,2,ajman-open-data,
+ajm-mowaihat-3,Ajman,district,Mowaihat 3,المويهات 3,mowaihat,2,ajman-open-data,
+ajm-mushairif,Ajman,district,Mushairif,مشيرف,mushairif,0,ajman-open-data,
+ajm-nakheel-1,Ajman,district,Nakheel 1,النخيل 1,nakheel,1,ajman-open-data,
+ajm-nakheel-2,Ajman,district,Nakheel 2,النخيل 2,nakheel,1,ajman-open-data,
+ajm-nuaimeya-1,Ajman,district,Nuaimeya 1,النعيمية 1,nuaimeya,2,ajman-open-data,
+ajm-nuaimeya-2,Ajman,district,Nuaimeya 2,النعيمية 2,nuaimeya,2,ajman-open-data,
+ajm-nuaimeya-3,Ajman,district,Nuaimeya 3,النعيمية 3,nuaimeya,2,ajman-open-data,
+ajm-ragayeb-1,Ajman,district,Ragayeb 1,الرقايب 1,ragayeb,1,ajman-open-data,
+ajm-ragayeb-2,Ajman,district,Ragayeb 2,الرقايب 2,ragayeb,1,ajman-open-data,
+ajm-rashideya-1,Ajman,district,Rashideya 1,الراشدية 1,rashideya,2,ajman-open-data,
+ajm-rashideya-2,Ajman,district,Rashideya 2,الراشدية 2,rashideya,2,ajman-open-data,
+ajm-rashideya-3,Ajman,district,Rashideya 3,الراشدية 3,rashideya,2,ajman-open-data,
+ajm-rawdha-1,Ajman,district,Rawdha 1,الروضة 1,rawdha,2,ajman-open-data,
+ajm-rawdha-2,Ajman,district,Rawdha 2,الروضة 2,rawdha,2,ajman-open-data,
+ajm-rawdha-3,Ajman,district,Rawdha 3,الروضة 3,rawdha,2,ajman-open-data,
+ajm-rumaila-1,Ajman,district,Rumaila 1,الرميلة 1,rumaila,2,ajman-open-data,
+ajm-rumaila-2,Ajman,district,Rumaila 2,الرميلة 2,rumaila,2,ajman-open-data,
+ajm-rumaila-3,Ajman,district,Rumaila 3,الرميلة 3,rumaila,2,ajman-open-data,
+ajm-safia,Ajman,district,Safia,الصفيا,safia,0,ajman-open-data,
+ajm-tallah-2,Ajman,district,Tallah 2,التلة 2,tallah,0,ajman-open-data,
+ajm-yasmeen,Ajman,district,Yasmeen,الياسمين,yasmeen,0,ajman-open-data,
+ajm-zahya,Ajman,district,Zahya,الزاهية,zahya,1,ajman-open-data,
+ajm-zahya-2,Ajman,district,Zahya 2,الزاهية 2,zahya,1,ajman-open-data,
+ajm-zorah,Ajman,district,Zorah,الزوراء,zorah,0,ajman-open-data,
+dxb-abu-hail,Dubai,area,Abu Hail,ابو هيل,abu hail,0,dubai-area-names,dld_area_id=230
+dxb-al-asbaq,Dubai,area,Al Asbaq,العسبق,al asbaq,0,dubai-area-names,dld_area_id=281
+dxb-al-athbah,Dubai,area,AL Athbah,العذبة,al athbah,0,dubai-area-names,dld_area_id=473
+dxb-al-aweer,Dubai,area,Al-Aweer,العوير,al aweer,2,dubai-area-names,dld_area_id=423
+dxb-al-aweer-first,Dubai,area,Al Aweer First,العوير الأولى,al aweer,2,dubai-area-names,dld_area_id=398
+dxb-al-aweer-second,Dubai,area,Al Aweer Second,العوير الثانية,al aweer,2,dubai-area-names,dld_area_id=399
+dxb-al-baagh,Dubai,area,Al Baagh,الباغ,al baagh,0,dubai-area-names,dld_area_id=289
+dxb-al-bada,Dubai,area,Al Bada,البدع,al bada,0,dubai-area-names,dld_area_id=276
+dxb-al-baharna,Dubai,area,Al Baharna,البحارنه,al baharna,0,dubai-area-names,dld_area_id=272
+dxb-al-baloosh,Dubai,area,Al-Baloosh,البلوش,al baloosh,0,dubai-area-names,dld_area_id=273
+dxb-al-baraha,Dubai,area,Al Baraha,البراحه,al baraha,0,dubai-area-names,dld_area_id=239
+dxb-al-barsha,Dubai,area,Al Barsha,البرشاء,al barsha,5,dubai-area-names,dld_area_id=292
+dxb-al-barsha-first,Dubai,area,Al Barsha First,البرشاء الاولى,al barsha,5,dubai-area-names,dld_area_id=368
+dxb-al-barsha-second,Dubai,area,Al Barsha Second,البرشاء الثانيه,al barsha,5,dubai-area-names,dld_area_id=393
+dxb-al-barsha-south-fifth,Dubai,area,Al Barsha South Fifth,البرشاء جنوب الخامسة,al barsha,5,dubai-area-names,dld_area_id=442
+dxb-al-barsha-south-fourth,Dubai,area,Al Barsha South Fourth,البرشاء جنوب الرابعة,al barsha,5,dubai-area-names,dld_area_id=441
+dxb-al-barsha-third,Dubai,area,Al Barsha Third,البرشاء الثالثه,al barsha,5,dubai-area-names,dld_area_id=369
+dxb-al-barshaa-south-first,Dubai,area,Al Barshaa South First,البرشاء جنوب الاولى,al barshaa,2,dubai-area-names,dld_area_id=415
+dxb-al-barshaa-south-second,Dubai,area,Al Barshaa South Second,البرشاء جنوب الثانية,al barshaa,2,dubai-area-names,dld_area_id=414
+dxb-al-barshaa-south-third,Dubai,area,Al Barshaa South Third,البرشاء جنوب الثالثة,al barshaa,2,dubai-area-names,dld_area_id=409
+dxb-al-bastakiyah,Dubai,area,Al-Bastakiyah,البستكيه,al bastakiyah,0,dubai-area-names,dld_area_id=387
+dxb-al-buteen,Dubai,area,Al Buteen,البطين,al buteen,0,dubai-area-names,dld_area_id=254
+dxb-al-cornich,Dubai,area,Al-Cornich,الكورنيش,al cornich,0,dubai-area-names,dld_area_id=431
+dxb-al-dhagaya,Dubai,area,Al Dhagaya,الضغايه,al dhagaya,0,dubai-area-names,dld_area_id=238
+dxb-al-dzahiyyah-al-jadeedah,Dubai,area,Al-Dzahiyyah Al-Jadeedah,الضاحيه الجديده,al dzahiyyah al jadeedah,0,dubai-area-names,dld_area_id=425
+dxb-al-eyas,Dubai,area,Al Eyas,العياص,al eyas,0,dubai-area-names,dld_area_id=400
+dxb-al-faga-a,Dubai,area,Al Faga'A,الفقع,al faga a,0,dubai-area-names,dld_area_id=470
+dxb-al-fahidi,Dubai,area,Al Fahidi,الفهيدى,al fahidi,0,dubai-area-names,dld_area_id=283
+dxb-al-garhoud,Dubai,area,Al Garhoud,القرهود,al garhoud,0,dubai-area-names,dld_area_id=378
+dxb-al-goze-first,Dubai,area,Al Goze First,القوز الاولى,al goze,2,dubai-area-names,dld_area_id=338
+dxb-al-goze-fourth,Dubai,area,Al Goze Fourth,القوز الرابعه,al goze,2,dubai-area-names,dld_area_id=348
+dxb-al-goze-industrial-first,Dubai,area,Al Goze Industrial First,القوز الصناعيه الاولى,al goze industrial,3,dubai-area-names,dld_area_id=308
+dxb-al-goze-industrial-fourth,Dubai,area,Al Goze Industrial Fourth,القوز الصناعيه الرابعه,al goze industrial,3,dubai-area-names,dld_area_id=373
+dxb-al-goze-industrial-second,Dubai,area,Al Goze Industrial Second,القوز الصناعيه الثانيه,al goze industrial,3,dubai-area-names,dld_area_id=372
+dxb-al-goze-industrial-third,Dubai,area,Al Goze Industrial Third,القوز الصناعيه الثالثه,al goze industrial,3,dubai-area-names,dld_area_id=309
+dxb-al-goze-third,Dubai,area,Al Goze Third,القوز الثالثه,al goze,2,dubai-area-names,dld_area_id=347
+dxb-al-hamriya,Dubai,area,Al Hamriya,الحمريه,al hamriya,0,dubai-area-names,dld_area_id=269
+dxb-al-hamriya-port,Dubai,area,Al Hamriya Port,ميناء الحمريه,al hamriya port,0,dubai-area-names,dld_area_id=346
+dxb-al-hathmah,Dubai,area,Al Hathmah,الحثمة,al hathmah,0,dubai-area-names,dld_area_id=512
+dxb-al-hebiah-fifth,Dubai,area,Al Hebiah Fifth,الحبيه الخامسة,al hebiah,5,dubai-area-names,dld_area_id=451
+dxb-al-hebiah-first,Dubai,area,Al Hebiah First,الحبيه الاولى,al hebiah,5,dubai-area-names,dld_area_id=444
+dxb-al-hebiah-fourth,Dubai,area,Al Hebiah Fourth,الحبيه الرابعة,al hebiah,5,dubai-area-names,dld_area_id=435
+dxb-al-hebiah-second,Dubai,area,Al Hebiah Second,الحبيه الثانية,al hebiah,5,dubai-area-names,dld_area_id=452
+dxb-al-hebiah-sixth,Dubai,area,Al Hebiah Sixth,الحبيه السادسة,al hebiah,5,dubai-area-names,dld_area_id=531
+dxb-al-hebiah-third,Dubai,area,Al Hebiah Third,الحبية الثالثة,al hebiah,5,dubai-area-names,dld_area_id=523
+dxb-al-hudaiba,Dubai,area,Al Hudaiba,الحضيبه,al hudaiba,0,dubai-area-names,dld_area_id=365
+dxb-al-jadaf,Dubai,area,Al Jadaf,الجداف,al jadaf,0,dubai-area-names,dld_area_id=334
+dxb-al-jafliya,Dubai,area,Al Jafliya,الجافليه,al jafliya,0,dubai-area-names,dld_area_id=328
+dxb-al-karama,Dubai,area,Al Karama,الكرامه,al karama,0,dubai-area-names,dld_area_id=271
+dxb-al-khabeesi,Dubai,area,Al Khabeesi,الخبيصى,al khabeesi,0,dubai-area-names,dld_area_id=247
+dxb-al-khairan-first,Dubai,area,Al Khairan First,الخيران الأولى,al khairan,1,dubai-area-names,dld_area_id=447
+dxb-al-khairan-second,Dubai,area,Al Khairan Second,الخيران الثانية,al khairan,1,dubai-area-names,dld_area_id=448
+dxb-al-khawaneej,Dubai,area,Al Khawaneej,الخوانيج,al khawaneej,2,dubai-area-names,dld_area_id=257
+dxb-al-khawaneej-first,Dubai,area,Al Khawaneej First,الخوانيج الأولى,al khawaneej,2,dubai-area-names,dld_area_id=396
+dxb-al-khawaneej-second,Dubai,area,Al Khawaneej Second,الخوانيج الثانية,al khawaneej,2,dubai-area-names,dld_area_id=397
+dxb-al-kheeran,Dubai,area,Al Kheeran,الخيران,al kheeran,0,dubai-area-names,dld_area_id=437
+dxb-al-kifaf,Dubai,area,Al Kifaf,الكفاف,al kifaf,0,dubai-area-names,dld_area_id=366
+dxb-al-layan-2,Dubai,area,Al Layan 2,الليان 2,al layan,0,dubai-area-names,dld_area_id=520
+dxb-al-layan1,Dubai,area,Al Layan1,الليان1,al layan1,0,dubai-area-names,dld_area_id=519
+dxb-al-lusaily,Dubai,area,Al Lusaily,اللسيلى,al lusaily,0,dubai-area-names,dld_area_id=391
+dxb-al-maha,Dubai,area,Al Maha,المها,al maha,0,dubai-area-names,dld_area_id=499
+dxb-al-mamzer,Dubai,area,Al Mamzer,الممزر,al mamzer,0,dubai-area-names,dld_area_id=231
+dxb-al-manara,Dubai,area,Al Manara,المناره,al manara,0,dubai-area-names,dld_area_id=315
+dxb-al-mararr,Dubai,area,Al Mararr,المرر,al mararr,0,dubai-area-names,dld_area_id=339
+dxb-al-marmoom,Dubai,area,Al Marmoom,المرموم,al marmoom,0,dubai-area-names,dld_area_id=288
+dxb-al-merkadh,Dubai,area,Al Merkadh,المركاض,al merkadh,0,dubai-area-names,dld_area_id=412
+dxb-al-meryal,Dubai,area,Al Meryal,المريال,al meryal,0,dubai-area-names,dld_area_id=490
+dxb-al-mizhar,Dubai,area,Al Mizhar,المزهر,al mizhar,4,dubai-area-names,dld_area_id=380
+dxb-al-mizhar-first,Dubai,area,Al Mizhar First,المزهر الاولى,al mizhar,4,dubai-area-names,dld_area_id=316
+dxb-al-mizhar-fourth,Dubai,area,AL MIZHAR FOURTH,المزهر الرابعة,al mizhar,4,dubai-area-names,dld_area_id=402
+dxb-al-mizhar-second,Dubai,area,Al Mizhar Second,المزهر الثانيه,al mizhar,4,dubai-area-names,dld_area_id=394
+dxb-al-mizhar-third,Dubai,area,Al Mizhar Third,المزهر الثالثة,al mizhar,4,dubai-area-names,dld_area_id=403
+dxb-al-muhaisnah-north,Dubai,area,Al-Muhaisnah North,محيصنه شمال,al muhaisnah,0,dubai-area-names,dld_area_id=265
+dxb-al-murar-jadeed,Dubai,area,Al-Murar Jadeed,المرر الجديد,al murar jadeed,0,dubai-area-names,dld_area_id=246
+dxb-al-murar-qadeem,Dubai,area,Al-Murar Qadeem,المرر القديم,al murar qadeem,0,dubai-area-names,dld_area_id=245
+dxb-al-murqabat,Dubai,area,Al Murqabat,المرقبات,al murqabat,0,dubai-area-names,dld_area_id=244
+dxb-al-musalla-deira,Dubai,area,Al-Musalla (Deira),المصلى - ديرة,al musalla deira,0,dubai-area-names,dld_area_id=259
+dxb-al-musalla-dubai,Dubai,area,Al Musalla (Dubai),المصلى - دبي,al musalla dubai,0,dubai-area-names,dld_area_id=268
+dxb-al-mustashfa-west,Dubai,area,Al-Mustashfa West,المستشفى غرب,al mustashfa,0,dubai-area-names,dld_area_id=421
+dxb-al-muteena,Dubai,area,Al Muteena,المطينه,al muteena,0,dubai-area-names,dld_area_id=249
+dxb-al-nabgha,Dubai,area,Al-Nabgha,النبغا,al nabgha,0,dubai-area-names,dld_area_id=290
+dxb-al-nahda-first,Dubai,area,Al Nahda First,النهده الاولى,al nahda,1,dubai-area-names,dld_area_id=355
+dxb-al-nahda-second,Dubai,area,Al Nahda Second,النهده الثانيه,al nahda,1,dubai-area-names,dld_area_id=301
+dxb-al-nahdah,Dubai,area,Al-Nahdah,النهده,al nahdah,0,dubai-area-names,dld_area_id=263
+dxb-al-nakhal,Dubai,area,Al-Nakhal,النخل,al nakhal,0,dubai-area-names,dld_area_id=377
+dxb-al-oshoosh,Dubai,area,Al Oshoosh,العشوش,al oshoosh,0,dubai-area-names,dld_area_id=516
+dxb-al-qiyadah,Dubai,area,Al-Qiyadah,القياده,al qiyadah,0,dubai-area-names,dld_area_id=424
+dxb-al-qoaz,Dubai,area,Al Qoaz,القوز,al qoaz,0,dubai-area-names,dld_area_id=277
+dxb-al-qusais,Dubai,area,AL QUSAIS,القصيص,al qusais,1,dubai-area-names,dld_area_id=305
+dxb-al-qusais-industrial-fifth,Dubai,area,Al Qusais Industrial Fifth,القصيص الصناعيه الخامسه,al qusais industrial,4,dubai-area-names,dld_area_id=323
+dxb-al-qusais-industrial-first,Dubai,area,Al Qusais Industrial First,القصيص الصناعيه الاولى,al qusais industrial,4,dubai-area-names,dld_area_id=363
+dxb-al-qusais-industrial-fourth,Dubai,area,Al Qusais Industrial Fourth,القصيص الصناعيه الرابعه,al qusais industrial,4,dubai-area-names,dld_area_id=322
+dxb-al-qusais-industrial-second,Dubai,area,Al Qusais Industrial Second,القصيص الصناعيه الثانيه,al qusais industrial,4,dubai-area-names,dld_area_id=320
+dxb-al-qusais-industrial-third,Dubai,area,Al Qusais Industrial Third,القصيص الصناعيه الثالثه,al qusais industrial,4,dubai-area-names,dld_area_id=321
+dxb-al-qusais-old,Dubai,area,Al Qusais Old,القصيص القديمة,al qusais,1,dubai-area-names,dld_area_id=241
+dxb-al-raffa,Dubai,area,Al Raffa,الرفاعه,al raffa,0,dubai-area-names,dld_area_id=267
+dxb-al-ras,Dubai,area,Al Ras,الراس,al ras,0,dubai-area-names,dld_area_id=242
+dxb-al-rashidiya,Dubai,area,Al Rashidiya,الراشديه,al rashidiya,0,dubai-area-names,dld_area_id=300
+dxb-al-raulah,Dubai,area,Al-Raulah,الروله,al raulah,0,dubai-area-names,dld_area_id=386
+dxb-al-rega,Dubai,area,Al Rega,الرقه,al rega,0,dubai-area-names,dld_area_id=356
+dxb-al-riqqa-east,Dubai,area,Al-Riqqa East,الرقه شرق,al riqqa,1,dubai-area-names,dld_area_id=252
+dxb-al-riqqa-west,Dubai,area,Al-Riqqa West,الرقه غرب,al riqqa,1,dubai-area-names,dld_area_id=253
+dxb-al-rowaiyah-first,Dubai,area,Al Rowaiyah First,الروية الأولى,al rowaiyah,2,dubai-area-names,dld_area_id=492
+dxb-al-rowaiyah-second,Dubai,area,Al Rowaiyah Second,الروية الثانية,al rowaiyah,2,dubai-area-names,dld_area_id=493
+dxb-al-rowaiyah-third,Dubai,area,Al Rowaiyah Third,الرويه الثالثه,al rowaiyah,2,dubai-area-names,dld_area_id=471
+dxb-al-ruwayyah,Dubai,area,Al Ruwayyah,الرويه,al ruwayyah,0,dubai-area-names,dld_area_id=296
+dxb-al-sabkha,Dubai,area,Al Sabkha,السبخه,al sabkha,0,dubai-area-names,dld_area_id=237
+dxb-al-safaa,Dubai,area,Al Safaa,الصفا,al safaa,0,dubai-area-names,dld_area_id=270
+dxb-al-saffa-first,Dubai,area,Al Saffa First,الصفا الاولى,al saffa,1,dubai-area-names,dld_area_id=313
+dxb-al-saffa-second,Dubai,area,Al Saffa Second,الصفا الثانيه,al saffa,1,dubai-area-names,dld_area_id=314
+dxb-al-safiyyah,Dubai,area,Al-Safiyyah,الصفيه,al safiyyah,0,dubai-area-names,dld_area_id=243
+dxb-al-safouh-first,Dubai,area,Al Safouh First,الصفوح الاولى,al safouh,1,dubai-area-names,dld_area_id=307
+dxb-al-safouh-second,Dubai,area,Al Safouh Second,الصفوح الثانيه,al safouh,1,dubai-area-names,dld_area_id=371
+dxb-al-sanaiyya,Dubai,area,Al Sanaiyya,الصناعيه,al sanaiyya,0,dubai-area-names,dld_area_id=287
+dxb-al-satwa,Dubai,area,Al Satwa,السطوه,al satwa,0,dubai-area-names,dld_area_id=266
+dxb-al-shumaal,Dubai,area,Al-Shumaal,الشمال,al shumaal,0,dubai-area-names,dld_area_id=379
+dxb-al-souq-al-kabeer-deira,Dubai,area,Al-Souq Al Kabeer (Deira),السوق الكبير - ديرة,al souq al kabeer deira,0,dubai-area-names,dld_area_id=250
+dxb-al-souq-al-muqayatah,Dubai,area,Al-Souq Al-Muqayatah,سوق المخايطه,al souq al muqayatah,0,dubai-area-names,dld_area_id=260
+dxb-al-suq-al-kabeer,Dubai,area,Al Suq Al Kabeer,السوق الكبير,al suq al kabeer,0,dubai-area-names,dld_area_id=367
+dxb-al-tawar,Dubai,area,Al-Tawar,الطوار,al tawar,0,dubai-area-names,dld_area_id=256
+dxb-al-thanayah-fourth,Dubai,area,Al Thanayah Fourth,الثنيه الرابعة,al thanayah,0,dubai-area-names,dld_area_id=352
+dxb-al-thanyah-fifth,Dubai,area,Al Thanyah Fifth,الثنيه الخامسة,al thanyah,3,dubai-area-names,dld_area_id=350
+dxb-al-thanyah-first,Dubai,area,Al Thanyah First,الثنيه الأولى,al thanyah,3,dubai-area-names,dld_area_id=443
+dxb-al-thanyah-second,Dubai,area,Al Thanyah Second,الثنيه الثانية,al thanyah,3,dubai-area-names,dld_area_id=433
+dxb-al-thanyah-third,Dubai,area,Al Thanyah Third,الثنيه الثالثة,al thanyah,3,dubai-area-names,dld_area_id=351
+dxb-al-ttay,Dubai,area,Al Ttay,الطي,al ttay,0,dubai-area-names,dld_area_id=438
+dxb-al-twar-fifth,Dubai,area,AL TWAR FIFTH,الطوار الخامسة,al twar,4,dubai-area-names,dld_area_id=357
+dxb-al-twar-first,Dubai,area,Al Twar First,الطوار الاولى,al twar,4,dubai-area-names,dld_area_id=358
+dxb-al-twar-fourth,Dubai,area,Al Twar Fourth,الطوار الرابعة,al twar,4,dubai-area-names,dld_area_id=306
+dxb-al-twar-second,Dubai,area,Al Twar Second,الطوار الثانيه,al twar,4,dubai-area-names,dld_area_id=310
+dxb-al-twar-third,Dubai,area,Al Twar Third,الطوار الثالثه,al twar,4,dubai-area-names,dld_area_id=359
+dxb-al-waheda,Dubai,area,Al Waheda,الوحيده,al waheda,0,dubai-area-names,dld_area_id=382
+dxb-al-wajehah-al-bhariyah,Dubai,area,Al Wajehah Al Bhariyah,الواجهة البحرية,al wajehah al bhariyah,0,dubai-area-names,dld_area_id=446
+dxb-al-warqa-fifth,Dubai,area,Al Warqa Fifth,الورقاء الخامسة,al warqa,4,dubai-area-names,dld_area_id=450
+dxb-al-warqa-first,Dubai,area,Al Warqa First,الورقاء الاولى,al warqa,4,dubai-area-names,dld_area_id=297
+dxb-al-warqa-fourth,Dubai,area,Al Warqa Fourth,الورقاء الرابعه,al warqa,4,dubai-area-names,dld_area_id=299
+dxb-al-warqa-second,Dubai,area,Al Warqa Second,الورقاء الثانيه,al warqa,4,dubai-area-names,dld_area_id=354
+dxb-al-warqa-third,Dubai,area,Al Warqa Third,الورقاء الثالثه,al warqa,4,dubai-area-names,dld_area_id=298
+dxb-al-warsan-first,Dubai,area,Al Warsan First,ورسان الاولى,al warsan,2,dubai-area-names,dld_area_id=343
+dxb-al-warsan-second,Dubai,area,Al Warsan Second,ورسان الثانيه,al warsan,2,dubai-area-names,dld_area_id=344
+dxb-al-warsan-third,Dubai,area,Al Warsan Third,ورسان الثالثه,al warsan,2,dubai-area-names,dld_area_id=345
+dxb-al-wasl,Dubai,area,Al Wasl,الوصل,al wasl,0,dubai-area-names,dld_area_id=364
+dxb-al-wohoosh,Dubai,area,Al Wohoosh,الوحوش,al wohoosh,0,dubai-area-names,dld_area_id=488
+dxb-al-yelayiss-1,Dubai,area,Al Yelayiss 1,اليلايس 1,al yelayiss,4,dubai-area-names,dld_area_id=506
+dxb-al-yelayiss-2,Dubai,area,Al Yelayiss 2,اليلايس 2,al yelayiss,4,dubai-area-names,dld_area_id=507
+dxb-al-yelayiss-3,Dubai,area,Al Yelayiss 3,اليلايس 3,al yelayiss,4,dubai-area-names,dld_area_id=508
+dxb-al-yelayiss-4,Dubai,area,Al Yelayiss 4,اليلايس 4,al yelayiss,4,dubai-area-names,dld_area_id=509
+dxb-al-yelayiss-5,Dubai,area,Al Yelayiss 5,اليلايس 5,al yelayiss,4,dubai-area-names,dld_area_id=510
+dxb-al-yufrah-1,Dubai,area,Al Yufrah 1,اليفره 1,al yufrah,3,dubai-area-names,dld_area_id=469
+dxb-al-yufrah-2,Dubai,area,Al Yufrah 2,اليفره 2,al yufrah,3,dubai-area-names,dld_area_id=449
+dxb-al-yufrah-3,Dubai,area,Al Yufrah 3,اليفره 3,al yufrah,3,dubai-area-names,dld_area_id=528
+dxb-al-yufrah-4,Dubai,area,Al Yufrah 4,اليفره 4,al yufrah,3,dubai-area-names,dld_area_id=529
+dxb-al-zaroob,Dubai,area,Al Zaroob,الزروب,al zaroob,0,dubai-area-names,dld_area_id=429
+dxb-al-zarouniyyah,Dubai,area,Al-Zarouniyyah,الزرعونيه,al zarouniyyah,0,dubai-area-names,dld_area_id=262
+dxb-almarmum-first,Dubai,area,Almarmum First,المرموم الاولى,almarmum,1,dubai-area-names,dld_area_id=460
+dxb-almarmum-third,Dubai,area,Almarmum Third,المرموم الثالثة,almarmum,1,dubai-area-names,dld_area_id=461
+dxb-almeydan,Dubai,area,Almeydan,الميدان,almeydan,0,dubai-area-names,dld_area_id=440
+dxb-anakhali,Dubai,area,Anakhali,نخلي,anakhali,0,dubai-area-names,dld_area_id=487
+dxb-bukadra,Dubai,area,Bukadra,بوكدرة,bukadra,0,dubai-area-names,dld_area_id=405
+dxb-bur-dubai,Dubai,area,Bur Dubai,بر دبى,bur dubai,0,dubai-area-names,dld_area_id=384
+dxb-burj-khalifa,Dubai,area,Burj Khalifa,برج خليفة,burj khalifa,0,dubai-area-names,dld_area_id=390
+dxb-burj-nahar,Dubai,area,Burj Nahar,برج نهار,burj nahar,0,dubai-area-names,dld_area_id=236
+dxb-business-bay,Dubai,area,Business Bay,الخليج التجارى,business bay,0,dubai-area-names,dld_area_id=526
+dxb-cornich-deira,Dubai,area,Cornich Deira,كورنيش ديره,cornich deira,0,dubai-area-names,dld_area_id=416
+dxb-dubai-international-airport,Dubai,area,Dubai International Airport,مطار دبي الدولي,dubai international airport,0,dubai-area-names,dld_area_id=430
+dxb-dubai-investment-park-first,Dubai,area,Dubai Investment Park First,مجمع دبي للاستثمار الاول,dubai investment park,1,dubai-area-names,dld_area_id=458
+dxb-dubai-investment-park-second,Dubai,area,Dubai Investment Park Second,مجمع دبي للاستثمار الثاني,dubai investment park,1,dubai-area-names,dld_area_id=459
+dxb-emirates-hills-fourth,Dubai,area,Emirates Hills Fourth,تلال الامارات الرابعه,emirates hills,0,dubai-area-names,dld_area_id=353
+dxb-eyal-nasser,Dubai,area,Eyal Nasser,عيال ناصر,eyal nasser,0,dubai-area-names,dld_area_id=235
+dxb-festival-city-first,Dubai,area,Festival City First,مدينة المهرجان الأولى,festival city,0,dubai-area-names,dld_area_id=436
+dxb-ghadeer-al-tair,Dubai,area,Ghadeer Al tair,غدير الطير,ghadeer al tair,0,dubai-area-names,dld_area_id=340
+dxb-ghadeer-barashy,Dubai,area,Ghadeer Barashy,غدير براشي,ghadeer barashy,0,dubai-area-names,dld_area_id=514
+dxb-grayteesah,Dubai,area,Grayteesah,قريطيسه,grayteesah,0,dubai-area-names,dld_area_id=349
+dxb-hadaeq-sheikh-mohammed-bin-rashid,Dubai,area,Hadaeq Sheikh Mohammed Bin Rashid,حدائق الشيخ محمد بن راشد,hadaeq sheikh mohammed bin rashid,0,dubai-area-names,dld_area_id=482
+dxb-hafair,Dubai,area,Hafair,حفير,hafair,0,dubai-area-names,dld_area_id=521
+dxb-hatta,Dubai,area,Hatta,حتا,hatta,0,dubai-area-names,dld_area_id=525
+dxb-hessyan-first,Dubai,area,Hessyan First,حصيان الاولى,hessyan,1,dubai-area-names,dld_area_id=522
+dxb-hessyan-second,Dubai,area,Hessyan Second,حصيان الثانية,hessyan,1,dubai-area-names,dld_area_id=481
+dxb-hor-al-anz,Dubai,area,Hor Al Anz,هور العنز,hor al anz,1,dubai-area-names,dld_area_id=233
+dxb-hor-al-anz-east,Dubai,area,Hor Al Anz East,هور العنز شرق,hor al anz,1,dubai-area-names,dld_area_id=234
+dxb-island-2,Dubai,area,Island 2,جزيرة 2,island,0,dubai-area-names,dld_area_id=527
+dxb-jabal-ali,Dubai,area,Jabal Ali,جبل على,jabal ali,3,dubai-area-names,dld_area_id=284
+dxb-jabal-ali-first,Dubai,area,Jabal Ali First,جبل علي الأولى,jabal ali,3,dubai-area-names,dld_area_id=445
+dxb-jabal-ali-industrial-first,Dubai,area,Jabal Ali Industrial First,جبل على الصناعية الأولى,jabal ali industrial,2,dubai-area-names,dld_area_id=395
+dxb-jabal-ali-industrial-second,Dubai,area,Jabal Ali Industrial Second,جبل علي الصناعية الثانية,jabal ali industrial,2,dubai-area-names,dld_area_id=478
+dxb-jabal-ali-industrial-third,Dubai,area,Jabal Ali Industrial Third,جبل علي الصناعية الثالثة,jabal ali industrial,2,dubai-area-names,dld_area_id=479
+dxb-jabal-ali-second,Dubai,area,Jabal Ali Second,جبل علي الثانية,jabal ali,3,dubai-area-names,dld_area_id=472
+dxb-jabal-ali-third,Dubai,area,Jabal Ali Third,جبل علي الثالثة,jabal ali,3,dubai-area-names,dld_area_id=476
+dxb-jumeira-island-2,Dubai,area,Jumeira Island 2,جزيرة جميرا الثانية,jumeira island,1,dubai-area-names,dld_area_id=530
+dxb-jumeira-island-first,Dubai,area,Jumeira Island First,جزيرة جميرا الأولى,jumeira island,1,dubai-area-names,dld_area_id=456
+dxb-jumeirah,Dubai,area,Jumeirah,جميرا,jumeirah,3,dubai-area-names,dld_area_id=383
+dxb-jumeirah-first,Dubai,area,Jumeirah First,جميرا الاولى,jumeirah,3,dubai-area-names,dld_area_id=317
+dxb-jumeirah-second,Dubai,area,Jumeirah Second,جميرا الثانيه,jumeirah,3,dubai-area-names,dld_area_id=375
+dxb-jumeirah-third,Dubai,area,Jumeirah Third,جميرا الثالثه,jumeirah,3,dubai-area-names,dld_area_id=318
+dxb-le-hemaira,Dubai,area,Le Hemaira,الحميرا,le hemaira,0,dubai-area-names,dld_area_id=496
+dxb-lehbab,Dubai,area,Lehbab,لهباب,lehbab,2,dubai-area-names,dld_area_id=294
+dxb-lehbab-first,Dubai,area,Lehbab First,لهباب الاولى,lehbab,2,dubai-area-names,dld_area_id=489
+dxb-lehbab-second,Dubai,area,Lehbab Second,لهباب الثانية,lehbab,2,dubai-area-names,dld_area_id=497
+dxb-madinat-al-mataar,Dubai,area,Madinat Al Mataar,مدينة المطار,madinat al mataar,0,dubai-area-names,dld_area_id=462
+dxb-madinat-dubai-almelaheyah,Dubai,area,Madinat Dubai Almelaheyah,مدينة دبي الملاحية,madinat dubai almelaheyah,0,dubai-area-names,dld_area_id=333
+dxb-madinat-hind-1,Dubai,area,Madinat Hind 1,مدينة هند 1,madinat hind,3,dubai-area-names,dld_area_id=502
+dxb-madinat-hind-2,Dubai,area,Madinat Hind 2,مدينة هند 2,madinat hind,3,dubai-area-names,dld_area_id=503
+dxb-madinat-hind-3,Dubai,area,Madinat Hind 3,مدينة هند 3,madinat hind,3,dubai-area-names,dld_area_id=504
+dxb-madinat-hind-4,Dubai,area,Madinat Hind 4,مدينة هند 4,madinat hind,3,dubai-area-names,dld_area_id=505
+dxb-madinat-latifa,Dubai,area,Madinat Latifa,مدينة لطيفة,madinat latifa,0,dubai-area-names,dld_area_id=513
+dxb-mankhool,Dubai,area,Mankhool,منخول,mankhool,0,dubai-area-names,dld_area_id=278
+dxb-margham,Dubai,area,Margham,مرغم,margham,0,dubai-area-names,dld_area_id=295
+dxb-marsa-dubai,Dubai,area,Marsa Dubai,مرسى دبي,marsa dubai,0,dubai-area-names,dld_area_id=330
+dxb-me-aisem-first,Dubai,area,Me'Aisem First,معيصم الأول,me aisem,1,dubai-area-names,dld_area_id=485
+dxb-me-aisem-second,Dubai,area,Me'Aisem Second,معيصم الثانية,me aisem,1,dubai-area-names,dld_area_id=486
+dxb-mena-jabal-ali,Dubai,area,Mena Jabal Ali,ميناء جبل علي,mena jabal ali,0,dubai-area-names,dld_area_id=477
+dxb-mereiyeel,Dubai,area,Mereiyeel,مرييل,mereiyeel,0,dubai-area-names,dld_area_id=495
+dxb-mirdif,Dubai,area,Mirdif,مردف,mirdif,0,dubai-area-names,dld_area_id=232
+dxb-muashrah-al-bahraana,Dubai,area,Muashrah Al Bahraana,معشره البحارنه,muashrah al bahraana,0,dubai-area-names,dld_area_id=385
+dxb-mugatrah,Dubai,area,Mugatrah,مقطرة,mugatrah,0,dubai-area-names,dld_area_id=518
+dxb-muhaisanah-fifth,Dubai,area,Muhaisanah Fifth,محيصنة الخامسة,muhaisanah,4,dubai-area-names,dld_area_id=475
+dxb-muhaisanah-first,Dubai,area,Muhaisanah First,محيصنه الاولى,muhaisanah,4,dubai-area-names,dld_area_id=312
+dxb-muhaisanah-fourth,Dubai,area,Muhaisanah Fourth,محيصنه الرابعه,muhaisanah,4,dubai-area-names,dld_area_id=361
+dxb-muhaisanah-second,Dubai,area,Muhaisanah Second,محيصنه الثانيه,muhaisanah,4,dubai-area-names,dld_area_id=360
+dxb-muhaisanah-third,Dubai,area,Muhaisanah Third,محيصنه الثالثه,muhaisanah,4,dubai-area-names,dld_area_id=311
+dxb-muhaisna,Dubai,area,Muhaisna,محيصنه,muhaisna,0,dubai-area-names,dld_area_id=258
+dxb-muragab,Dubai,area,Muragab,مرقب,muragab,0,dubai-area-names,dld_area_id=524
+dxb-mushrif,Dubai,area,Mushrif,مشرف,mushrif,1,dubai-area-names,dld_area_id=404
+dxb-mushrif-420,Dubai,area,Mushrif,مشرف,mushrif,1,dubai-area-names,dld_area_id=420
+dxb-nad-al-hamar,Dubai,area,Nad Al Hamar,ند الحمر,nad al hamar,0,dubai-area-names,dld_area_id=264
+dxb-nad-al-shiba,Dubai,area,Nad Al Shiba,ند الشبا,nad al shiba,4,dubai-area-names,dld_area_id=285
+dxb-nad-al-shiba-first,Dubai,area,Nad Al Shiba First,ند الشبا الاولى,nad al shiba,4,dubai-area-names,dld_area_id=335
+dxb-nad-al-shiba-fourth,Dubai,area,Nad Al Shiba Fourth,ند الشبا الرابعه,nad al shiba,4,dubai-area-names,dld_area_id=406
+dxb-nad-al-shiba-second,Dubai,area,Nad Al Shiba Second,ند الشبا الثانيه,nad al shiba,4,dubai-area-names,dld_area_id=336
+dxb-nad-al-shiba-third,Dubai,area,Nad Al Shiba Third,ند الشبا الثالثه,nad al shiba,4,dubai-area-names,dld_area_id=337
+dxb-nad-rashid,Dubai,area,Nad Rashid,ند راشد,nad rashid,0,dubai-area-names,dld_area_id=427
+dxb-nad-shamma,Dubai,area,Nad Shamma,ند شما,nad shamma,0,dubai-area-names,dld_area_id=327
+dxb-nadd-hessa,Dubai,area,Nadd Hessa,ند حصة,nadd hessa,0,dubai-area-names,dld_area_id=484
+dxb-naif,Dubai,area,Naif,نايف,naif,2,dubai-area-names,dld_area_id=362
+dxb-naif-north,Dubai,area,Naif North,نايف شمال,naif,2,dubai-area-names,dld_area_id=418
+dxb-naif-south,Dubai,area,Naif South,نايف جنوب,naif,2,dubai-area-names,dld_area_id=251
+dxb-nazwah,Dubai,area,Nazwah,نزوه,nazwah,0,dubai-area-names,dld_area_id=392
+dxb-oud-al-muteena,Dubai,area,Oud Al Muteena,عود المطينه,oud al muteena,1,dubai-area-names,dld_area_id=381
+dxb-oud-al-muteena-474,Dubai,area,OUD AL MUTEENA,عود المطينة,oud al muteena,1,dubai-area-names,dld_area_id=474
+dxb-oud-metha,Dubai,area,Oud Metha,عود ميثا,oud metha,0,dubai-area-names,dld_area_id=388
+dxb-palm-deira,Dubai,area,Palm Deira,نخلة ديرة,palm deira,0,dubai-area-names,dld_area_id=432
+dxb-palm-jabal-ali,Dubai,area,Palm Jabal Ali,نخلة جبل علي,palm jabal ali,0,dubai-area-names,dld_area_id=411
+dxb-palm-jumeirah,Dubai,area,Palm Jumeirah,نخلة جميرا,palm jumeirah,0,dubai-area-names,dld_area_id=410
+dxb-port-saeed,Dubai,area,Port Saeed,بور سعيد,port saeed,0,dubai-area-names,dld_area_id=240
+dxb-ras-al-khor,Dubai,area,Ras Al Khor,راس الخور,ras al khor,0,dubai-area-names,dld_area_id=282
+dxb-ras-al-khor-industrial-first,Dubai,area,Ras Al Khor Industrial First,راس الخور الصناعيه الاولى,ras al khor industrial,2,dubai-area-names,dld_area_id=376
+dxb-ras-al-khor-industrial-second,Dubai,area,Ras Al Khor Industrial Second,راس الخور الصناعيه الثانيه,ras al khor industrial,2,dubai-area-names,dld_area_id=319
+dxb-ras-al-khor-industrial-third,Dubai,area,Ras Al Khor Industrial Third,راس الخور الصناعيه الثالثه,ras al khor industrial,2,dubai-area-names,dld_area_id=342
+dxb-rega-al-buteen,Dubai,area,Rega Al Buteen,رقه البطين,rega al buteen,0,dubai-area-names,dld_area_id=255
+dxb-remah,Dubai,area,Remah,رماح,remah,0,dubai-area-names,dld_area_id=501
+dxb-riqat-masali,Dubai,area,Riqat Masali,رقعه مسالى,riqat masali,0,dubai-area-names,dld_area_id=408
+dxb-saih-aldahal,Dubai,area,Saih Aldahal,سيح الدحل,saih aldahal,0,dubai-area-names,dld_area_id=515
+dxb-saih-alsalam,Dubai,area,Saih Alsalam,سيح السلم,saih alsalam,0,dubai-area-names,dld_area_id=511
+dxb-saih-shuaelah,Dubai,area,Saih Shuaelah,سيح شعيله,saih shuaelah,0,dubai-area-names,dld_area_id=517
+dxb-saih-shuaib-1,Dubai,area,Saih Shuaib 1,سيح شعيب 1,saih shuaib,3,dubai-area-names,dld_area_id=480
+dxb-saih-shuaib-2,Dubai,area,Saih Shuaib 2,سيح شعيب 2,saih shuaib,3,dubai-area-names,dld_area_id=453
+dxb-saih-shuaib-3,Dubai,area,Saih Shuaib 3,سيح شعيب 3,saih shuaib,3,dubai-area-names,dld_area_id=454
+dxb-saih-shuaib-4,Dubai,area,Saih Shuaib 4,سيح شعيب 4,saih shuaib,3,dubai-area-names,dld_area_id=455
+dxb-shandagha,Dubai,area,Shandagha,الشندغه,shandagha,2,dubai-area-names,dld_area_id=324
+dxb-shandagha-east,Dubai,area,Shandagha East,الشندغه شرق,shandagha,2,dubai-area-names,dld_area_id=274
+dxb-shandagha-west,Dubai,area,Shandagha West,الشندغه غرب,shandagha,2,dubai-area-names,dld_area_id=275
+dxb-sikka-al-khail,Dubai,area,Sikka Al Khail,سكه الخيل,sikka al khail,0,dubai-area-names,dld_area_id=422
+dxb-sikkat-al-khail-north,Dubai,area,Sikkat Al Khail North,سكه الخيل شمال,sikkat al khail,1,dubai-area-names,dld_area_id=417
+dxb-sikkat-al-khail-south,Dubai,area,Sikkat Al Khail South,سكه الخيل جنوب,sikkat al khail,1,dubai-area-names,dld_area_id=419
+dxb-souq-al-lariyyah,Dubai,area,Souq Al-Lariyyah,سوق اللاريه,souq al lariyyah,0,dubai-area-names,dld_area_id=428
+dxb-souq-al-tamar,Dubai,area,Souq Al-Tamar,سوق التمر,souq al tamar,0,dubai-area-names,dld_area_id=261
+dxb-souq-sikkat-al-khail,Dubai,area,Souq Sikkat Al Khail,سوق سكه الخيل,souq sikkat al khail,0,dubai-area-names,dld_area_id=426
+dxb-tareeq-abu-dhabi,Dubai,area,Tareeq Abu Dhabi,طريق ابوظبى,tareeq abu dhabi,0,dubai-area-names,dld_area_id=389
+dxb-tareeq-al-aweer,Dubai,area,Tareeq Al Aweer,طريق العوير,tareeq al aweer,0,dubai-area-names,dld_area_id=291
+dxb-tawaa-al-sayegh,Dubai,area,Tawaa Al Sayegh,طوى الصايغ,tawaa al sayegh,0,dubai-area-names,dld_area_id=279
+dxb-tawi-al-muraqqab,Dubai,area,Tawi Al Muraqqab,طوى مرقب,tawi al muraqqab,0,dubai-area-names,dld_area_id=302
+dxb-tawi-alfuqa,Dubai,area,Tawi Alfuqa,طوى الفقع,tawi alfuqa,0,dubai-area-names,dld_area_id=407
+dxb-trade-center-first,Dubai,area,Trade Center First,المركز التجارى الاولى,trade center,1,dubai-area-names,dld_area_id=341
+dxb-trade-center-second,Dubai,area,Trade Center Second,المركز التجارى الثانيه,trade center,1,dubai-area-names,dld_area_id=329
+dxb-um-al-sheif,Dubai,area,Um Al Sheif,ام الشيف,um al sheif,0,dubai-area-names,dld_area_id=374
+dxb-um-almoameneen,Dubai,area,Um Almoameneen,ام المؤمنين,um almoameneen,0,dubai-area-names,dld_area_id=498
+dxb-um-esalay,Dubai,area,Um Esalay,ام السلي,um esalay,0,dubai-area-names,dld_area_id=500
+dxb-um-hurair-first,Dubai,area,Um Hurair First,ام هرير الاولى,um hurair,1,dubai-area-names,dld_area_id=325
+dxb-um-hurair-second,Dubai,area,Um Hurair Second,ام هرير الثانيه,um hurair,1,dubai-area-names,dld_area_id=326
+dxb-um-ramool,Dubai,area,Um Ramool,ام رمول,um ramool,0,dubai-area-names,dld_area_id=248
+dxb-um-suqaim,Dubai,area,Um Suqaim,ام سقيم,um suqaim,3,dubai-area-names,dld_area_id=229
+dxb-um-suqaim-first,Dubai,area,Um Suqaim First,ام سقيم الاولى,um suqaim,3,dubai-area-names,dld_area_id=303
+dxb-um-suqaim-second,Dubai,area,Um Suqaim Second,ام سقيم الثانيه,um suqaim,3,dubai-area-names,dld_area_id=304
+dxb-um-suqaim-third,Dubai,area,Um Suqaim Third,ام سقيم الثالثه,um suqaim,3,dubai-area-names,dld_area_id=370
+dxb-umm-addamin,Dubai,area,Umm Addamin,أم الدمن,umm addamin,0,dubai-area-names,dld_area_id=494
+dxb-umm-hurair,Dubai,area,Umm Hurair,ام هرير,umm hurair,0,dubai-area-names,dld_area_id=293
+dxb-universe-islands,Dubai,area,Universe Islands,جزر الكون,universe islands,0,dubai-area-names,dld_area_id=439
+dxb-wadi-al-amardi,Dubai,area,Wadi Al Amardi,وادي العمردي,wadi al amardi,0,dubai-area-names,dld_area_id=401
+dxb-wadi-al-safa-2,Dubai,area,Wadi Al Safa 2,وادي الصفا 2,wadi al safa,5,dubai-area-names,dld_area_id=464
+dxb-wadi-al-safa-3,Dubai,area,Wadi Al Safa 3,وادي الصفا 3,wadi al safa,5,dubai-area-names,dld_area_id=465
+dxb-wadi-al-safa-4,Dubai,area,Wadi Al Safa 4,وادي الصفا 4,wadi al safa,5,dubai-area-names,dld_area_id=466
+dxb-wadi-al-safa-5,Dubai,area,Wadi Al Safa 5,وادي الصفا 5,wadi al safa,5,dubai-area-names,dld_area_id=467
+dxb-wadi-al-safa-6,Dubai,area,Wadi Al Safa 6,وادي الصفا 6,wadi al safa,5,dubai-area-names,dld_area_id=434
+dxb-wadi-al-safa-7,Dubai,area,Wadi Al Safa 7,وادي الصفا 7,wadi al safa,5,dubai-area-names,dld_area_id=463
+dxb-warsan-fourth,Dubai,area,Warsan Fourth,ورسان الرابعة,warsan,0,dubai-area-names,dld_area_id=483
+dxb-world-islands,Dubai,area,World Islands,جزر العالم,world islands,0,dubai-area-names,dld_area_id=413
+dxb-yaraah,Dubai,area,Yaraah,يراح,yaraah,0,dubai-area-names,dld_area_id=468
+dxb-zaabeel-first,Dubai,area,Zaabeel First,زعبيل الاولى,zaabeel,1,dubai-area-names,dld_area_id=331
+dxb-zaabeel-second,Dubai,area,Zaabeel Second,زعبيل الثانيه,zaabeel,1,dubai-area-names,dld_area_id=332
+dxb-zabeel-east,Dubai,area,Zabeel East,زعبيل شرق,zabeel,0,dubai-area-names,dld_area_id=286
+dxb-zareeba-duviya,Dubai,area,Zareeba Duviya,زريبه دوييه,zareeba duviya,0,dubai-area-names,dld_area_id=280
+uae-abu-al-abyad,,island,Abū al Abyaḑ,أبو الأبيض,abu al abyad,0,pcgn-factfile,
+uae-abu-dhabi,,emirate,Abu Dhabi,أبو ظبي,abu dhabi,0,pcgn-factfile,AE-AZ
+uae-ajman,,emirate,Ajman,عجمان,ajman,0,pcgn-factfile,AE-AJ
+uae-al-ain,,populated_place,Al ‘Ayn,العين,al ayn,0,pcgn-factfile,
+uae-al-qaffay,,island,Al Qaffāy,القفاي,al qaffay,0,pcgn-factfile,
+uae-ar-ruways,,populated_place,Ar Ruways,الرويس,ar ruways,0,pcgn-factfile,
+uae-as-sila,,populated_place,As Sila‘,السلع,as sila,0,pcgn-factfile,
+uae-dalma,,island,Dalmā,دلما,dalma,0,pcgn-factfile,
+uae-das,,island,Dās,داس,das,0,pcgn-factfile,
+uae-dubai,,emirate,Dubai,دبي,dubai,0,pcgn-factfile,AE-DU
+uae-fujairah,,emirate,Fujairah,الفجيرة,fujairah,0,pcgn-factfile,AE-FU
+uae-kalba,,populated_place,Kalbā,كلبا,kalba,0,pcgn-factfile,
+uae-khor-fakkan,,populated_place,Khawr Fakkān,خور فكان,khawr fakkan,0,pcgn-factfile,
+uae-ras-al-khaimah,,emirate,Ras Al Khaimah,رأس الخيمة,ras al khaimah,0,pcgn-factfile,AE-RK
+uae-sharjah,,emirate,Sharjah,الشارقة,sharjah,0,pcgn-factfile,AE-SH
+uae-sir-bani-yas,,island,Sīr Banī Yās,سير بني ياس,sir bani yas,0,pcgn-factfile,
+uae-umm-al-quwain,,emirate,Umm Al Quwain,أم القيوين,umm al quwain,0,pcgn-factfile,AE-UQ
+uae-yas,,island,Yas Island,جزيرة ياس,yas island,0,pcgn-factfile,
+uae-zirku,,island,Zirkūh,زركوه,zirkuh,0,pcgn-factfile,
