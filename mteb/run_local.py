@@ -30,6 +30,10 @@ def local(task_cls):
     data = dict(task.metadata.dataset)
     data["path"], data["revision"] = LOCAL, None
     task.metadata = task.metadata.model_copy(update={"dataset": data})
+    task.load_data()                        # read the local files now; MTEB then finds the data loaded
+    data = dict(data)
+    data["revision"] = "local"              # a result needs a revision string
+    task.metadata = task.metadata.model_copy(update={"dataset": data})
     return task
 
 
@@ -79,11 +83,16 @@ def main():
             model = mteb.get_model(name)
             meta = model.mteb_model_meta
             log(name, "evaluating")
-            with tempfile.TemporaryDirectory() as pred_dir:
-                result = mteb.evaluate(model, [local(UAEPlaceNamesRetrieval), local(UAEPlaceNamesPC)], cache=None,
-                                       overwrite_strategy="always", prediction_folder=Path(pred_dir),
-                                       show_progress_bar=False)
-                kept = top10(pred_dir, pair_ids)
+            pred_dir = os.path.join(os.environ.get("PREDICTIONS") or tempfile.mkdtemp(), name.replace("/", "__"))
+            result = mteb.evaluate(model, [local(UAEPlaceNamesRetrieval), local(UAEPlaceNamesPC)], cache=None,
+                                   overwrite_strategy="always", prediction_folder=Path(pred_dir),
+                                   show_progress_bar=False)
+            try:
+                with open(os.path.join(pred_dir, "result.json"), "w", encoding="utf-8") as f:
+                    json.dump([tr.to_dict() for tr in result.task_results], f, default=str)
+            except Exception:
+                traceback.print_exc()
+            kept = top10(pred_dir, pair_ids)
             out = {"model": name, "revision": meta.revision, "parameters": meta.n_parameters,
                    "embedding_size": meta.embed_dim, "mteb_version": mteb.__version__, "tasks": {}}
             for tr in result.task_results:
