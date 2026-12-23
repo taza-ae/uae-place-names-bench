@@ -1,0 +1,23 @@
+name: A result for a model
+description: Scores of an open embedding model, a matcher or a rule-based method on this benchmark.
+title: "[result] "
+labels: ["result"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Results made with `mteb/run_local.py` or `score.py` are easiest to add to the table.
+  - type: input
+    id: model
+    attributes:
+      label: Model or method
+      description: The model's name on the Hugging Face Hub, or a link to the code.
+    validations:
+      required: true
+  - type: textarea
+    id: scores
+    attributes:
+      label: Scores and how they were made
+      description: The printed table, the command, and the versions of the libraries.
+    validations:
+      required: true

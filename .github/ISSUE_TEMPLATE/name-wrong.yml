@@ -1,0 +1,36 @@
+name: A name or a judgement looks wrong
+description: A spelling filed under the wrong place, an Arabic name that reads wrong, or two places that are one.
+title: "[name] "
+labels: ["name"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please link the official list or page that shows the right name.
+        Do not post personal details or private documents here; issues are public.
+  - type: input
+    id: place
+    attributes:
+      label: Place id or query id
+      description: For example "dxb-al-barsha-first" (see data/places.csv) or "qar0042".
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong
+      options:
+        - A spelling is filed under the wrong place
+        - The Arabic name
+        - The English name
+        - Two places here are the same place
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Details and source
+      description: What it should say, with the link to the official source.
+    validations:
+      required: true

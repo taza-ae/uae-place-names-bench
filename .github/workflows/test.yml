@@ -1,0 +1,20 @@
+name: tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: The benchmark files are what the build script makes from the sources
+        run: python3 tools/build.py --check
+      - name: Scorer, files and the baseline without a model
+        run: python3 -m unittest discover -s tests -v
+      - name: The published table is reproduced from the result files
+        run: python3 tools/results_table.py --check
