@@ -2,7 +2,7 @@
 """A baseline with no model: write the Arabic name in Latin letters with a fixed letter table, then compare
 character trigrams.
 
-    python baselines/lexical.py            # prints the scores and writes results/lexical.json
+    python baselines/lexical.py            # prints the scores and writes results/top10/lexical.json
 
 The table is one Latin string per Arabic letter (ق as q, ج as j, ة dropped, the article ال as "al "). It knows no
 vowels, no words and no numbers-as-words, which is the point: it shows how far letters alone go.
@@ -84,15 +84,17 @@ def predict():
     rows = bench.pairs()
     space = Space([latin(r["sentence2"]) for r in rows])
     for r in rows:
-        pred["pairs"][r["id"]] = cosine(space.vector(latin(r["sentence1"])), space.vector(latin(r["sentence2"])))
+        pred["pairs"][r["id"]] = round(cosine(space.vector(latin(r["sentence1"])), space.vector(latin(r["sentence2"]))), 5)
     return pred
 
 
 if __name__ == "__main__":
-    scores = bench.score(predict())
-    out = {"model": "letter table + character trigrams", "kind": "no model", "scores": scores}
-    os.makedirs(os.path.join(bench.HERE, "results"), exist_ok=True)
-    with open(os.path.join(bench.HERE, "results", "lexical.json"), "w", encoding="utf-8") as f:
-        json.dump(out, f, indent=2)
+    pred = predict()
+    scores = bench.score(pred)
+    kept = {"model": "letter table + character trigrams", **pred["retrieval"],
+            "pairs": pred["pairs"]}
+    os.makedirs(os.path.join(bench.HERE, "results", "top10"), exist_ok=True)
+    with open(os.path.join(bench.HERE, "results", "top10", "lexical.json"), "w", encoding="utf-8") as f:
+        json.dump(kept, f, ensure_ascii=False, separators=(",", ":"))
         f.write("\n")
     print(json.dumps(scores, indent=2))
