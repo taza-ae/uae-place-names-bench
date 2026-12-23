@@ -1,0 +1,26 @@
+{
+  "model": "letter table + character trigrams",
+  "kind": "no model",
+  "scores": {
+    "ara-eng": {
+      "ndcg_at_10": 0.5269659682159369,
+      "mrr_at_10": 0.4748586209112523,
+      "hit_at_1": 0.39473684210526316,
+      "recall_at_10": 0.6983805668016194,
+      "queries": 494
+    },
+    "eng-ara": {
+      "ndcg_at_10": 0.5512536058898322,
+      "mrr_at_10": 0.49081680357977653,
+      "hit_at_1": 0.3814866760168303,
+      "recall_at_10": 0.7447405329593267,
+      "queries": 713
+    },
+    "pairs": {
+      "ap": 0.6026793675628884,
+      "best_accuracy": 0.6380897583429229,
+      "pairs": 1738,
+      "same_place": 763
+    }
+  }
+}
