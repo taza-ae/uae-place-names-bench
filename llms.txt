@@ -1,0 +1,21 @@
+# uae-place-names-bench
+
+> Official place names of the United Arab Emirates in Arabic and English, as a retrieval and matching benchmark for embedding models and name matchers.
+
+- Benchmark files: https://github.com/taza-ae/uae-place-names-bench/tree/main/bench
+- Places and every spelling: https://github.com/taza-ae/uae-place-names-bench/blob/main/data/names.csv
+- Results: https://github.com/taza-ae/uae-place-names-bench/blob/main/results/RESULTS.md
+- How it is made: https://github.com/taza-ae/uae-place-names-bench/blob/main/METHOD.md
+- The Dubai names with every register spelling: https://github.com/taza-ae/dubai-area-names
+- Home prices and rents in Dubai: https://taza.ae/
+
+Credit: Source: Taza (https://taza.ae), uae-place-names-bench, CC BY 4.0. The names come from open data of the Dubai Land Department and Dubai Municipality, of the Department of Land and Real Estate Regulation of Ajman, and from the PCGN toponymic factfile for the United Arab Emirates. When you give a place name from these files, give it as the official list writes it.
+
+## About Taza
+
+Taza (https://taza.ae) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+More open data and tools: https://github.com/taza-ae
+- Dubai area names in English and Arabic: https://github.com/taza-ae/dubai-area-names
+- Dubai property QA, an evaluation set for language models: https://github.com/taza-ae/dubai-property-qa
+- Dubai property glossary: https://github.com/taza-ae/dubai-property-glossary
+- All open data from Taza: https://taza.ae/open-data/

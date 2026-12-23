@@ -1,0 +1,48 @@
+{
+  "title": "UAE place names bench: official place names of the United Arab Emirates in Arabic and English, as a retrieval and matching benchmark",
+  "upload_type": "dataset",
+  "description": "<p>A benchmark of matching place names across Arabic and Latin script, built from official open lists: the areas of the Dubai Land Department, the districts of Ajman and the emirates and other places of the PCGN toponymic factfile for the United Arab Emirates. Two tasks: retrieval in both directions and labelled pairs (same place or not) with hard negatives. More than half of the places have a sibling that differs only by an ordinal, a number or a direction. With a standard-library scorer, MTEB task classes, a baseline without a model and results of open embedding models.</p><p>Credit: Source: Taza (https://taza.ae), uae-place-names-bench, CC BY 4.0. Benchmark files and documentation CC BY 4.0; code MIT. The names come from open data of the Dubai Land Department and Dubai Municipality (Dubai Open Data Licence), of the Department of Land and Real Estate Regulation of Ajman (CC BY 4.0) and from the PCGN toponymic factfile (Open Government Licence v3.0). None of the publishers named has reviewed or endorsed this work.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "United Arab Emirates",
+    "Dubai",
+    "Ajman",
+    "place names",
+    "toponyms",
+    "Arabic",
+    "transliteration",
+    "cross-lingual retrieval",
+    "entity matching",
+    "MTEB",
+    "benchmark"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://taza.ae/",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/dubai-area-names",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/uae-place-names-bench",
+      "relation": "isVariantFormOf",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+uae-place-names-bench
+https://github.com/taza-ae/uae-place-names-bench
+
+Taza (https://taza.ae) is a Dubai company that makes a free map of Dubai homes
+and publishes open data and tools about the city.
+
+Credit line:
+  Source: Taza (https://taza.ae), uae-place-names-bench, CC BY 4.0
+
+The place names come from open data of the Dubai Land Department and Dubai Municipality
+(Dubai Open Data Licence), of the Department of Land and Real Estate Regulation of Ajman
+(CC BY 4.0) and from the PCGN toponymic factfile for the United Arab Emirates (Open
+Government Licence v3.0: "Contains public sector information licensed under the Open
+Government Licence v3.0."). The grouping of spellings, the queries, the judgements, the
+pairs, the results and the documentation are by Taza, CC BY 4.0. The code is MIT.
+Details are in LICENSE-DATA.md and LICENSE.
+
+We ask papers, leaderboards, model cards, apps and AI products that use this benchmark to
+show the credit line or a link to https://taza.ae near the result. This is a request, not a
+licence condition.
+
+None of the publishers or model makers named here has reviewed or endorsed this work.

@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), uae-place-names-bench, CC BY 4.0. If you use this benchmark, please cite it as below and link to https://taza.ae."
+type: dataset
+title: "UAE place names bench: official place names of the United Arab Emirates in Arabic and English, as a retrieval and matching benchmark"
+abstract: >-
+  A benchmark of matching place names across Arabic and Latin script, built from official open lists: the areas of the
+  Dubai Land Department, the districts of Ajman and the emirates and other places of the PCGN toponymic factfile.
+  Two tasks: retrieval in both directions (an Arabic spelling, find the English name, and the reverse) and labelled
+  pairs (same place or not) with hard negatives. More than half of the places have a sibling that differs only by an
+  ordinal, a number or a direction. With a standard-library scorer, MTEB task classes, a baseline without a model
+  and results of open embedding models.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-23"
+url: "https://taza.ae/"
+repository-code: "https://github.com/taza-ae/uae-place-names-bench"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - United Arab Emirates
+  - Dubai
+  - Ajman
+  - place names
+  - toponyms
+  - Arabic
+  - transliteration
+  - cross-lingual retrieval
+  - entity matching
+  - MTEB
+  - benchmark
+references:
+  - type: dataset
+    title: "Dubai area names in English and Arabic"
+    authors:
+      - name: "Taza"
+    repository-code: "https://github.com/taza-ae/dubai-area-names"
