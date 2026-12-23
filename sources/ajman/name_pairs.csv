@@ -1,0 +1,367 @@
+table,sector_english,sector_arabic,district_english,district_arabic,rows
+lands-mortgage,Northern,الشمالي,Bahya,الباهية,18
+lands-mortgage,Southern,الجنوبي,Tallah 2,التلة 2,20
+lands-mortgage,Mid,الاوسط,Jurf 1,الجرف 1,22
+lands-mortgage,Mid,الاوسط,Jurf 2,الجرف 2,27
+lands-mortgage,Northern,الشمالي,Jurf Industrial 1,الجرف الصناعية 1,26
+lands-mortgage,Northern,الشمالي,Jurf Industrial 2,الجرف الصناعية 2,26
+lands-mortgage,Northern,الشمالي,Jurf Industrial 3,الجرف الصناعية 3,27
+lands-mortgage,East,الشرقي,Al Hlew 1,الحليو 1,29
+lands-mortgage,East,الشرقي,Al Hlew 2,الحليو 2,29
+lands-mortgage,Mid,الاوسط,Humaideya 1,الحميدية 1,29
+lands-mortgage,Mid,الاوسط,Humaideya 2,الحميدية 2,28
+lands-mortgage,City Center,مركز المدينة,Rashideya 1,الراشدية 1,17
+lands-mortgage,City Center,مركز المدينة,Rashideya 2,الراشدية 2,17
+lands-mortgage,City Center,مركز المدينة,Rashideya 3,الراشدية 3,19
+lands-mortgage,Mid,الاوسط,Ragayeb 1,الرقايب 1,29
+lands-mortgage,Mid,الاوسط,Ragayeb 2,الرقايب 2,22
+lands-mortgage,City Center,مركز المدينة,Rumaila 1,الرميلة 1,14
+lands-mortgage,City Center,مركز المدينة,Rumaila 2,الرميلة 2,12
+lands-mortgage,City Center,مركز المدينة,Rumaila 3,الرميلة 3,1
+lands-mortgage,Southern,الجنوبي,Rawdha 1,الروضة 1,29
+lands-mortgage,Southern,الجنوبي,Rawdha 2,الروضة 2,29
+lands-mortgage,Southern,الجنوبي,Rawdha 3,الروضة 3,29
+lands-mortgage,East,الشرقي,Zahya,الزاهية,25
+lands-mortgage,East,الشرقي,Zahya 2,الزاهية 2,4
+lands-mortgage,Zorah,الزوراء,Zorah,الزوراء,18
+lands-mortgage,City Center,مركز المدينة,Safia,الصفيا,21
+lands-mortgage,Mid,الاوسط,Aalia,العالية,23
+lands-mortgage,East,الشرقي,Aamra,العامرة,17
+lands-mortgage,Manama,المنامة,Manama  1,المنامة 1,1
+lands-mortgage,Manama,المنامة,Manama  10,المنامة 10,11
+lands-mortgage,Manama,المنامة,Manama  11,المنامة 11,17
+lands-mortgage,Manama,المنامة,Manama  12,المنامة 12,6
+lands-mortgage,Manama,المنامة,Manama  13,المنامة 13,3
+lands-mortgage,Manama,المنامة,Manama  15,المنامة 15,1
+lands-mortgage,Manama,المنامة,Manama  6,المنامة 6,1
+lands-mortgage,Manama,المنامة,Manama  7,المنامة 7,1
+lands-mortgage,Manama,المنامة,Manama  8,المنامة 8,2
+lands-mortgage,Southern,الجنوبي,Mowaihat 1,المويهات 1,29
+lands-mortgage,Southern,الجنوبي,Mowaihat 2,المويهات 2,29
+lands-mortgage,Southern,الجنوبي,Mowaihat 3,المويهات 3,29
+lands-mortgage,City Center,مركز المدينة,Nakheel 1,النخيل 1,8
+lands-mortgage,City Center,مركز المدينة,Nakheel 2,النخيل 2,9
+lands-mortgage,City Center,مركز المدينة,Nuaimeya 1,النعيمية 1,26
+lands-mortgage,City Center,مركز المدينة,Nuaimeya 2,النعيمية 2,25
+lands-mortgage,City Center,مركز المدينة,Nuaimeya 3,النعيمية 3,13
+lands-mortgage,East,الشرقي,Yasmeen,الياسمين,28
+lands-mortgage,Southern,الجنوبي,Ajman Industrial 1,عجمان الصناعية 1,22
+lands-mortgage,Southern,الجنوبي,Ajman Industrial 2,عجمان الصناعية 2,25
+lands-mortgage,City Center,مركز المدينة,Liwara 1,ليوارة 1,12
+lands-mortgage,City Center,مركز المدينة,Liwara 2,ليوارة 2,7
+lands-mortgage,Southern,الجنوبي,Mohammed Bin Zayed 1,محمد بن زايد 1,22
+lands-mortgage,Southern,الجنوبي,Mohammed Bin Zayed 2,محمد بن زايد 2,27
+lands-mortgage,City Center,مركز المدينة,Mushairif,مشيرف,14
+lands-mortgage,Masfout,مصفوت,Masfout  1,مصفوت 1,8
+lands-mortgage,Masfout,مصفوت,Masfout  10,مصفوت 10,3
+lands-mortgage,Masfout,مصفوت,Masfout  11,مصفوت 11,8
+lands-mortgage,Masfout,مصفوت,Masfout  12,مصفوت 12,2
+lands-mortgage,Masfout,مصفوت,Masfout  14,مصفوت 14,17
+lands-mortgage,Masfout,مصفوت,Masfout  15,مصفوت 15,18
+lands-mortgage,Masfout,مصفوت,Masfout  2,مصفوت 2,9
+lands-mortgage,Masfout,مصفوت,Masfout  3,مصفوت 3,12
+lands-mortgage,Masfout,مصفوت,Masfout  4,مصفوت 4,3
+lands-mortgage,Masfout,مصفوت,Masfout  6,مصفوت 6,1
+lands-mortgage,Masfout,مصفوت,Masfout  7,مصفوت 7,26
+lands-mortgage,Masfout,مصفوت,Masfout  8,مصفوت 8,9
+lands-mortgage,Masfout,مصفوت,Masfout  9,مصفوت 9,1
+lands-mortgage,Masfout,مصفوت,Masfout 9,مصفوت 9,6
+lands-sales,Northern,الشمالي,Bahya,الباهية,21
+lands-sales,Southern,الجنوبي,Tallah 2,التلة 2,24
+lands-sales,Mid,الاوسط,Jurf 1,الجرف 1,21
+lands-sales,Mid,الاوسط,Jurf 2,الجرف 2,29
+lands-sales,Northern,الشمالي,Jurf Industrial 1,الجرف الصناعية 1,29
+lands-sales,Northern,الشمالي,Jurf Industrial 2,الجرف الصناعية 2,29
+lands-sales,Northern,الشمالي,Jurf Industrial 3,الجرف الصناعية 3,29
+lands-sales,East,الشرقي,Al Hlew 1,الحليو 1,28
+lands-sales,East,الشرقي,Al Hlew 2,الحليو 2,29
+lands-sales,Mid,الاوسط,Humaideya 1,الحميدية 1,29
+lands-sales,Mid,الاوسط,Humaideya 2,الحميدية 2,23
+lands-sales,City Center,مركز المدينة,Rashideya 1,الراشدية 1,28
+lands-sales,City Center,مركز المدينة,Rashideya 2,الراشدية 2,28
+lands-sales,City Center,مركز المدينة,Rashideya 3,الراشدية 3,29
+lands-sales,Mid,الاوسط,Ragayeb 1,الرقايب 1,11
+lands-sales,Mid,الاوسط,Ragayeb 2,الرقايب 2,3
+lands-sales,City Center,مركز المدينة,Rumaila 1,الرميلة 1,29
+lands-sales,City Center,مركز المدينة,Rumaila 2,الرميلة 2,27
+lands-sales,City Center,مركز المدينة,Rumaila 3,الرميلة 3,11
+lands-sales,Southern,الجنوبي,Rawdha 1,الروضة 1,29
+lands-sales,Southern,الجنوبي,Rawdha 2,الروضة 2,29
+lands-sales,Southern,الجنوبي,Rawdha 3,الروضة 3,29
+lands-sales,East,الشرقي,Zahya,الزاهية,29
+lands-sales,East,الشرقي,Zahya 2,الزاهية 2,9
+lands-sales,Zorah,الزوراء,Zorah,الزوراء,22
+lands-sales,City Center,مركز المدينة,Safia,الصفيا,27
+lands-sales,Mid,الاوسط,Aalia,العالية,28
+lands-sales,Mid,الاوسط,Humaideya 2,العالية,1
+lands-sales,East,الشرقي,Aamra,العامرة,28
+lands-sales,Manama,المنامة,Manama  1,المنامة 1,26
+lands-sales,Manama,المنامة,Manama  10,المنامة 10,3
+lands-sales,Manama,المنامة,Manama  11,المنامة 11,28
+lands-sales,Manama,المنامة,Manama  12,المنامة 12,5
+lands-sales,Manama,المنامة,Manama  13,المنامة 13,17
+lands-sales,Manama,المنامة,Manama  14,المنامة 14,29
+lands-sales,Manama,المنامة,Manama  15,المنامة 15,10
+lands-sales,Manama,المنامة,Manama  16,المنامة 16,2
+lands-sales,Manama,المنامة,Manama  2,المنامة 2,11
+lands-sales,Manama,المنامة,Manama  3,المنامة 3,18
+lands-sales,Manama,المنامة,Manama  4,المنامة 4,28
+lands-sales,Manama,المنامة,Manama  5,المنامة 5,27
+lands-sales,Manama,المنامة,Manama  6,المنامة 6,2
+lands-sales,Manama,المنامة,Manama  7,المنامة 7,10
+lands-sales,Manama,المنامة,Manama  8,المنامة 8,29
+lands-sales,Manama,المنامة,Manama  9,المنامة 9,27
+lands-sales,Southern,الجنوبي,Mowaihat 1,المويهات 1,29
+lands-sales,Southern,الجنوبي,Mowaihat 2,المويهات 2,29
+lands-sales,Southern,الجنوبي,Mowaihat 3,المويهات 3,29
+lands-sales,City Center,مركز المدينة,Nakheel 1,النخيل 1,29
+lands-sales,City Center,مركز المدينة,Nakheel 2,النخيل 2,28
+lands-sales,City Center,مركز المدينة,Nuaimeya 1,النعيمية 1,29
+lands-sales,City Center,مركز المدينة,Nuaimeya 2,النعيمية 2,29
+lands-sales,City Center,مركز المدينة,Nuaimeya 3,النعيمية 3,27
+lands-sales,East,الشرقي,Yasmeen,الياسمين,29
+lands-sales,Southern,الجنوبي,Ajman Industrial 1,عجمان الصناعية 1,26
+lands-sales,Southern,الجنوبي,Ajman Industrial 2,عجمان الصناعية 2,29
+lands-sales,City Center,مركز المدينة,Liwara 1,ليوارة 1,29
+lands-sales,City Center,مركز المدينة,Liwara 2,ليوارة 2,29
+lands-sales,Southern,الجنوبي,Mohammed Bin Zayed 1,محمد بن زايد 1,1
+lands-sales,Southern,الجنوبي,Mohammed Bin Zayed 2,محمد بن زايد 2,4
+lands-sales,City Center,مركز المدينة,Mushairif,مشيرف,20
+lands-sales,Masfout,مصفوت,Masfout  1,مصفوت 1,28
+lands-sales,Masfout,مصفوت,Masfout  10,مصفوت 10,15
+lands-sales,Masfout,مصفوت,Masfout  11,مصفوت 11,24
+lands-sales,Masfout,مصفوت,Masfout  13,مصفوت 13,3
+lands-sales,Masfout,مصفوت,Masfout  14,مصفوت 14,4
+lands-sales,Masfout,مصفوت,Masfout  2,مصفوت 2,4
+lands-sales,Masfout,مصفوت,Masfout  3,مصفوت 3,29
+lands-sales,Masfout,مصفوت,Masfout  4,مصفوت 4,1
+lands-sales,Masfout,مصفوت,Masfout  6,مصفوت 6,3
+lands-sales,Masfout,مصفوت,Masfout  7,مصفوت 7,29
+lands-sales,Masfout,مصفوت,Masfout  8,مصفوت 8,29
+lands-sales,Masfout,مصفوت,Masfout  9,مصفوت 9,1
+lands-sales,Masfout,مصفوت,Masfout 9,مصفوت 9,28
+lands-transactions,Northern,الشمالي,Bahya,الباهية,23
+lands-transactions,Southern,الجنوبي,Tallah 2,التلة 2,27
+lands-transactions,Mid,الاوسط,Jurf 1,الجرف 1,26
+lands-transactions,Mid,الاوسط,Jurf 2,الجرف 2,27
+lands-transactions,Northern,الشمالي,Jurf Industrial 1,الجرف الصناعية 1,27
+lands-transactions,Northern,الشمالي,Jurf Industrial 2,الجرف الصناعية 2,27
+lands-transactions,Northern,الشمالي,Jurf Industrial 3,الجرف الصناعية 3,27
+lands-transactions,East,الشرقي,Al Hlew 1,الحليو 1,27
+lands-transactions,East,الشرقي,Al Hlew 2,الحليو 2,27
+lands-transactions,Mid,الاوسط,Humaideya 1,الحميدية 1,27
+lands-transactions,Mid,الاوسط,Humaideya 2,الحميدية 2,27
+lands-transactions,City Center,مركز المدينة,Rashideya 1,الراشدية 1,27
+lands-transactions,City Center,مركز المدينة,Rashideya 2,الراشدية 2,27
+lands-transactions,City Center,مركز المدينة,Rashideya 3,الراشدية 3,27
+lands-transactions,Mid,الاوسط,Ragayeb 1,الرقايب 1,27
+lands-transactions,Mid,الاوسط,Ragayeb 2,الرقايب 2,21
+lands-transactions,City Center,مركز المدينة,Rumaila 1,الرميلة 1,27
+lands-transactions,City Center,مركز المدينة,Rumaila 2,الرميلة 2,26
+lands-transactions,City Center,مركز المدينة,Rumaila 3,الرميلة 3,16
+lands-transactions,Southern,الجنوبي,Rawdha 1,الروضة 1,27
+lands-transactions,Southern,الجنوبي,Rawdha 2,الروضة 2,27
+lands-transactions,Southern,الجنوبي,Rawdha 3,الروضة 3,27
+lands-transactions,East,الشرقي,Zahya,الزاهية,27
+lands-transactions,East,الشرقي,Zahya 2,الزاهية 2,9
+lands-transactions,Zorah,الزوراء,Zorah,الزوراء,20
+lands-transactions,City Center,مركز المدينة,Safia,الصفيا,27
+lands-transactions,Mid,الاوسط,Aalia,العالية,27
+lands-transactions,East,الشرقي,Aamra,العامرة,26
+lands-transactions,Manama,المنامة,Manama  1,المنامة 1,13
+lands-transactions,Manama,المنامة,Manama 1,المنامة 1,12
+lands-transactions,Manama,المنامة,Manama  10,المنامة 10,8
+lands-transactions,Manama,المنامة,Manama 10,المنامة 10,3
+lands-transactions,Manama,المنامة,Manama  11,المنامة 11,15
+lands-transactions,Manama,المنامة,Manama 11,المنامة 11,12
+lands-transactions,Manama,المنامة,Manama  12,المنامة 12,5
+lands-transactions,Manama,المنامة,Manama 12,المنامة 12,5
+lands-transactions,Manama,المنامة,Manama  13,المنامة 13,11
+lands-transactions,Manama,المنامة,Manama 13,المنامة 13,9
+lands-transactions,Manama,المنامة,Manama  14,المنامة 14,15
+lands-transactions,Manama,المنامة,Manama 14,المنامة 14,12
+lands-transactions,Manama,المنامة,Manama  15,المنامة 15,9
+lands-transactions,Manama,المنامة,Manama 15,المنامة 15,2
+lands-transactions,Manama,المنامة,Manama  16,المنامة 16,2
+lands-transactions,Manama,المنامة,Manama  2,المنامة 2,6
+lands-transactions,Manama,المنامة,Manama 2,المنامة 2,6
+lands-transactions,Manama,المنامة,Manama  3,المنامة 3,11
+lands-transactions,Manama,المنامة,Manama 3,المنامة 3,7
+lands-transactions,Manama,المنامة,Manama  4,المنامة 4,15
+lands-transactions,Manama,المنامة,Manama 4,المنامة 4,11
+lands-transactions,Manama,المنامة,Manama  5,المنامة 5,14
+lands-transactions,Manama,المنامة,Manama 5,المنامة 5,12
+lands-transactions,Manama,المنامة,Manama  6,المنامة 6,5
+lands-transactions,Manama,المنامة,Manama  7,المنامة 7,8
+lands-transactions,Manama,المنامة,Manama 7,المنامة 7,2
+lands-transactions,Manama,المنامة,Manama  8,المنامة 8,15
+lands-transactions,Manama,المنامة,Manama 8,المنامة 8,12
+lands-transactions,Manama,المنامة,Manama  9,المنامة 9,14
+lands-transactions,Manama,المنامة,Manama 9,المنامة 9,11
+lands-transactions,Southern,الجنوبي,Mowaihat 1,المويهات 1,27
+lands-transactions,Southern,الجنوبي,Mowaihat 2,المويهات 2,27
+lands-transactions,Southern,الجنوبي,Mowaihat 3,المويهات 3,27
+lands-transactions,City Center,مركز المدينة,Nakheel 1,النخيل 1,27
+lands-transactions,City Center,مركز المدينة,Nakheel 2,النخيل 2,26
+lands-transactions,City Center,مركز المدينة,Nuaimeya 1,النعيمية 1,27
+lands-transactions,City Center,مركز المدينة,Nuaimeya 2,النعيمية 2,27
+lands-transactions,City Center,مركز المدينة,Nuaimeya 3,النعيمية 3,26
+lands-transactions,East,الشرقي,Yasmeen,الياسمين,27
+lands-transactions,Southern,الجنوبي,Ajman Industrial 1,عجمان الصناعية 1,27
+lands-transactions,Southern,الجنوبي,Ajman Industrial 2,عجمان الصناعية 2,27
+lands-transactions,City Center,مركز المدينة,Liwara 1,ليوارة 1,27
+lands-transactions,City Center,مركز المدينة,Liwara 2,ليوارة 2,27
+lands-transactions,Southern,الجنوبي,Mohammed Bin Zayed 1,محمد بن زايد 1,22
+lands-transactions,Southern,الجنوبي,Mohammed Bin Zayed 2,محمد بن زايد 2,25
+lands-transactions,City Center,مركز المدينة,Mushairif,مشيرف,25
+lands-transactions,Masfout,مصفوت,Masfout  1,مصفوت 1,14
+lands-transactions,Masfout,مصفوت,Masfout 1,مصفوت 1,12
+lands-transactions,Masfout,مصفوت,Masfout  10,مصفوت 10,8
+lands-transactions,Masfout,مصفوت,Masfout 10,مصفوت 10,8
+lands-transactions,Masfout,مصفوت,Masfout  11,مصفوت 11,14
+lands-transactions,Masfout,مصفوت,Masfout 11,مصفوت 11,11
+lands-transactions,Masfout,مصفوت,Masfout  12,مصفوت 12,2
+lands-transactions,Masfout,مصفوت,Masfout  13,مصفوت 13,5
+lands-transactions,Masfout,مصفوت,Masfout 13,مصفوت 13,1
+lands-transactions,Masfout,مصفوت,Masfout  14,مصفوت 14,10
+lands-transactions,Masfout,مصفوت,Masfout 14,مصفوت 14,7
+lands-transactions,Masfout,مصفوت,Masfout  15,مصفوت 15,10
+lands-transactions,Masfout,مصفوت,Masfout 15,مصفوت 15,6
+lands-transactions,Masfout,مصفوت,Masfout  2,مصفوت 2,7
+lands-transactions,Masfout,مصفوت,Masfout 2,مصفوت 2,6
+lands-transactions,Masfout,مصفوت,Masfout  3,مصفوت 3,15
+lands-transactions,Masfout,مصفوت,Masfout 3,مصفوت 3,12
+lands-transactions,Masfout,مصفوت,Masfout  4,مصفوت 4,2
+lands-transactions,Masfout,مصفوت,Masfout 4,مصفوت 4,2
+lands-transactions,Masfout,مصفوت,Masfout  6,مصفوت 6,3
+lands-transactions,Masfout,مصفوت,Masfout  7,مصفوت 7,15
+lands-transactions,Masfout,مصفوت,Masfout 7,مصفوت 7,12
+lands-transactions,Masfout,مصفوت,Masfout  8,مصفوت 8,15
+lands-transactions,Masfout,مصفوت,Masfout 8,مصفوت 8,12
+lands-transactions,Masfout,مصفوت,Masfout 9,مصفوت 9,27
+real-estate-units-mortgage,الشرقي,East,العامرة,Aamra,1
+real-estate-units-mortgage,مركز المدينة,City Center,النعيمية 1,Nuaimeya 1,3
+real-estate-units-mortgage,مركز المدينة,City Center,النعيمية 3,Nuaimeya 3,1
+real-estate-units-mortgage,مركز المدينة,City Center,الراشدية 1,Rashideya 1,3
+real-estate-units-mortgage,مركز المدينة,City Center,الراشدية 3,Rashideya 3,4
+real-estate-units-mortgage,مركز المدينة,City Center,الرميلة 2,Rumaila 2,4
+real-estate-units-mortgage,الزوراء,Zorah,الزوراء,Zorah,1
+real-estate-units-mortgage,Mid,الاوسط,Humaideya 1,الحميدية 1,21
+real-estate-units-mortgage,Mid Sector,القطاع الاوسط,Humaideya 1,الحميدية 1,3
+real-estate-units-mortgage,City Center,مركز المدينة,Rashideya 1,الراشدية 1,109
+real-estate-units-mortgage,City Center Sector,قطاع مركز المدينة,Rashideya 1,الراشدية 1,20
+real-estate-units-mortgage,City Center,مركز المدينة,Rashideya 2,الراشدية 2,30
+real-estate-units-mortgage,City Center Sector,قطاع مركز المدينة,Rashideya 2,الراشدية 2,13
+real-estate-units-mortgage,City Center,مركز المدينة,Rashideya 3,الراشدية 3,111
+real-estate-units-mortgage,City Center Sector,قطاع مركز المدينة,Rashideya 3,الراشدية 3,30
+real-estate-units-mortgage,City Center,مركز المدينة,Rumaila 2,الرميلة 2,53
+real-estate-units-mortgage,City Center Sector,قطاع مركز المدينة,Rumaila 2,الرميلة 2,13
+real-estate-units-mortgage,East,الشرقي,Zahya,الزاهية,15
+real-estate-units-mortgage,Eastern Sector,القطاع الشرقي,Zahya,الزاهية,4
+real-estate-units-mortgage,Zorah Sector,قطاع الزورا,Zorah,الزورا,11
+real-estate-units-mortgage,Zorah,الزوراء,Zorah,الزوراء,34
+real-estate-units-mortgage,Zorah Sector,قطاع الزوراء,Zorah,الزوراء,1
+real-estate-units-mortgage,East,الشرقي,Aamra,العامرة,97
+real-estate-units-mortgage,Eastern Sector,القطاع الشرقي,Aamra,العامرة,10
+real-estate-units-mortgage,City Center,مركز المدينة,Nuaimeya 1,النعيمية 1,29
+real-estate-units-mortgage,City Center Sector,قطاع مركز المدينة,Nuaimeya 1,النعيمية 1,14
+real-estate-units-mortgage,City Center,مركز المدينة,Nuaimeya 3,النعيمية 3,2
+real-estate-units-mortgage,City Center Sector,قطاع مركز المدينة,Nuaimeya 3,النعيمية 3,2
+real-estate-units-mortgage,East,الشرقي,Yasmeen,الياسمين,3
+real-estate-units-mortgage,Southern,الجنوبي,Ajman Industrial 2,عجمان الصناعية 2,5
+real-estate-units-mortgage,City Center,مركز المدينة,Liwara 2,ليوارة 2,4
+real-estate-units-registration,Mid,الاوسط,Humaideya 1,الحميدية 1,59
+real-estate-units-registration,Mid Sector,القطاع الاوسط,Humaideya 1,الحميدية 1,61
+real-estate-units-registration,City Center,مركز المدينة,Rashideya 1,الراشدية 1,626
+real-estate-units-registration,City Center Sector,قطاع مركز المدينة,Rashideya 1,الراشدية 1,201
+real-estate-units-registration,City Center,مركز المدينة,Rashideya 2,الراشدية 2,59
+real-estate-units-registration,City Center Sector,قطاع مركز المدينة,Rashideya 2,الراشدية 2,53
+real-estate-units-registration,City Center,مركز المدينة,Rashideya 3,الراشدية 3,632
+real-estate-units-registration,City Center Sector,قطاع مركز المدينة,Rashideya 3,الراشدية 3,339
+real-estate-units-registration,City Center,مركز المدينة,Rumaila 2,الرميلة 2,243
+real-estate-units-registration,City Center Sector,قطاع مركز المدينة,Rumaila 2,الرميلة 2,135
+real-estate-units-registration,City Center,مركز المدينة,Rumaila 3,الرميلة 3,2
+real-estate-units-registration,East,الشرقي,Zahya,الزاهية,141
+real-estate-units-registration,Eastern Sector,القطاع الشرقي,Zahya,الزاهية,80
+real-estate-units-registration,Zorah Sector,قطاع الزورا,Zorah,الزورا,15
+real-estate-units-registration,Zorah,الزوراء,Zorah,الزوراء,226
+real-estate-units-registration,Mid,الاوسط,Aalia,العالية,56
+real-estate-units-registration,Mid Sector,القطاع الاوسط,Aalia,العالية,6
+real-estate-units-registration,East,الشرقي,Aamra,العامرة,746
+real-estate-units-registration,Eastern Sector,القطاع الشرقي,Aamra,العامرة,304
+real-estate-units-registration,City Center,مركز المدينة,Nakheel 2,النخيل 2,4
+real-estate-units-registration,City Center,مركز المدينة,Nuaimeya 1,النعيمية 1,70
+real-estate-units-registration,City Center Sector,قطاع مركز المدينة,Nuaimeya 1,النعيمية 1,21
+real-estate-units-registration,City Center,مركز المدينة,Nuaimeya 3,النعيمية 3,212
+real-estate-units-registration,City Center Sector,قطاع مركز المدينة,Nuaimeya 3,النعيمية 3,104
+real-estate-units-registration,East,الشرقي,Yasmeen,الياسمين,424
+real-estate-units-registration,Southern Sector,القطاع الجنوبي,Ajman Industrial 1,عجمان الصناعية 1,29
+real-estate-units-registration,Southern,الجنوبي,Ajman Industrial 2,عجمان الصناعية 2,50
+real-estate-units-registration,City Center,مركز المدينة,Liwara 2,ليوارة 2,170
+real-estate-units-registration,City Center Sector,قطاع مركز المدينة,Liwara 2,ليوارة 2,56
+real-estate-units-sales,الشرقي,East,العامرة,Aamra,49
+real-estate-units-sales,الجنوبي,Southern,عجمان الصناعية 1,Ajman Industrial 1,3
+real-estate-units-sales,الاوسط,Mid,الحميدية 1,Humaideya 1,36
+real-estate-units-sales,مركز المدينة,City Center,ليوارة 2,Liwara 2,8
+real-estate-units-sales,مركز المدينة,City Center,النعيمية 1,Nuaimeya 1,30
+real-estate-units-sales,مركز المدينة,City Center,النعيمية 3,Nuaimeya 3,18
+real-estate-units-sales,مركز المدينة,City Center,الراشدية 1,Rashideya 1,82
+real-estate-units-sales,مركز المدينة,City Center,الراشدية 2,Rashideya 2,46
+real-estate-units-sales,مركز المدينة,City Center,الراشدية 3,Rashideya 3,64
+real-estate-units-sales,مركز المدينة,City Center,الرميلة 2,Rumaila 2,15
+real-estate-units-sales,الشرقي,East,الزاهية,Zahya,19
+real-estate-units-sales,الزوراء,Zorah,الزوراء,Zorah,1
+real-estate-units-sales,Mid,الاوسط,Humaideya 1,الحميدية 1,399
+real-estate-units-sales,Mid Sector,القطاع الاوسط,Humaideya 1,الحميدية 1,127
+real-estate-units-sales,City Center,مركز المدينة,Rashideya 1,الراشدية 1,928
+real-estate-units-sales,City Center Sector,قطاع مركز المدينة,Rashideya 1,الراشدية 1,317
+real-estate-units-sales,City Center,مركز المدينة,Rashideya 2,الراشدية 2,553
+real-estate-units-sales,City Center Sector,قطاع مركز المدينة,Rashideya 2,الراشدية 2,194
+real-estate-units-sales,City Center,مركز المدينة,Rashideya 3,الراشدية 3,681
+real-estate-units-sales,City Center Sector,قطاع مركز المدينة,Rashideya 3,الراشدية 3,238
+real-estate-units-sales,City Center,مركز المدينة,Rumaila 2,الرميلة 2,307
+real-estate-units-sales,City Center Sector,قطاع مركز المدينة,Rumaila 2,الرميلة 2,34
+real-estate-units-sales,East,الشرقي,Zahya,الزاهية,157
+real-estate-units-sales,Eastern Sector,القطاع الشرقي,Zahya,الزاهية,27
+real-estate-units-sales,Zorah Sector,قطاع الزورا,Zorah,الزورا,4
+real-estate-units-sales,Zorah,الزوراء,Zorah,الزوراء,38
+real-estate-units-sales,Mid,الاوسط,Aalia,العالية,12
+real-estate-units-sales,East,الشرقي,Aamra,العامرة,514
+real-estate-units-sales,Eastern Sector,القطاع الشرقي,Aamra,العامرة,161
+real-estate-units-sales,City Center,مركز المدينة,Nuaimeya 1,النعيمية 1,262
+real-estate-units-sales,City Center Sector,قطاع مركز المدينة,Nuaimeya 1,النعيمية 1,81
+real-estate-units-sales,City Center,مركز المدينة,Nuaimeya 3,النعيمية 3,283
+real-estate-units-sales,City Center Sector,قطاع مركز المدينة,Nuaimeya 3,النعيمية 3,38
+real-estate-units-sales,East,الشرقي,Yasmeen,الياسمين,135
+real-estate-units-sales,Southern Sector,القطاع الجنوبي,Ajman Industrial 1,عجمان الصناعية 1,10
+real-estate-units-sales,Southern,الجنوبي,Ajman Industrial 2,عجمان الصناعية 2,45
+real-estate-units-sales,City Center,مركز المدينة,Liwara 2,ليوارة 2,142
+real-estate-units-sales,City Center Sector,قطاع مركز المدينة,Liwara 2,ليوارة 2,17
+real-estate-units-transactions,Mid,الاوسط,Humaideya 1,الحميدية 1,455
+real-estate-units-transactions,Mid Sector,القطاع الاوسط,Humaideya 1,الحميدية 1,130
+real-estate-units-transactions,City Center,مركز المدينة,Rashideya 1,الراشدية 1,1043
+real-estate-units-transactions,City Center Sector,قطاع مركز المدينة,Rashideya 1,الراشدية 1,331
+real-estate-units-transactions,City Center,مركز المدينة,Rashideya 2,الراشدية 2,618
+real-estate-units-transactions,City Center Sector,قطاع مركز المدينة,Rashideya 2,الراشدية 2,207
+real-estate-units-transactions,City Center,مركز المدينة,Rashideya 3,الراشدية 3,757
+real-estate-units-transactions,City Center Sector,قطاع مركز المدينة,Rashideya 3,الراشدية 3,248
+real-estate-units-transactions,City Center,مركز المدينة,Rumaila 2,الرميلة 2,334
+real-estate-units-transactions,City Center Sector,قطاع مركز المدينة,Rumaila 2,الرميلة 2,43
+real-estate-units-transactions,East,الشرقي,Zahya,الزاهية,178
+real-estate-units-transactions,Eastern Sector,القطاع الشرقي,Zahya,الزاهية,32
+real-estate-units-transactions,Zorah Sector,قطاع الزورا,Zorah,الزورا,12
+real-estate-units-transactions,Zorah,الزوراء,Zorah,الزوراء,63
+real-estate-units-transactions,Zorah Sector,قطاع الزوراء,Zorah,الزوراء,1
+real-estate-units-transactions,Mid,الاوسط,Aalia,العالية,12
+real-estate-units-transactions,East,الشرقي,Aamra,العامرة,587
+real-estate-units-transactions,Eastern Sector,القطاع الشرقي,Aamra,العامرة,165
+real-estate-units-transactions,City Center,مركز المدينة,Nuaimeya 1,النعيمية 1,302
+real-estate-units-transactions,City Center Sector,قطاع مركز المدينة,Nuaimeya 1,النعيمية 1,83
+real-estate-units-transactions,City Center,مركز المدينة,Nuaimeya 3,النعيمية 3,303
+real-estate-units-transactions,City Center Sector,قطاع مركز المدينة,Nuaimeya 3,النعيمية 3,39
+real-estate-units-transactions,East,الشرقي,Yasmeen,الياسمين,135
+real-estate-units-transactions,Southern,الجنوبي,Ajman Industrial 1,عجمان الصناعية 1,3
+real-estate-units-transactions,Southern Sector,القطاع الجنوبي,Ajman Industrial 1,عجمان الصناعية 1,10
+real-estate-units-transactions,Southern,الجنوبي,Ajman Industrial 2,عجمان الصناعية 2,46
+real-estate-units-transactions,City Center,مركز المدينة,Liwara 2,ليوارة 2,145
+real-estate-units-transactions,City Center Sector,قطاع مركز المدينة,Liwara 2,ليوارة 2,17

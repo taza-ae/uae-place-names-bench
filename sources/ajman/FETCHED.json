@@ -1,0 +1,55 @@
+{
+  "fetched": "2026-12-23",
+  "portal": "https://data.ajman.ae",
+  "tables": {
+    "lands-sales": {
+      "title": "Lands Sales",
+      "license": "CC BY 4.0",
+      "publisher": "Department of Land and Real Estate Regulation",
+      "modified": "2026-11-17",
+      "records": 1554
+    },
+    "lands-transactions": {
+      "title": "Lands Transactions",
+      "license": "CC BY 4.0",
+      "publisher": "Department of Land and Real Estate Regulation",
+      "modified": "2026-11-17",
+      "records": 1646
+    },
+    "lands-mortgage": {
+      "title": "Lands Mortgage",
+      "license": "CC BY 4.0",
+      "publisher": "Department of Land and Real Estate Regulation",
+      "modified": "2026-11-17",
+      "records": 1098
+    },
+    "real-estate-units-sales": {
+      "title": "Real Estate Units Sales",
+      "license": "CC BY 4.0",
+      "publisher": "Department of Land and Real Estate Regulation",
+      "modified": "2026-11-17",
+      "records": 6075
+    },
+    "real-estate-units-transactions": {
+      "title": "Real Estate Units Transactions",
+      "license": "CC BY 4.0",
+      "publisher": "Department of Land and Real Estate Regulation",
+      "modified": "2026-11-17",
+      "records": 6299
+    },
+    "real-estate-units-mortgage": {
+      "title": "Real Estate Units Mortgage",
+      "license": "CC BY 4.0",
+      "publisher": "Department of Land and Real Estate Regulation",
+      "modified": "2026-11-17",
+      "records": 651
+    },
+    "real-estate-units-registration": {
+      "title": "Real Estate Units Registration",
+      "license": "CC BY 4.0",
+      "publisher": "Department of Land and Real Estate Regulation",
+      "modified": "2026-11-17",
+      "records": 5124
+    }
+  }
+}
