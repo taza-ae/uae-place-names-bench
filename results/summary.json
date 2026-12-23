@@ -1,0 +1,626 @@
+[
+ {
+  "model": "Snowflake/snowflake-arctic-embed-l-v2.0",
+  "file": "Snowflake__snowflake-arctic-embed-l-v2.0",
+  "parameters": 567754752,
+  "embedding_size": 1024,
+  "ours": {
+   "ara-eng": {
+    "ndcg_at_10": 0.8500648276646485,
+    "mrr_at_10": 0.8213691279480754,
+    "hit_at_1": 0.7591093117408907,
+    "recall_at_10": 0.9392712550607287,
+    "queries": 494
+   },
+   "eng-ara": {
+    "ndcg_at_10": 0.8202402794315712,
+    "mrr_at_10": 0.7857254168614615,
+    "hit_at_1": 0.7054698457223001,
+    "recall_at_10": 0.9270687237026648,
+    "queries": 713
+   },
+   "pairs": {
+    "ap": 0.7245399451053546,
+    "best_accuracy": 0.7203682393555811,
+    "pairs": 1738,
+    "same_place": 763
+   }
+  },
+  "mteb": {
+   "ara-eng": {
+    "ndcg_at_10": 0.85006
+   },
+   "eng-ara": {
+    "ndcg_at_10": 0.82024
+   },
+   "pairs": {
+    "max_ap": 0.7245512021831522,
+    "cosine_ap": 0.7245512021831522
+   }
+  },
+  "siblings": {
+   "ara-eng": {
+    "queries_with_sibling": 287,
+    "queries_without_sibling": 207,
+    "hit1_with_sibling": 232,
+    "hit1_without_sibling": 143,
+    "errors": 119,
+    "errors_on_a_sibling": 2
+   },
+   "eng-ara": {
+    "queries_with_sibling": 372,
+    "queries_without_sibling": 341,
+    "hit1_with_sibling": 290,
+    "hit1_without_sibling": 213,
+    "errors": 210,
+    "errors_on_a_sibling": 2
+   }
+  }
+ },
+ {
+  "model": "sentence-transformers/LaBSE",
+  "file": "sentence-transformers__LaBSE",
+  "parameters": 470926848,
+  "embedding_size": 768,
+  "ours": {
+   "ara-eng": {
+    "ndcg_at_10": 0.838605628527075,
+    "mrr_at_10": 0.8042694878221192,
+    "hit_at_1": 0.7226720647773279,
+    "recall_at_10": 0.9433198380566802,
+    "queries": 494
+   },
+   "eng-ara": {
+    "ndcg_at_10": 0.7345784601713558,
+    "mrr_at_10": 0.6982490705492105,
+    "hit_at_1": 0.6269284712482468,
+    "recall_at_10": 0.8513323983169705,
+    "queries": 713
+   },
+   "pairs": {
+    "ap": 0.743046067466095,
+    "best_accuracy": 0.7266973532796318,
+    "pairs": 1738,
+    "same_place": 763
+   }
+  },
+  "mteb": {
+   "ara-eng": {
+    "ndcg_at_10": 0.83861
+   },
+   "eng-ara": {
+    "ndcg_at_10": 0.73458
+   },
+   "pairs": {
+    "max_ap": 0.7430451221647949,
+    "cosine_ap": 0.7430451221647949
+   }
+  },
+  "siblings": {
+   "ara-eng": {
+    "queries_with_sibling": 287,
+    "queries_without_sibling": 207,
+    "hit1_with_sibling": 218,
+    "hit1_without_sibling": 139,
+    "errors": 137,
+    "errors_on_a_sibling": 2
+   },
+   "eng-ara": {
+    "queries_with_sibling": 372,
+    "queries_without_sibling": 341,
+    "hit1_with_sibling": 254,
+    "hit1_without_sibling": 193,
+    "errors": 266,
+    "errors_on_a_sibling": 1
+   }
+  }
+ },
+ {
+  "model": "mzahran1/arabic-english-e5-small-retrieval-v2",
+  "file": "mzahran1__arabic-english-e5-small-retrieval-v2",
+  "parameters": 117653760,
+  "embedding_size": 384,
+  "ours": {
+   "ara-eng": {
+    "ndcg_at_10": 0.8398774713423197,
+    "mrr_at_10": 0.8079059829059828,
+    "hit_at_1": 0.742914979757085,
+    "recall_at_10": 0.9392712550607287,
+    "queries": 494
+   },
+   "eng-ara": {
+    "ndcg_at_10": 0.706423767012635,
+    "mrr_at_10": 0.6629076782653217,
+    "hit_at_1": 0.5792426367461431,
+    "recall_at_10": 0.8457223001402524,
+    "queries": 713
+   },
+   "pairs": {
+    "ap": 0.791169780152015,
+    "best_accuracy": 0.738204833141542,
+    "pairs": 1738,
+    "same_place": 763
+   }
+  },
+  "mteb": {
+   "ara-eng": {
+    "ndcg_at_10": 0.83988
+   },
+   "eng-ara": {
+    "ndcg_at_10": 0.70642
+   },
+   "pairs": {
+    "max_ap": 0.7911743485697853,
+    "cosine_ap": 0.7911743485697853
+   }
+  },
+  "siblings": {
+   "ara-eng": {
+    "queries_with_sibling": 287,
+    "queries_without_sibling": 207,
+    "hit1_with_sibling": 231,
+    "hit1_without_sibling": 136,
+    "errors": 127,
+    "errors_on_a_sibling": 0
+   },
+   "eng-ara": {
+    "queries_with_sibling": 372,
+    "queries_without_sibling": 341,
+    "hit1_with_sibling": 238,
+    "hit1_without_sibling": 175,
+    "errors": 300,
+    "errors_on_a_sibling": 0
+   }
+  }
+ },
+ {
+  "model": "BAAI/bge-m3",
+  "file": "BAAI__bge-m3",
+  "parameters": 568000000,
+  "embedding_size": 1024,
+  "ours": {
+   "ara-eng": {
+    "ndcg_at_10": 0.7684026569493062,
+    "mrr_at_10": 0.7248152432362959,
+    "hit_at_1": 0.6275303643724697,
+    "recall_at_10": 0.9048582995951417,
+    "queries": 494
+   },
+   "eng-ara": {
+    "ndcg_at_10": 0.7654972912550037,
+    "mrr_at_10": 0.7201863354037266,
+    "hit_at_1": 0.6213183730715287,
+    "recall_at_10": 0.9074333800841514,
+    "queries": 713
+   },
+   "pairs": {
+    "ap": 0.7420483479242479,
+    "best_accuracy": 0.7238204833141542,
+    "pairs": 1738,
+    "same_place": 763
+   }
+  },
+  "mteb": {
+   "ara-eng": {
+    "ndcg_at_10": 0.7684
+   },
+   "eng-ara": {
+    "ndcg_at_10": 0.7655
+   },
+   "pairs": {
+    "max_ap": 0.744317416840385,
+    "cosine_ap": 0.7420551765022462
+   }
+  },
+  "siblings": {
+   "ara-eng": {
+    "queries_with_sibling": 287,
+    "queries_without_sibling": 207,
+    "hit1_with_sibling": 194,
+    "hit1_without_sibling": 116,
+    "errors": 184,
+    "errors_on_a_sibling": 3
+   },
+   "eng-ara": {
+    "queries_with_sibling": 372,
+    "queries_without_sibling": 341,
+    "hit1_with_sibling": 253,
+    "hit1_without_sibling": 190,
+    "errors": 270,
+    "errors_on_a_sibling": 0
+   }
+  }
+ },
+ {
+  "model": "Qwen/Qwen3-Embedding-0.6B",
+  "file": "Qwen__Qwen3-Embedding-0.6B",
+  "parameters": 595776512,
+  "embedding_size": 1024,
+  "ours": {
+   "ara-eng": {
+    "ndcg_at_10": 0.7434135898536759,
+    "mrr_at_10": 0.6986617183985603,
+    "hit_at_1": 0.611336032388664,
+    "recall_at_10": 0.8846153846153846,
+    "queries": 494
+   },
+   "eng-ara": {
+    "ndcg_at_10": 0.6857471731971239,
+    "mrr_at_10": 0.6367489258442972,
+    "hit_at_1": 0.5343618513323983,
+    "recall_at_10": 0.8387096774193549,
+    "queries": 713
+   },
+   "pairs": {
+    "ap": 0.8425779197416419,
+    "best_accuracy": 0.7934407364787112,
+    "pairs": 1738,
+    "same_place": 763
+   }
+  },
+  "mteb": {
+   "ara-eng": {
+    "ndcg_at_10": 0.74341
+   },
+   "eng-ara": {
+    "ndcg_at_10": 0.68575
+   },
+   "pairs": {
+    "max_ap": 0.8426033219504544,
+    "cosine_ap": 0.8426033219504544
+   }
+  },
+  "siblings": {
+   "ara-eng": {
+    "queries_with_sibling": 287,
+    "queries_without_sibling": 207,
+    "hit1_with_sibling": 211,
+    "hit1_without_sibling": 91,
+    "errors": 192,
+    "errors_on_a_sibling": 11
+   },
+   "eng-ara": {
+    "queries_with_sibling": 372,
+    "queries_without_sibling": 341,
+    "hit1_with_sibling": 230,
+    "hit1_without_sibling": 151,
+    "errors": 332,
+    "errors_on_a_sibling": 6
+   }
+  }
+ },
+ {
+  "model": "intfloat/multilingual-e5-large-instruct",
+  "file": "intfloat__multilingual-e5-large-instruct",
+  "parameters": 560000000,
+  "embedding_size": 1024,
+  "ours": {
+   "ara-eng": {
+    "ndcg_at_10": 0.688858701090803,
+    "mrr_at_10": 0.6413686459739084,
+    "hit_at_1": 0.5546558704453441,
+    "recall_at_10": 0.840080971659919,
+    "queries": 494
+   },
+   "eng-ara": {
+    "ndcg_at_10": 0.7246102160247341,
+    "mrr_at_10": 0.6901572831095968,
+    "hit_at_1": 0.6255259467040674,
+    "recall_at_10": 0.8345021037868162,
+    "queries": 713
+   },
+   "pairs": {
+    "ap": 0.7857342652705562,
+    "best_accuracy": 0.7410817031070196,
+    "pairs": 1738,
+    "same_place": 763
+   }
+  },
+  "mteb": {
+   "ara-eng": {
+    "ndcg_at_10": 0.68886
+   },
+   "eng-ara": {
+    "ndcg_at_10": 0.72461
+   },
+   "pairs": {
+    "max_ap": 0.7915240850113194,
+    "cosine_ap": 0.7857476151822346
+   }
+  },
+  "siblings": {
+   "ara-eng": {
+    "queries_with_sibling": 287,
+    "queries_without_sibling": 207,
+    "hit1_with_sibling": 171,
+    "hit1_without_sibling": 103,
+    "errors": 220,
+    "errors_on_a_sibling": 0
+   },
+   "eng-ara": {
+    "queries_with_sibling": 372,
+    "queries_without_sibling": 341,
+    "hit1_with_sibling": 270,
+    "hit1_without_sibling": 176,
+    "errors": 267,
+    "errors_on_a_sibling": 4
+   }
+  }
+ },
+ {
+  "model": "intfloat/multilingual-e5-small",
+  "file": "intfloat__multilingual-e5-small",
+  "parameters": 118000000,
+  "embedding_size": 384,
+  "ours": {
+   "ara-eng": {
+    "ndcg_at_10": 0.7291648904879143,
+    "mrr_at_10": 0.6809933487565064,
+    "hit_at_1": 0.5809716599190283,
+    "recall_at_10": 0.8805668016194332,
+    "queries": 494
+   },
+   "eng-ara": {
+    "ndcg_at_10": 0.667078766284786,
+    "mrr_at_10": 0.621967318951891,
+    "hit_at_1": 0.5385694249649369,
+    "recall_at_10": 0.8120617110799438,
+    "queries": 713
+   },
+   "pairs": {
+    "ap": 0.7690965467301165,
+    "best_accuracy": 0.7266973532796318,
+    "pairs": 1738,
+    "same_place": 763
+   }
+  },
+  "mteb": {
+   "ara-eng": {
+    "ndcg_at_10": 0.72916
+   },
+   "eng-ara": {
+    "ndcg_at_10": 0.66708
+   },
+   "pairs": {
+    "max_ap": 0.7691233348886074,
+    "cosine_ap": 0.7691207797131187
+   }
+  },
+  "siblings": {
+   "ara-eng": {
+    "queries_with_sibling": 287,
+    "queries_without_sibling": 207,
+    "hit1_with_sibling": 182,
+    "hit1_without_sibling": 105,
+    "errors": 207,
+    "errors_on_a_sibling": 2
+   },
+   "eng-ara": {
+    "queries_with_sibling": 372,
+    "queries_without_sibling": 341,
+    "hit1_with_sibling": 232,
+    "hit1_without_sibling": 152,
+    "errors": 329,
+    "errors_on_a_sibling": 0
+   }
+  }
+ },
+ {
+  "model": "intfloat/multilingual-e5-base",
+  "file": "intfloat__multilingual-e5-base",
+  "parameters": 278000000,
+  "embedding_size": 768,
+  "ours": {
+   "ara-eng": {
+    "ndcg_at_10": 0.766875144636005,
+    "mrr_at_10": 0.7244176145491935,
+    "hit_at_1": 0.6376518218623481,
+    "recall_at_10": 0.9008097165991903,
+    "queries": 494
+   },
+   "eng-ara": {
+    "ndcg_at_10": 0.5589308570656262,
+    "mrr_at_10": 0.5179200338386875,
+    "hit_at_1": 0.4417952314165498,
+    "recall_at_10": 0.6900420757363254,
+    "queries": 713
+   },
+   "pairs": {
+    "ap": 0.7179015897563531,
+    "best_accuracy": 0.687571921749137,
+    "pairs": 1738,
+    "same_place": 763
+   }
+  },
+  "mteb": {
+   "ara-eng": {
+    "ndcg_at_10": 0.76688
+   },
+   "eng-ara": {
+    "ndcg_at_10": 0.55893
+   },
+   "pairs": {
+    "max_ap": 0.7220559770066606,
+    "cosine_ap": 0.7179212973185631
+   }
+  },
+  "siblings": {
+   "ara-eng": {
+    "queries_with_sibling": 287,
+    "queries_without_sibling": 207,
+    "hit1_with_sibling": 208,
+    "hit1_without_sibling": 107,
+    "errors": 179,
+    "errors_on_a_sibling": 1
+   },
+   "eng-ara": {
+    "queries_with_sibling": 372,
+    "queries_without_sibling": 341,
+    "hit1_with_sibling": 216,
+    "hit1_without_sibling": 99,
+    "errors": 398,
+    "errors_on_a_sibling": 3
+   }
+  }
+ },
+ {
+  "model": "Omartificial-Intelligence-Space/Arabic-Triplet-Matryoshka-V2",
+  "file": "Omartificial-Intelligence-Space__Arabic-Triplet-Matryoshka-V2",
+  "parameters": 135193344,
+  "embedding_size": 768,
+  "ours": {
+   "ara-eng": {
+    "ndcg_at_10": 0.3129977103866339,
+    "mrr_at_10": 0.2662039714671293,
+    "hit_at_1": 0.18421052631578946,
+    "recall_at_10": 0.46356275303643724,
+    "queries": 494
+   },
+   "eng-ara": {
+    "ndcg_at_10": 0.2469287300274239,
+    "mrr_at_10": 0.21507324294841823,
+    "hit_at_1": 0.15988779803646563,
+    "recall_at_10": 0.349929873772791,
+    "queries": 713
+   },
+   "pairs": {
+    "ap": 0.5640847801334122,
+    "best_accuracy": 0.6058688147295742,
+    "pairs": 1738,
+    "same_place": 763
+   }
+  },
+  "mteb": {
+   "ara-eng": {
+    "ndcg_at_10": 0.313
+   },
+   "eng-ara": {
+    "ndcg_at_10": 0.24693
+   },
+   "pairs": {
+    "max_ap": 0.5664277769023625,
+    "cosine_ap": 0.5640818849407139
+   }
+  },
+  "siblings": {
+   "ara-eng": {
+    "queries_with_sibling": 287,
+    "queries_without_sibling": 207,
+    "hit1_with_sibling": 63,
+    "hit1_without_sibling": 28,
+    "errors": 403,
+    "errors_on_a_sibling": 12
+   },
+   "eng-ara": {
+    "queries_with_sibling": 372,
+    "queries_without_sibling": 341,
+    "hit1_with_sibling": 71,
+    "hit1_without_sibling": 43,
+    "errors": 599,
+    "errors_on_a_sibling": 16
+   }
+  }
+ },
+ {
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "file": "sentence-transformers__paraphrase-multilingual-MiniLM-L12-v2",
+  "parameters": 117653760,
+  "embedding_size": 384,
+  "ours": {
+   "ara-eng": {
+    "ndcg_at_10": 0.18226019461354287,
+    "mrr_at_10": 0.14620766660240353,
+    "hit_at_1": 0.0931174089068826,
+    "recall_at_10": 0.3016194331983806,
+    "queries": 494
+   },
+   "eng-ara": {
+    "ndcg_at_10": 0.25038565789131345,
+    "mrr_at_10": 0.20535686457846342,
+    "hit_at_1": 0.1388499298737728,
+    "recall_at_10": 0.3997194950911641,
+    "queries": 713
+   },
+   "pairs": {
+    "ap": 0.6639803365210103,
+    "best_accuracy": 0.687571921749137,
+    "pairs": 1738,
+    "same_place": 763
+   }
+  },
+  "mteb": {
+   "ara-eng": {
+    "ndcg_at_10": 0.18226
+   },
+   "eng-ara": {
+    "ndcg_at_10": 0.25039
+   },
+   "pairs": {
+    "max_ap": 0.6639794551192153,
+    "cosine_ap": 0.6639794551192153
+   }
+  },
+  "siblings": {
+   "ara-eng": {
+    "queries_with_sibling": 287,
+    "queries_without_sibling": 207,
+    "hit1_with_sibling": 30,
+    "hit1_without_sibling": 16,
+    "errors": 448,
+    "errors_on_a_sibling": 0
+   },
+   "eng-ara": {
+    "queries_with_sibling": 372,
+    "queries_without_sibling": 341,
+    "hit1_with_sibling": 68,
+    "hit1_without_sibling": 31,
+    "errors": 614,
+    "errors_on_a_sibling": 2
+   }
+  }
+ },
+ {
+  "model": "letter table + character trigrams",
+  "file": "lexical",
+  "ours": {
+   "ara-eng": {
+    "ndcg_at_10": 0.5269659682159369,
+    "mrr_at_10": 0.4748586209112523,
+    "hit_at_1": 0.39473684210526316,
+    "recall_at_10": 0.6983805668016194,
+    "queries": 494
+   },
+   "eng-ara": {
+    "ndcg_at_10": 0.5512536058898322,
+    "mrr_at_10": 0.49081680357977653,
+    "hit_at_1": 0.3814866760168303,
+    "recall_at_10": 0.7447405329593267,
+    "queries": 713
+   },
+   "pairs": {
+    "ap": 0.6026893005748035,
+    "best_accuracy": 0.6380897583429229,
+    "pairs": 1738,
+    "same_place": 763
+   }
+  },
+  "siblings": {
+   "ara-eng": {
+    "queries_with_sibling": 287,
+    "queries_without_sibling": 207,
+    "hit1_with_sibling": 92,
+    "hit1_without_sibling": 103,
+    "errors": 299,
+    "errors_on_a_sibling": 28
+   },
+   "eng-ara": {
+    "queries_with_sibling": 372,
+    "queries_without_sibling": 341,
+    "hit1_with_sibling": 119,
+    "hit1_without_sibling": 153,
+    "errors": 441,
+    "errors_on_a_sibling": 54
+   }
+  }
+ }
+]
