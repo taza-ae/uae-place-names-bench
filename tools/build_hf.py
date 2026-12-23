@@ -51,9 +51,8 @@ def main():
     for f in ("LICENSE-DATA.md", "NOTICE", "CITATION.cff", "SOURCES.md", "DATA-DICTIONARY.md", "CHANGELOG.md", "llms.txt"):
         if os.path.exists(os.path.join(HERE, f)):
             shutil.copy(os.path.join(HERE, f), os.path.join(OUT, f))
-    if os.path.exists(os.path.join(HERE, "img", "cover.png")):
-        os.makedirs(os.path.join(OUT, "img"), exist_ok=True)
-        shutil.copy(os.path.join(HERE, "img", "cover.png"), os.path.join(OUT, "img", "cover.png"))
+    for f in ("cover.webp", "results.webp"):
+        shutil.copy(os.path.join(HERE, "img", f), os.path.join(OUT, f))
 
     stats = json.load(open(os.path.join(HERE, "data", "stats.json"), encoding="utf-8"))
     card = open(os.path.join(HERE, "hf", "card.md"), encoding="utf-8").read()

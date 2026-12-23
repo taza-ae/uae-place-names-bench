@@ -26,6 +26,8 @@ tags:
 {{CONFIGS}}
 ---
 
+![UAE place names bench: official names in two scripts](cover.webp)
+
 # UAE place names bench
 
 A benchmark of one narrow skill: matching a place name written in Arabic with the same name written in English, and
@@ -81,7 +83,12 @@ OpenStreetMap.
 nDCG@10 for retrieval, average precision for the pairs. The embedding models were run through MTEB with the prompts
 MTEB registers for each.
 
+![nDCG@10 of ten open models and a letter-table baseline in both directions](results.webp)
+
 {{RESULTS}}
+
+Numbered siblings turned out to be the easy part: at most 3.2% of any model's wrong first answers are a sibling of the
+right place. 82 of the 1,207 queries get no right first answer from any of the ten models; a plain letter table gets 33 of them.
 
 These scores show how these models rank and match the names in this set. They are not a ranking of the models in
 general. The split by siblings and every run's kept predictions are in the GitHub repository.
