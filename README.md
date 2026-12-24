@@ -4,6 +4,8 @@
 
 # UAE place names bench
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25594806.svg)](https://doi.org/10.5281/zenodo.25594806)
+
 A benchmark of one narrow skill: matching a place name written in Arabic with the same name written in English, and
 back. 394 places of the United Arab Emirates with every spelling that official registers use for them, as a retrieval
 task in both directions and as labelled pairs. More than half of the places have a sibling: Al Barsha First, Al Barsha
@@ -19,6 +21,8 @@ benchmark measures exactly that, on names taken from official lists and nowhere 
 [Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=uae-place-names-bench&utm_content=readme) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
 about the city. Matching the names of areas across registers is daily work for us; the Dubai part of this benchmark
 comes from our [dubai-area-names](https://github.com/taza-ae/dubai-area-names) tables.
+
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25594806) · [Hugging Face](https://huggingface.co/datasets/taza-ae/uae-place-names-bench) · [Kaggle](https://www.kaggle.com/datasets/tazaae/uae-place-names-bench)
 
 ## Results
 
@@ -233,6 +237,7 @@ As BibTeX:
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/uae-place-names-bench}},
+  doi          = {10.5281/zenodo.25594806},
   note         = {Source: Taza (https://taza.ae), uae-place-names-bench, CC BY 4.0}
 }
 ```

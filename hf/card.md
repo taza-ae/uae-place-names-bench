@@ -38,6 +38,7 @@ Al Barsha Second and Al Barsha Third differ by one word, and so do البرشا�
 Made by [Taza](https://taza.ae/?utm_source=huggingface&utm_medium=referral&utm_campaign=uae-place-names-bench&utm_content=card),
 a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city. The code, the
 sources and the method are on GitHub: [taza-ae/uae-place-names-bench](https://github.com/taza-ae/uae-place-names-bench).
+Archived on Zenodo: [10.5281/zenodo.25594806](https://doi.org/10.5281/zenodo.25594806).
 
 ## Load it
 
@@ -121,6 +122,7 @@ Please credit:
   title        = {UAE place names bench: official place names of the United Arab Emirates in Arabic and English, as a retrieval and matching benchmark},
   year         = {2026},
   howpublished = {\url{https://github.com/taza-ae/uae-place-names-bench}},
+  doi          = {10.5281/zenodo.25594806},
   note         = {Source: Taza (https://taza.ae), uae-place-names-bench, CC BY 4.0}
 }
 ```
