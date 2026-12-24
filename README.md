@@ -257,10 +257,10 @@ or model makers named here has reviewed or endorsed this work.
 
 - [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English
   and Arabic, sent to one id
-- [UAE address kit](https://github.com/taza-ae/uae-address-kit): UAE addresses for checkout and sign-up forms, in
-  English and Arabic, for JavaScript and Python
-- [Dubai property QA](https://github.com/taza-ae/dubai-property-qa): a question set that tests how well language
-  models know Dubai property rules
-- [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in
-  English and Arabic, as the laws write them
+- [Arabic map labels lab](https://github.com/taza-ae/arabic-map-labels-lab): a test stand that shows how five web
+  map libraries draw Arabic place names, and how to fix what breaks
+- [UAE amounts in words](https://github.com/taza-ae/uae-arabic-amounts): dirham amounts written out in Arabic and
+  English, with the grammar rule behind every word and a checker
+- [Dubai housing documents bench](https://github.com/taza-ae/dubai-housing-docs-bench): 600 made-up contracts,
+  bills and cheques in English and Arabic, to test how well a model reads them
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=uae-place-names-bench&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
