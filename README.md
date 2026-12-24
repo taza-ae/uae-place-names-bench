@@ -152,7 +152,8 @@ python3 tools/build_hf.py
 python3 mteb/run_local.py intfloat/multilingual-e5-small
 ```
 
-The results above were made this way, with MTEB 2.28.15. The task classes are not part of MTEB itself.
+The results above were made this way, with MTEB 2.28.15. The task classes are not part of MTEB itself, and we will
+not propose them before a native speaker of Arabic has read the names.
 
 ## How it was checked
 
@@ -194,7 +195,8 @@ ready MTEB tasks with a scorer that needs nothing installed.
 **Which embedding model is best at matching Arabic and English place names?**
 
 On these names, snowflake-arctic-embed-l-v2.0 for finding a place in the other script, and Qwen3-Embedding-0.6B for deciding
-whether two names are one place. The gap to a plain letter table is large, and the letter table still catches names that
+whether two names are one place. The gap between the best models and a plain letter table is large, though two of the ten score below
+it, and the letter table still catches names that
 every model misses, so using both is worth a try. Test on your own list before you choose.
 
 **Why not just transliterate?**

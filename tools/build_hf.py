@@ -44,10 +44,13 @@ def main():
              for r in jsonl(os.path.join(HERE, "bench", "pairs", "test.jsonl"))]
     write_jsonl(os.path.join(OUT, "pairs", "test.jsonl"), pairs)
     configs.append(("pairs", "test", "pairs/test.jsonl"))
-    for name in ("places", "names"):
-        os.makedirs(os.path.join(OUT, "data"), exist_ok=True)
-        shutil.copy(os.path.join(HERE, "data", f"{name}.csv"), os.path.join(OUT, "data", f"{name}.csv"))
-        configs.append((name, "train", f"data/{name}.csv"))
+    for name, numbers in (("places", ("siblings",)), ("names", ("records",))):
+        # JSON lines like every other config: the loader takes one format for the whole repository, and with CSV here
+        # it read these two tables as JSON and failed
+        with open(os.path.join(HERE, "data", f"{name}.csv"), encoding="utf-8", newline="") as f:
+            rows = [{k: (int(v) if v else None) if k in numbers else v for k, v in r.items()} for r in csv.DictReader(f)]
+        write_jsonl(os.path.join(OUT, "data", f"{name}.jsonl"), rows)
+        configs.append((name, "train", f"data/{name}.jsonl"))
     for f in ("LICENSE-DATA.md", "NOTICE", "CITATION.cff", "SOURCES.md", "DATA-DICTIONARY.md", "CHANGELOG.md", "llms.txt"):
         if os.path.exists(os.path.join(HERE, f)):
             shutil.copy(os.path.join(HERE, f), os.path.join(OUT, f))
@@ -64,7 +67,9 @@ def main():
     import results_table
     results = results_table.main_table(results_table.runs())
     card = card.replace("{{RESULTS}}", results)
-    flat = {"places": stats["places"], "dubai": stats["places_by_source"]["dubai-area-names"],
+    with open(os.path.join(HERE, "CITATION.cff"), encoding="utf-8") as f:
+        version = re.search(r'^version: "(.+)"', f.read(), re.M).group(1)
+    flat = {"version": version, "places": stats["places"], "dubai": stats["places_by_source"]["dubai-area-names"],
             "ajman": stats["places_by_source"]["ajman-open-data"], "pcgn": stats["places_by_source"]["pcgn-factfile"],
             "spellings_en": stats["spellings"]["en"], "spellings_ar": stats["spellings"]["ar"],
             "siblings": stats["places_with_a_sibling"], "q_ara_eng": stats["retrieval"]["ara-eng"]["queries"],

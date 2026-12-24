@@ -65,6 +65,32 @@ class Tables(unittest.TestCase):
         self.assertEqual(list(table("names.csv")[0]), ["place_id", "name", "lang", "role", "seen_in", "records"])
 
 
+    def test_registers_are_named_in_words(self):
+        for r in table("names.csv"):
+            self.assertNotRegex(r["seen_in"], "_", r)
+
+
+class HuggingFace(unittest.TestCase):
+    def test_one_format_for_every_config(self):
+        """The loader picks one reader for the whole repository: a CSV among JSON lines cannot be opened."""
+        out = os.path.join(ROOT, "hf", "build")
+        subprocess.run([sys.executable, os.path.join(ROOT, "tools", "build_hf.py")], check=True, capture_output=True)
+        with open(os.path.join(out, "README.md"), encoding="utf-8") as f:
+            card = f.read()
+        paths = re.findall(r"^    path: (.+)$", card, re.M)
+        self.assertEqual(len(paths), 9)
+        self.assertEqual({os.path.splitext(p)[1] for p in paths}, {".jsonl"})
+        for p in paths:
+            with open(os.path.join(out, p), encoding="utf-8") as f:
+                rows = [json.loads(line) for line in f]
+            self.assertTrue(rows)
+            self.assertEqual({tuple(r) for r in rows}, {tuple(rows[0])}, p)
+        for name in ("places", "names"):
+            with open(os.path.join(out, "data", name + ".jsonl"), encoding="utf-8") as f:
+                self.assertEqual(sum(1 for _ in f), len(table(name + ".csv")))
+            self.assertFalse(os.path.exists(os.path.join(out, "data", name + ".csv")))
+
+
 class Benchmark(unittest.TestCase):
     def test_retrieval_is_cross_script_and_complete(self):
         for subset, q_script, d_script in (("ara-eng", ARABIC, LATIN), ("eng-ara", LATIN, ARABIC)):

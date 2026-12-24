@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.2 (24 December 2026)
+
+- Hugging Face: the `places` and `names` tables open again. They were CSV among JSON lines, and the loader read them as
+  JSON and stopped. Every config is JSON lines now.
+- `data/names.csv`: `seen_in` names the registers in words, not by the table names of the portals.
+- No change in the names, the benchmark files or the results.
+
 ## 1.0.1 (24 December 2026)
 
 - First release archived on Zenodo, with a DOI. No change in the data, the benchmark files or the results.

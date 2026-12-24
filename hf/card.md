@@ -38,7 +38,7 @@ Al Barsha Second and Al Barsha Third differ by one word, and so do البرشا�
 Made by [Taza](https://taza.ae/?utm_source=huggingface&utm_medium=referral&utm_campaign=uae-place-names-bench&utm_content=card),
 a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city. The code, the
 sources and the method are on GitHub: [taza-ae/uae-place-names-bench](https://github.com/taza-ae/uae-place-names-bench).
-Archived on Zenodo: [10.5281/zenodo.25594806](https://doi.org/10.5281/zenodo.25594806).
+This card describes version {{version}}. Archived on Zenodo: [10.5281/zenodo.25594806](https://doi.org/10.5281/zenodo.25594806).
 
 ## Load it
 
@@ -49,6 +49,8 @@ queries = load_dataset("taza-ae/uae-place-names-bench", "ara-eng-queries", split
 corpus = load_dataset("taza-ae/uae-place-names-bench", "ara-eng-corpus", split="test")
 qrels = load_dataset("taza-ae/uae-place-names-bench", "ara-eng-qrels", split="test")
 pairs = load_dataset("taza-ae/uae-place-names-bench", "pairs", split="test")
+places = load_dataset("taza-ae/uae-place-names-bench", "places", split="train")
+names = load_dataset("taza-ae/uae-place-names-bench", "names", split="train")
 ```
 
 | Config | Rows | What it is |

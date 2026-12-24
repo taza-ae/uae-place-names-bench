@@ -67,7 +67,7 @@ In the Hugging Face edition the label column is called `labels`, the name MTEB's
 | `name` | The spelling as written, with outer spaces removed |
 | `lang` | `en` (Latin script) or `ar` (Arabic script) |
 | `role` | `official`: the name in `places.csv`; `variant`: another spelling in the registers; `romanized`: the BGN/PCGN romanization; `conventional`: the PCGN conventional English name |
-| `seen_in` | Where the spelling occurs, separated by semicolons: register names of dubai-area-names, `ajman_land_tables`, or `pcgn_factfile:<field>` |
+| `seen_in` | Where the spelling occurs, separated by semicolons, in the words of [SOURCES.md](SOURCES.md): an open register of the Dubai Land Department or Dubai Municipality, `Ajman land tables`, or `PCGN factfile` with the field |
 | `records` | Rows of those registers that use the spelling; empty for PCGN |
 
 ## `data/stats.json`

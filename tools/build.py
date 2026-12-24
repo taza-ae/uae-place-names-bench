@@ -49,6 +49,27 @@ def fold_ar(s):
 
 # ---------- places and names ----------
 
+# The registers in words a reader of data/names.csv knows from SOURCES.md, in place of the table names of the portals.
+REGISTERS = {
+    "lkp_areas": "Dubai Land Department area list",
+    "land_registry": "Dubai Land Department land register",
+    "buildings": "Dubai Land Department buildings",
+    "units": "Dubai Land Department units",
+    "projects": "Dubai Land Department projects",
+    "transactions": "Dubai Land Department transactions",
+    "valuation": "Dubai Land Department valuations",
+    "rent_contracts": "Dubai Land Department rent contracts",
+    "dm_buildings": "Dubai Municipality buildings",
+    "dm_communities": "Dubai Municipality communities",
+    "ajman_land_tables": "Ajman land tables",
+}
+
+
+def in_words(register):
+    if register.startswith("pcgn_factfile:"):
+        return "PCGN factfile, " + register.split(":")[1].replace("_", " ")
+    return REGISTERS[register]
+
 def dubai(places, names):
     """Areas of the Dubai Land Department list with every spelling the open registers use (dubai-area-names)."""
     areas = read(src("dubai-area-names", "areas.csv"))
@@ -79,7 +100,7 @@ def dubai(places, names):
             else:
                 role = "variant"
             names.append({"place_id": "dxb-" + slug, "name": name, "lang": lang, "role": role,
-                          "seen_in": ";".join(sorted(registers)), "records": records or ""})
+                          "seen_in": "; ".join(sorted(map(in_words, registers))), "records": records or ""})
 
 
 def ajman(places, names):
@@ -129,7 +150,7 @@ def ajman(places, names):
                 for name, n in g[lang].items():
                     names.append({"place_id": pid, "name": name, "lang": lang,
                                   "role": "official" if name == official else "variant",
-                                  "seen_in": "ajman_land_tables", "records": n})
+                                  "seen_in": in_words("ajman_land_tables"), "records": n})
 
 
 def pcgn(places, names):
@@ -147,7 +168,7 @@ def pcgn(places, names):
             if name and (name, lang) not in seen:
                 seen.add((name, lang))
                 names.append({"place_id": pid, "name": name, "lang": lang, "role": role,
-                              "seen_in": "pcgn_factfile:" + field, "records": ""})
+                              "seen_in": in_words("pcgn_factfile:" + field), "records": ""})
 
         add(en, "en", "official", "conventional_name" if r["conventional_name"] else "recommended_name")
         add(r["recommended_name"], "en", "romanized", "recommended_name")
