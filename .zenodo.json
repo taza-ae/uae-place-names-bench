@@ -40,6 +40,11 @@
       "resource_type": "dataset"
     },
     {
+      "identifier": "https://www.kaggle.com/datasets/tazaae/uae-place-names-bench",
+      "relation": "isVariantFormOf",
+      "resource_type": "dataset"
+    },
+    {
       "identifier": "https://github.com/taza-ae",
       "relation": "isPartOf",
       "resource_type": "other"
