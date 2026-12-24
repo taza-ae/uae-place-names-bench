@@ -250,11 +250,12 @@ or model makers named here has reviewed or endorsed this work.
 
 ## More open data from Taza
 
-- [Dubai area names](https://github.com/taza-ae/dubai-area-names): every area of Dubai in English and Arabic, with
-  the spellings each open register uses
-- [Dubai property QA](https://github.com/taza-ae/dubai-property-qa): an English and Arabic evaluation set of Dubai
-  property rules for language models
+- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English
+  and Arabic, sent to one id
+- [UAE address kit](https://github.com/taza-ae/uae-address-kit): UAE addresses for checkout and sign-up forms, in
+  English and Arabic, for JavaScript and Python
+- [Dubai property QA](https://github.com/taza-ae/dubai-property-qa): a question set that tests how well language
+  models know Dubai property rules
 - [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in
   English and Arabic, as the laws write them
-- [makani](https://github.com/taza-ae/makani): Dubai Makani numbers to coordinates and back, offline
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=uae-place-names-bench&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
