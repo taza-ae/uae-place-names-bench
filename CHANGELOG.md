@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 (24 December 2026)
+
+- First release archived on Zenodo, with a DOI. No change in the data, the benchmark files or the results.
+- The MTEB task classes point to the published revision of the Hugging Face dataset.
+
 ## 1.0.0 (23 December 2026)
 
 First edition.
