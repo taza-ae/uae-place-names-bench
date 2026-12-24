@@ -14,7 +14,7 @@ class UAEPlaceNamesPC(AbsTaskPairClassification):
         ),
         dataset={
             "path": "taza-ae/uae-place-names-bench",
-            "revision": "REVISION_AFTER_UPLOAD",
+            "revision": "a3a528274f2c2090937e750156eaa700de44ee94",
             "name": "pairs",
         },
         reference="https://github.com/taza-ae/uae-place-names-bench",
