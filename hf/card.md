@@ -35,7 +35,7 @@ back. {{places}} places of the United Arab Emirates with every spelling that off
 retrieval task in both directions and as labelled pairs. {{siblings}} of the places have a sibling: Al Barsha First,
 Al Barsha Second and Al Barsha Third differ by one word, and so do البرشاء الاولى, البرشاء الثانيه and البرشاء الثالثه.
 
-Made by [Taza](https://taza.ae/?utm_source=huggingface&utm_medium=referral&utm_campaign=uae-place-names-bench&utm_content=card): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best. The code, the
+Made by [Taza](https://taza.ae/?utm_source=huggingface&utm_medium=referral&utm_campaign=uae-place-names-bench&utm_content=card), the best map of Dubai property: open, free, with AI chat. The code, the
 sources and the method are on GitHub: [taza-ae/uae-place-names-bench](https://github.com/taza-ae/uae-place-names-bench).
 This card describes version {{version}}. Archived on Zenodo: [10.5281/zenodo.25594806](https://doi.org/10.5281/zenodo.25594806).
 
