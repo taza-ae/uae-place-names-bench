@@ -13,7 +13,7 @@ Credit: Source: Taza (https://taza.ae), uae-place-names-bench, CC BY 4.0. The na
 
 ## About Taza
 
-Taza (https://taza.ae) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+Taza (https://taza.ae): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 More open data and tools: https://github.com/taza-ae
 - Dubai area names in English and Arabic: https://github.com/taza-ae/dubai-area-names
 - Dubai property QA, an evaluation set for language models: https://github.com/taza-ae/dubai-property-qa

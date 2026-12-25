@@ -35,8 +35,7 @@ back. {{places}} places of the United Arab Emirates with every spelling that off
 retrieval task in both directions and as labelled pairs. {{siblings}} of the places have a sibling: Al Barsha First,
 Al Barsha Second and Al Barsha Third differ by one word, and so do البرشاء الاولى, البرشاء الثانيه and البرشاء الثالثه.
 
-Made by [Taza](https://taza.ae/?utm_source=huggingface&utm_medium=referral&utm_campaign=uae-place-names-bench&utm_content=card),
-a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city. The code, the
+Made by [Taza](https://taza.ae/?utm_source=huggingface&utm_medium=referral&utm_campaign=uae-place-names-bench&utm_content=card): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best. The code, the
 sources and the method are on GitHub: [taza-ae/uae-place-names-bench](https://github.com/taza-ae/uae-place-names-bench).
 This card describes version {{version}}. Archived on Zenodo: [10.5281/zenodo.25594806](https://doi.org/10.5281/zenodo.25594806).
 
@@ -105,6 +104,12 @@ general. The split by siblings and every run's kept predictions are in the GitHu
 - For a large general gazetteer of Arabic place names, see
   [Bayanat-Labs/arabic-gazetteer](https://huggingface.co/datasets/Bayanat-Labs/arabic-gazetteer). This set is small
   on purpose: register spellings, and siblings one ordinal apart.
+
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=huggingface&utm_medium=referral&utm_campaign=uae-place-names-bench&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=huggingface&utm_medium=referral&utm_campaign=uae-place-names-bench&utm_content=about)**
 
 ## Licence and credit
 
