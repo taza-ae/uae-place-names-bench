@@ -39,6 +39,8 @@ Made by [Taza](https://taza.ae/?utm_source=huggingface&utm_medium=referral&utm_c
 sources and the method are on GitHub: [taza-ae/uae-place-names-bench](https://github.com/taza-ae/uae-place-names-bench).
 This card describes version {{version}}. Archived on Zenodo: [10.5281/zenodo.25594806](https://doi.org/10.5281/zenodo.25594806).
 
+**[Working paper](https://github.com/taza-ae/uae-place-names-bench/tree/main/analysis/paper)** · [PDF](https://raw.githubusercontent.com/taza-ae/uae-place-names-bench/fcad44b930e46d4b6c04320560c1ba833e59f430/analysis/paper/taza-uae-place-names.pdf) · [Results by list length](https://github.com/taza-ae/uae-place-names-bench/blob/main/analysis/paper/capacity.csv)
+
 ## Load it
 
 ```python
@@ -94,6 +96,16 @@ right place. 82 of the 1,207 queries get no right first answer from any of the t
 
 These scores show how these models rank and match the names in this set. They are not a ranking of the models in
 general. The split by siblings and every run's kept predictions are in the GitHub repository.
+
+## How many suggestions should a map show?
+
+We held the list length fixed and tried a spelling match in the last slot. If that name was already among the earlier suggestions, we kept the original list. We counted a success whenever at least one accepted name appeared.
+
+With two suggestions, Snowflake Arctic Embed L v2.0 went from 994 successful queries to 973. With three suggestions it went from 1,038 to 1,069. The extra 31 successes came from 60 newly covered queries and 29 lost matches. The same three-slot rule improved coverage for all ten models on the 1,207 recorded spellings.
+
+![Gains and losses for two and three map suggestions](https://raw.githubusercontent.com/taza-ae/uae-place-names-bench/fcad44b930e46d4b6c04320560c1ba833e59f430/analysis/paper/last-slot.png)
+
+This exploratory working paper uses archived rankings. The comparison measures name coverage in a fixed collection. It cannot establish how many people would select a correct result. The paper is separate from the dataset DOI. Both task definitions run locally and remain outside the official MTEB task collection.
 
 ## Limits
 
