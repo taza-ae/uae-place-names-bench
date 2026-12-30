@@ -1,5 +1,13 @@
 # Data dictionary
 
+Paths below refer to [the GitHub repository](https://github.com/taza-ae/uae-place-names-bench). The [Hugging Face edition](https://huggingface.co/datasets/taza-ae/uae-place-names-bench) has nine JSON Lines configurations.
+
+| GitHub | Hugging Face | Split and field differences |
+|---|---|---|
+| `bench/retrieval/<direction>/` | `<direction>/` | `test` for all six. Relevance judgements are in `qrels.jsonl` with integer scores. |
+| `bench/pairs/test.jsonl` | `pairs/test.jsonl` | `test`. The integer field `label` is named `labels`. |
+| `data/places.csv` and `data/names.csv` | `data/places.jsonl` and `data/names.jsonl` | `train` denotes reference tables that overlap the test set. The fields `siblings` and `records` are integers. Empty counts become JSON null. |
+
 All files are UTF-8. CSV files have a header row and Unix line ends. Empty means "not given".
 
 ## `bench/retrieval/<direction>/`: the retrieval task

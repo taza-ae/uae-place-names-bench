@@ -31,15 +31,17 @@ tags:
 # UAE place names bench
 
 A benchmark of one narrow skill: matching a place name written in Arabic with the same name written in English, and
-back. {{places}} places of the United Arab Emirates with every spelling that official registers use for them, as a
+back. {{places}} places of the United Arab Emirates with spellings from the listed register snapshots, as a
 retrieval task in both directions and as labelled pairs. {{siblings}} of the places have a sibling: Al Barsha First,
 Al Barsha Second and Al Barsha Third differ by one word, and so do البرشاء الاولى, البرشاء الثانيه and البرشاء الثالثه.
 
 Made by [Taza](https://taza.ae/?utm_source=huggingface&utm_medium=referral&utm_campaign=uae-place-names-bench&utm_content=card), the best map of Dubai property: open, free, with AI chat. The code, the
 sources and the method are on GitHub: [taza-ae/uae-place-names-bench](https://github.com/taza-ae/uae-place-names-bench).
-This card describes version {{version}}. Archived on Zenodo: [10.5281/zenodo.25594806](https://doi.org/10.5281/zenodo.25594806).
+The paper uses [dataset v1.0.2](https://doi.org/10.5281/zenodo.25599204). The [collection DOI](https://doi.org/10.5281/zenodo.25594806) covers all releases. The paper and interactive chart were added later on GitHub.
 
 **[Working paper](https://github.com/taza-ae/uae-place-names-bench/tree/main/analysis/paper)** · [PDF](https://raw.githubusercontent.com/taza-ae/uae-place-names-bench/fcad44b930e46d4b6c04320560c1ba833e59f430/analysis/paper/taza-uae-place-names.pdf) · [Results by list length](https://github.com/taza-ae/uae-place-names-bench/blob/main/analysis/paper/capacity.csv)
+
+[Download the offline chart](https://raw.githubusercontent.com/taza-ae/uae-place-names-bench/0137e8466fc3070a34327ac7c3e46dd0cda7e240/analysis/paper/taza-place-search.html) and open it in a browser. Try BGE-M3 with two suggestions. Both methods cover 907 queries. In the [218 cases that changed](https://github.com/taza-ae/uae-place-names-bench/blob/main/analysis/paper/taza-bge-m3-218-changes.csv), 109 queries gain a correct answer and 109 lose one.
 
 ## Load it
 
@@ -62,9 +64,11 @@ names = load_dataset("taza-ae/uae-place-names-bench", "names", split="train")
 | `eng-ara-queries` | {{q_eng_ara}} | English spellings |
 | `eng-ara-corpus` | {{docs}} | Official Arabic names |
 | `eng-ara-qrels` | {{q_eng_ara}} + 1 | One query has two answers |
-| `pairs` | {{pairs}} | `sentence1` (Arabic), `sentence2` (English), `labels` (1 = same place, {{pairs_same}} rows), `kind` |
+| `pairs` | {{pairs}} | `id`, `sentence1` (Arabic), `sentence2` (English), `labels` (1 = same place, {{pairs_same}} rows), `kind` |
 | `places` | {{places}} | One row per place: ids, official names, family, number of siblings, source |
 | `names` | {{spellings_en}} + {{spellings_ar}} | Every spelling of every place, with its role and where it occurs |
+
+The 1,210 spelling records give 1,207 distinct queries because some names refer to more than one place. The `train` split on the two reference tables is a storage label. They contain the names used in the test. Keep them out of model training for a blind evaluation. In `names`, a missing `records` value denotes a PCGN name with no register count.
 
 The layout of the retrieval configs is the one [MTEB](https://github.com/embeddings-benchmark/mteb) reads. Two MTEB
 task classes, `UAEPlaceNamesRetrieval` and `UAEPlaceNamesPC`, are in the GitHub repository under `mteb/`.

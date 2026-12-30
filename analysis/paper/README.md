@@ -21,6 +21,20 @@ The [two-slot study](../shortlist/) led us to test every cutoff from 2 to 10. Wi
 
 Run `python analysis/paper/explorer.py --check` from the repository root to verify the chart against the saved rankings and published totals. Omit `--check` to rebuild it from `explorer.tpl`.
 
+### The 218 searches behind an unchanged score
+
+[Download the 218 cases (CSV)](taza-bge-m3-218-changes.csv) · [Check the underlying names and credits](../../LICENSE-DATA.md)
+
+For البراحة, the second suggestion changed from *Bahya* to *Al Baraha*. For البرشاء الثانية, *Al Barsha Second* gave way to *Al Thanyah First*. The first change brought in the right place. The second removed it.
+
+| Query language | Queries | Correct before | Correct after | Gained | Lost |
+|---|---:|---:|---:|---:|---:|
+| Arabic | 494 | 376 | 388 | 49 | 37 |
+| English | 713 | 531 | 519 | 60 | 72 |
+| Both | 1,207 | 907 | 907 | 109 | 109 |
+
+Each row in the download shows the first suggestion, the two alternatives for the second spot and the change in coverage (+1 or −1). The other 989 spellings kept their success status, though the suggestions themselves could change. The exact balance depends on the mix of spellings. Run `python analysis/paper/changes.py --check` to verify this file.
+
 ## Reporting the result
 
 A success means at least one accepted target name appeared in the list. The first column below gives the model-only count. The second uses the spelling rule. The comparison always uses 1,207 queries. The Arabic and English subsets contribute 494 and 713 queries respectively.

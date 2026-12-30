@@ -26,6 +26,16 @@ def write_jsonl(path, rows):
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
 
 
+def link_repository_files(text):
+    """Resolve documentation targets that only ship in the GitHub repository."""
+    root = "https://github.com/taza-ae/uae-place-names-bench/"
+    def replace(match):
+        path = match.group(1)
+        kind = "tree" if path.endswith("/") else "blob"
+        return "](" + root + kind + "/main/" + path + ")"
+    return re.sub(r"\]\((LICENSE|(?:sources|tools|analysis)/[^() ]+)\)", replace, text)
+
+
 def main():
     shutil.rmtree(OUT, ignore_errors=True)
     os.makedirs(OUT)
@@ -53,7 +63,14 @@ def main():
         configs.append((name, "train", f"data/{name}.jsonl"))
     for f in ("LICENSE-DATA.md", "NOTICE", "CITATION.cff", "SOURCES.md", "DATA-DICTIONARY.md", "CHANGELOG.md", "llms.txt"):
         if os.path.exists(os.path.join(HERE, f)):
-            shutil.copy(os.path.join(HERE, f), os.path.join(OUT, f))
+            src, dst = os.path.join(HERE, f), os.path.join(OUT, f)
+            if f.endswith(".md"):
+                with open(src, encoding="utf-8") as source:
+                    text = link_repository_files(source.read())
+                with open(dst, "w", encoding="utf-8", newline="") as target:
+                    target.write(text)
+            else:
+                shutil.copy(src, dst)
     for f in ("cover.webp", "results.webp"):
         shutil.copy(os.path.join(HERE, "img", f), os.path.join(OUT, f))
 

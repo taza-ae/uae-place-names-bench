@@ -1,0 +1,219 @@
+﻿direction,query_id,input,first_suggestion,old_second,new_second,change,source,credit_url,analysis_license
+ara-eng,qar0008,أم المؤمنين,Umm Al Quwain,Um Almoameneen,Al ‘Ayn,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0012,أم سقيم الثانية,Me'Aisem Second,Um Suqaim Second,Al Thanyah First,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0016,الباغ,Lehbab,Al Rega,Al Baagh,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0019,البدع,Lehbab,Umm Addamin,Al Bada,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0020,البراحة,Kalbā,Bahya,Al Baraha,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0027,البرشاء الثانية,Trade Center Second,Al Barsha Second,Al Thanyah First,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0060,الحثمة,Dalmā,Madinat Latifa,Al Hathmah,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0063,الحليو 1,Nuaimeya 1,Humaideya 1,Al Hlew 1,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0064,الحليو 2,Humaideya 2,Nuaimeya 2,Al Hlew 2,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0074,الخوانيج,Muragab,Al Sanaiyya,Al Khawaneej,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0092,الرقه شرق,Al-Riqqa West,Al-Riqqa East,Al Ras,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0100,الروله,Um Ramool,Al-Raulah,Al Ras,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0104,الرويه,Al Rowaiyah Second,Al Ruwayyah,Al Ras,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0109,الزاهية,Zorah,Al-Dzahiyyah Al-Jadeedah,Zahya,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0110,الزاهية 2,Nuaimeya 2,Humaideya 2,Zahya 2,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0117,السطوة,Dās,Hatta,Al Satwa,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0119,السلع,Dalmā,Trade Center First,As Sila‘,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0120,السوق الكبير,Trade Center First,Trade Center Second,Al Suq Al Kabeer,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0126,الشندغه شرق,Shandagha West,Shandagha East,Al-Shumaal,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0134,الصفوح الاولى,Liwara 1,Al Safouh First,Al-Aweer,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0140,الضاحيه الجديده,Nuaimeya 1,Nuaimeya 3,Al-Dzahiyyah Al-Jadeedah,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0142,الضغايه,Muragab,Anakhali,Al Dhagaya,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0143,الطوار,Anakhali,Al-Tawar,Al Twar First,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0144,الطوار الأولى,Liwara 1,Um Hurair First,Al Twar First,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0145,الطوار الاولى,Liwara 1,Um Hurair First,Al Twar First,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0148,الطوار الثانية,Liwara 2,Al Twar Second,Al Thanyah First,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0150,الطوار الخامسة,Al Yelayiss 5,AL TWAR FIFTH,Al Twar First,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0154,العامرة,Zorah,Dalmā,Aamra,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0155,العذبة,Kalbā,Nad Shamma,AL Athbah,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0156,العسبق,Al Aweer First,Jabal Ali First,Al Asbaq,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0157,العشوش,Al Wohoosh,Al Oshoosh,Al Asbaq,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0158,العوير,Fujairah,Aalia,Al-Aweer,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0159,العوير الأولى,Liwara 1,Al Aweer First,Al-Aweer,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0162,العين,Umm Addamin,Dubai,Al ‘Ayn,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0165,الفهيدى,Al Waheda,Al Fahidi,Almeydan,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0172,القصيص الصناعية الرابعة,Saih Shuaib 4,Al Qusais Industrial Fourth,Al Ras,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0175,القصيص الصناعيه الثانيه,Ajman Industrial 2,Al Qusais Industrial Second,Al Thanyah First,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0191,القوز الصناعيه الاولى,Jurf Industrial 1,Al Goze Industrial First,Al-Aweer,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0193,القوز الصناعيه الثانيه,Ajman Industrial 2,Al Goze Industrial Second,Al Thanyah First,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0196,الكرامة,Kalbā,Al Rashidiya,Al Karama,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0197,الكرامه,Kalbā,Um Ramool,Al Karama,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0219,المزهر الأولى,Nakheel 1,Al Mizhar First,Al-Aweer,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0220,المزهر الاولى,Nakheel 1,Al Mizhar First,Al-Aweer,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0222,المزهر الثانية,Zahya 2,Al Mizhar Second,Al Thanyah First,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0225,المستشفى غرب,Al-Riqqa West,Shandagha West,Al-Mustashfa West,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0226,المصلى - دبي,Dubai,Madinat Dubai Almelaheyah,Al Musalla (Dubai),1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0228,المطينة,Umm Addamin,Mushrif,Al Muteena,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0231,المنارة,Dalmā,Um Esalay,Al Manara,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0249,المها,Anakhali,Hatta,Al Maha,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0253,الميدان,Umm Addamin,Anakhali,Almeydan,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0256,النخيل 1,Nuaimeya 1,Nakheel 1,Mankhool,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0261,النهدة الأولى,Rawdha 1,Nakheel 1,Al Nahda First,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0266,الواجهة البحرية,Burj Khalifa,Ras Al Khaimah,Al Wajehah Al Bhariyah,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0268,الوحيدة,Aalia,Anakhali,Al Waheda,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0270,الورقاء الأولى,Rumaila 1,Al Khairan First,Al Warqa First,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0271,الورقاء الاولى,Rumaila 1,Rashideya 1,Al Warqa First,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0273,الورقاء الثالثه,Rumaila 3,Nuaimeya 3,Al Warqa Third,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0279,الوصل,Dās,Al-Nahdah,Al Wasl,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0297,ام سقيم الثانيه,Me'Aisem Second,Um Suqaim Second,Al Thanyah First,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0307,تلال الامارات الرابعه,Muhaisanah Fourth,Emirates Hills Fourth,Wadi Al Amardi,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0308,جبل على,Al-Nahdah,Ras Al Khaimah,Jabal Ali,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0309,جبل على الصناعية الأولى,Al Qusais Industrial First,Jabal Ali Industrial First,Al-Aweer,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0323,جميرا الأولى,Jumeira Island First,Jumeirah First,Al-Aweer,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0333,حصيان الاولى,Humaideya 1,Rumaila 1,Hessyan First,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0336,خور فكان,Sīr Banī Yās,Hatta,Khawr Fakkān,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0375,طريق العوير,Ar Ruways,Umm Hurair,Tareeq Al Aweer,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0385,عود ميثاء,OUD AL MUTEENA,Oud Al Muteena,Oud Metha,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0403,محيصنة الأولى,Mowaihat 1,Muhaisanah First,Muhaisna,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0411,محيصنه الثانيه,Mowaihat 2,Muhaisanah Second,Al Thanyah First,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0416,مدينة دبي الملاحية,Dubai,Madinat Dubai Almelaheyah,Bahya,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0429,مصفوت 1,Mowaihat 1,Manama 1,Masfout 1,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0436,مصفوت 2,Mowaihat 2,Liwara 2,Masfout 2,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0437,مصفوت 3,Mowaihat 3,Manama 3,Masfout 3,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0438,مصفوت 4,Manama 4,Madinat Hind 4,Masfout 4,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0449,مقطره,Umm Addamin,Mugatrah,Manama 1,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0453,ميناء جبل علي,Al Hamriya Port,Al Merkadh,Mena Jabal Ali,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0458,نخلة جميرا,Jumeirah,Palm Jumeirah,Mankhool,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0459,نخلة جميرة,Um Ramool,Palm Jumeirah,Mankhool,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0462,نخلي,Nad Shamma,Anakhali,Mankhool,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0470,ند الشبا الثانيه,Wadi Al Safa 2,Nad Al Shiba Second,Al Thanyah Second,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0471,ند الشبا الرابعة,Wadi Al Safa 4,Nad Al Shiba Fourth,Nad Al Shiba,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0472,ند الشبا الرابعه,Wadi Al Safa 4,Nad Al Shiba Fourth,Nad Al Shiba,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0473,ند حصة,Nad Shamma,Nad Al Shiba,Nadd Hessa,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0474,ند حصه,Nad Shamma,Umm Addamin,Nadd Hessa,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0489,ورسان الثالثة,Al Warqa Third,Al Warsan Third,Al Thanyah Third,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+ara-eng,qar0494,يراح,Um Esalay,Sīr Banī Yās,Yaraah,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0010,AL BADA`,بر دبى,البدع,الباهية,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0023,AL DAGHAYA,دلما,الزوراء,الضغايه,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0024,AL FAGAA,الضغايه,برج خليفة,الفقع,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0025,AL FAGA`A,ابو هيل,برج خليفة,الفقع,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0027,AL HAMRIYA,ميناء الحمريه,الحمريه,العامرة,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0029,AL HATHMAH,ابو هيل,لهباب,الحثمة,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0030,AL HEBIAH FIFTH,الثنيه الخامسة,الحبيه الخامسة,سوق المخايطه,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0039,AL KARAMA,المنامة 3,المنامة 16,الكرامه,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0047,AL LAYAN 1,اليلايس 1,الليان1,الليان 2,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0054,AL MERKADH,الراشديه,الرقه,المركاض,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0060,AL MURAQQABAT,مرقب,محيصنه,المرقبات,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0063,AL NAHDA FIRST,جبل علي الأولى,النهده الاولى,النعيمية 1,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0065,AL O'SHOOSH,ابو هيل,العشوش,الوحوش,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0069,AL QOUZ IND.FOURTH,القوز الرابعه,القوز الصناعيه الرابعه,سوق المخايطه,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0071,AL QOUZ IND.THIRD,القوز الثالثه,القوز الصناعيه الثالثه,القوز,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0074,AL QOUZE IND.FOURTH,القوز الرابعه,القوز الصناعيه الرابعه,سوق المخايطه,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0075,AL QOUZE IND.SECOND,مجمع دبي للاستثمار الثاني,القوز الصناعيه الثانيه,ند شما,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0095,AL ROWAIYAH SECOND,العوير الثانية,الروية الثانية,ند الشبا الرابعه,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0104,AL SOUQ AL KABEER,بور سعيد,البرشاء جنوب الاولى,السوق الكبير,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0106,AL THANYAH FIRST,جبل علي الأولى,الثنيه الأولى,الثنيه الثانية,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0111,AL TWAR FIFTH,الثنيه الخامسة,الطوار الخامسة,الطوار,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0112,AL TWAR FIRST,جبل علي الأولى,الطوار الاولى,الطوار,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0113,AL TWAR FOURTH,تلال الامارات الرابعه,الطوار الرابعة,الطوار,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0115,AL TWAR THIRD,جبل علي الثالثة,الطوار الثالثه,الطوار,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0116,AL WAJEHA AL BAHRIAH,المزهر,المزهر الثانيه,الواجهة البحرية,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0117,AL WARQA'A FIFTH,الثنيه الخامسة,الورقاء الخامسة,الشارقة,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0122,AL WARQA`A FIFTH,الثنيه الخامسة,الورقاء الخامسة,الشارقة,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0127,AL WASL,ابو هيل,اللسيلى,الوصل,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0128,AL WOHOOSH,العشوش,ابو هيل,الوحوش,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0138,ALEYAS,اليلايس 1,اليلايس 2,العياص,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0141,Aamra,الحميرا,جميرا,العامرة,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0142,Abu Dhabi,دبي,أبو ظبي,أبو الأبيض,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0144,Abul Abyad,أبو ظبي,ابو هيل,أبو الأبيض,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0152,Al Asbaq,الياسمين,ابو هيل,العسبق,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0156,Al Baagh,ابو هيل,البلوش,الباغ,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0157,Al Bada,بر دبى,البدع,الباهية,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0170,Al Dhagaya,دلما,الضغايه,سيح الدحل,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0171,Al Eyas,جزيرة ياس,اليلايس 1,العياص,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0172,Al Faga'A,برج خليفة,الفجيرة,الفقع,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0185,Al Hathmah,العشوش,دلما,الحثمة,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0189,Al Hebiah Second,لهباب الثانية,الحبيه الثانية,ند الحمر,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0192,Al Hlew 1,اليلايس 1,سيح شعيب 1,الحليو 1,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0193,Al Hlew 2,الجرف 2,سيح شعيب 2,الحليو 2,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0197,Al Karama,دلما,مرغم,الكرامه,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0201,Al Khawaneej,المنامة 3,المنامة 2,الخوانيج,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0203,Al Khawaneej Second,الثنيه الثانية,الخوانيج الثانية,الخوانيج,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0205,Al Kifaf,القفاي,مشيرف,الكفاف,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0213,Al Marmoom,ام رمول,المرموم,معيصم الأول,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0214,Al Merkadh,سوق التمر,ميناء جبل علي,المركاض,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0216,Al Mizhar,الممزر,المزهر,برج نهار,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0220,Al Murqabat,الرفاعه,مرقب,المرقبات,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0223,Al Nahda First,الراشدية 1,النهده الاولى,النعيمية 1,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0224,Al Nahda Second,الراشدية 2,النهده الثانيه,النعيمية 1,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0232,Al Qusais Industrial Fourth,القوز الصناعيه الرابعه,القصيص الصناعيه الرابعه,الفقع,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0235,Al Qusais Old,المرر القديم,القصيص القديمة,القوز,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0246,Al Saffa First,جبل علي الأولى,الصفا الاولى,الصفا,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0247,Al Saffa Second,جبل علي الثانية,الصفا الثانيه,الصفا,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0249,Al Safouh Second,الحبيه الثانية,الصفوح الثانيه,الحبيه السادسة,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0253,Al Suq Al Kabeer,نايف جنوب,القوز الثالثه,السوق الكبير,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0256,Al Thanyah First,جبل علي الأولى,الثنيه الأولى,الثنيه الثانية,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0262,Al Twar Second,العوير الثانية,الطوار الثانيه,الطوار,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0263,Al Twar Third,جبل علي الثالثة,الطوار الثالثه,الطوار,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0274,Al Wasl,ابو هيل,اللسيلى,الوصل,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0276,Al Yas,جزيرة ياس,سير بني ياس,الياسمين,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0287,Al ‘Ayn,ابو هيل,الياسمين,العين,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0291,Al-Cornich,كورنيش ديره,الكورنيش,الصفا الاولى,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0292,Al-Dzahiyyah Al-Jadeedah,الزاهية,المصلى - ديرة,الضاحيه الجديده,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0297,Al-Mustashfa West,الرقه غرب,الشندغه غرب,المستشفى غرب,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0299,Al-Nahdah,الراشديه,النهده,النعيمية 1,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0302,Al-Raulah,الراشديه,الروله,القوز الرابعه,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0305,Al-Safiyyah,القفاي,الصفيه,الحبيه السادسة,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0309,Al-Tawar,الزوراء,سوق التمر,الطوار,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0313,Almeydan,الفهيدى,القياده,الميدان,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0317,Ar Ru’ays,الرويه,الرويس,العياص,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0322,BU KADRA,القياده,الميدان,بوكدرة,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0343,Dubayy,زريبه دوييه,بر دبى,دبي,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0347,El Ain,الياسمين,العين,العوير الأولى,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0354,Fujeira,جميرا,الفجيرة,جزيرة جميرا الأولى,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0365,HESSYAN FIRST,الخيران الأولى,لهباب الاولى,حصيان الاولى,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0372,Hessyan First,الخيران الأولى,الثنيه الأولى,حصيان الاولى,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0379,JABAL ALI FIRST,زعبيل الاولى,جبل علي الأولى,الجافليه,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0381,JABAL ALI INDUSTRIAL SECOND,عجمان الصناعية 2,جبل علي الصناعية الثانية,الجافليه,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0383,JABAL ALI SECOND,زعبيل الثانيه,جبل علي الثانية,الجافليه,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0387,JUMEIRA ISLAND 2,جزيرة 2,جزيرة جميرا الثانية,مدينة هند 2,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0395,Jabal Ali Second,زعبيل الثانيه,جبل علي الثانية,الجافليه,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0398,Jumeira Island 2,جزيرة 2,جزيرة جميرا الثانية,مدينة هند 2,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0414,Khawr Fakkān,الفقع,حفير,خور فكان,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0415,Khor Fakhan,الرقه,حفير,خور فكان,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0416,Khor Fakkan,الكفاف,الفقع,خور فكان,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0417,Khor al Fakhan,الرقه,حفير,خور فكان,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0418,Khor al Fakkan,الفقع,الكفاف,خور فكان,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0419,Khorfakan,البراحه,الكفاف,خور فكان,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0440,ME'AISEM FIRST,الحبيه الاولى,معيصم الأول,مصفوت 1,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0442,MENA JABAL ALI,ام السلي,ام رمول,ميناء جبل علي,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0445,ME`AISEM SECOND,ند الشبا الثانيه,معيصم الثانية,ام سقيم,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0446,MIRDIF,مشيرف,مردف,مصفوت 1,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0455,Madinat Dubai Almelaheyah,المصلى - دبي,مدينة دبي الملاحية,جزر العالم,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0487,Masfout 2,الجرف الصناعية 2,الجرف 2,مصفوت 2,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0488,Masfout 3,الجرف الصناعية 3,المويهات 3,مصفوت 3,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0496,Mena Jabal Ali,زعبيل الثانيه,زعبيل الاولى,ميناء جبل علي,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0498,Mirdif,مشيرف,مردف,مصفوت 1,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0505,Mugatrah,بوكدرة,مقطرة,يراح,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0507,Muhaisanah First,الخيران الأولى,محيصنه الاولى,ام المؤمنين,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0509,Muhaisanah Second,الخيران الثانية,محيصنه الثانيه,ام المؤمنين,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0517,NADD AL SHIBA FIRST,جبل علي الأولى,ند الشبا الاولى,ند الشبا,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0519,NADD AL SHIBA SECOND,جبل علي الثانية,ند الشبا الثانيه,ند الشبا,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0521,NADD HESSA,النهده,ند الشبا,ند حصة,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0522,NADD SHAMMA,ند راشد,ند الشبا,ند شما,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0530,Nad Al Shiba First,جبل علي الأولى,ند الشبا الاولى,ند الشبا,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0532,Nad Al Shiba Second,جبل علي الثانية,ند الشبا الثانيه,ند الشبا,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0533,Nad Al Shiba Third,جبل علي الثالثة,ند الشبا الثالثه,ند الشبا,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0535,Nad Shamma,ند الشبا,ام الشيف,ند شما,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0536,Nadd Hessa,النهده,ند الشبا,ند حصة,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0540,Nakheel 1,النعيمية 1,المنامة 1,النخيل 1,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0543,Nakhlat Jabal ‘Alī,نخلي,ام السلي,نخلة جبل علي,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0549,Nuaimeya 3,الرميلة 3,النعيمية 3,المنامة 3,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0552,Oud Al Muteena,عود ميثا,عود المطينه,ام المؤمنين,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0556,Palm Jabal Ali,ام السلي,نخلة جبل علي,جزر العالم,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0564,RAS AL KHOR IND. SECOND,جبل علي الثانية,راس الخور الصناعيه الثانيه,راس الخور,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0582,Ra’s al Khaymah,برج خليفة,المنامة 2,رأس الخيمة,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0584,Remah,الرقه,ام رمول,رماح,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0589,Ruwais,الرويه,الرويس,رماح,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0590,Ruweis,الرويه,الرويس,رماح,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0600,Saih Aldahal,سيح شعيله,سيح الدحل,الضاحيه الجديده,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0611,Shargah,الخوانيج,الرقه,الشارقة,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0613,Shārijah,سوق اللاريه,المناره,الشارقة,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0628,Tareeq Al Aweer,غدير الطير,طوى الصايغ,طريق العوير,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0630,Tawi Al Muraqqab,مرقب,طوى مرقب,ام المؤمنين,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0642,UMM HURAIR FIRST,ام هرير,ام هرير الاولى,خور فكان,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0690,Yaraah,المناره,الرويه,يراح,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0694,Yās,داس,يراح,جزيرة ياس,1,Taza Research,https://taza.ae/research/,CC BY 4.0
+eng-ara,qen0712,‘Ain,الياسمين,العين,الراس,-1,Taza Research,https://taza.ae/research/,CC BY 4.0
