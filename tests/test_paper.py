@@ -11,6 +11,9 @@ HERE = ROOT / "analysis/paper"
 
 
 class Paper(unittest.TestCase):
+    def test_offline_explorer(self):
+        subprocess.run([sys.executable, str(HERE / "explorer.py"), "--check"], check=True)
+
     def test_published_tables(self):
         subprocess.run([sys.executable, str(HERE / "sensitivity.py"), "--check"], check=True)
 

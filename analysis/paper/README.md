@@ -13,6 +13,14 @@ For Snowflake Arctic Embed L v2.0, a two-name list lost 95 matches and rescued 7
 
 The [two-slot study](../shortlist/) led us to test every cutoff from 2 to 10. With three slots all ten models improved their coverage on this collection. They also improved at cutoffs 4 through 10. Those comparisons reuse the same queries, so they share evidence. A searcher's ability to find the intended district on a live map remains an open question.
 
+## Try the search rules
+
+[Download the interactive chart](https://raw.githubusercontent.com/taza-ae/uae-place-names-bench/main/analysis/paper/taza-place-search.html) and open the saved HTML file in a browser. It works offline. Choose any of the ten models, a list length and a query language. The examples show the original last name and the proposed replacement. The data and chart can be used under the terms below.
+
+**Try BGE-M3 with two suggestions.** The overall count stays at 907, yet the change adds 12 successful queries on balance for Arabic inputs and costs 12 for English inputs. With three suggestions, the same rule gains 30 and 25 respectively. These counts give each recorded spelling one vote. They do not represent the traffic mix of a live map.
+
+Run `python analysis/paper/explorer.py --check` from the repository root to verify the chart against the saved rankings and published totals. Omit `--check` to rebuild it from `explorer.tpl`.
+
 ## Reporting the result
 
 A success means at least one accepted target name appeared in the list. The first column below gives the model-only count. The second uses the spelling rule. The comparison always uses 1,207 queries. The Arabic and English subsets contribute 494 and 713 queries respectively.
