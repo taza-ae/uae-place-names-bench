@@ -1,0 +1,1208 @@
+﻿direction,query_id,query,first,second,alternative,target,gain,loss
+ara-eng,qar0001,أبو الأبيض,Abū al Abyaḑ,Abu Hail,Abu Hail,Abū al Abyaḑ,0,0
+ara-eng,qar0002,أبو ظبي,Abu Dhabi,Dubai,Abū al Abyaḑ,Abu Dhabi,0,0
+ara-eng,qar0003,أبو هيل,Abu Hail,Al Baagh,Abū al Abyaḑ,Abu Hail,0,0
+ara-eng,qar0004,أم الدمن,Almeydan,Umm Addamin,Wadi Al Amardi,Umm Addamin,0,1
+ara-eng,qar0005,أم السلي,Palm Jabal Ali,As Sila‘,Al Lusaily,Um Esalay,0,0
+ara-eng,qar0006,أم الشيف,Um Al Sheif,Mushrif,Mushrif,Um Al Sheif,0,0
+ara-eng,qar0007,أم القيوين,Umm Al Quwain,Al Khawaneej,Al ‘Ayn,Umm Al Quwain,0,0
+ara-eng,qar0008,أم المؤمنين,Umm Addamin,Umm Al Quwain,Al ‘Ayn,Um Almoameneen,0,0
+ara-eng,qar0009,أم رمول,Um Ramool,Al Marmoom,Al Marmoom,Um Ramool,0,0
+ara-eng,qar0010,أم سقيم الأولى,Um Suqaim First,Almarmum First,Al-Aweer,Um Suqaim First,0,0
+ara-eng,qar0011,أم سقيم الثالثة,Um Suqaim Third,Almarmum Third,Al Thanyah Third,Um Suqaim Third,0,0
+ara-eng,qar0012,أم سقيم الثانية,Um Suqaim Second,Lehbab Second,Al Thanyah First,Um Suqaim Second,0,0
+ara-eng,qar0013,أم هرير الأولى,Um Hurair First,Al Hebiah First,Al-Aweer,Um Hurair First,0,0
+ara-eng,qar0014,أم هرير الثانية,Um Hurair Second,Al Hebiah Second,Al Thanyah First,Um Hurair Second,0,0
+ara-eng,qar0015,ابو هيل,Abu Hail,Abū al Abyaḑ,Abū al Abyaḑ,Abu Hail,0,0
+ara-eng,qar0016,الباغ,Al Baagh,Lehbab,Lehbab,Al Baagh,0,0
+ara-eng,qar0017,الباهية,Bahya,Safia,Safia,Bahya,0,0
+ara-eng,qar0018,البحارنه,Al Baharna,Muashrah Al Bahraana,Muashrah Al Bahraana,Al Baharna,0,0
+ara-eng,qar0019,البدع,Al Bada,Lehbab,Lehbab,Al Bada,0,0
+ara-eng,qar0020,البراحة,Al Baraha,Kalbā,Kalbā,Al Baraha,0,0
+ara-eng,qar0021,البراحه,Yaraah,Muashrah Al Bahraana,Al Baraha,Al Baraha,1,0
+ara-eng,qar0022,البرشاء,Al Barsha,Al Barsha First,Al Barsha First,Al Barsha,0,0
+ara-eng,qar0023,البرشاء الأولى,Al Barsha First,Al Barshaa South First,Al Barsha,Al Barsha First,0,0
+ara-eng,qar0024,البرشاء الاولى,Al Barsha First,Al Barshaa South First,Al Barsha,Al Barsha First,0,0
+ara-eng,qar0025,البرشاء الثالثة,Al Barsha Third,Al Barshaa South Third,Al Barsha,Al Barsha Third,0,0
+ara-eng,qar0026,البرشاء الثالثه,Al Barsha Third,Al Barshaa South Third,Al Barsha,Al Barsha Third,0,0
+ara-eng,qar0027,البرشاء الثانية,Al Barsha Second,Al Barshaa South Second,Al Thanyah First,Al Barsha Second,0,0
+ara-eng,qar0028,البرشاء الثانيه,Al Barsha Second,Al Barshaa South Second,Al Thanyah First,Al Barsha Second,0,0
+ara-eng,qar0029,البرشاء جنوب الأولى,Al Barshaa South First,Al Barshaa South Second,Al Barsha,Al Barshaa South First,0,0
+ara-eng,qar0030,البرشاء جنوب الاولى,Al Barshaa South First,Al Barshaa South Second,Al Barsha,Al Barshaa South First,0,0
+ara-eng,qar0031,البرشاء جنوب الثالثة,Al Barshaa South Third,Al Barshaa South Second,Al Barsha,Al Barshaa South Third,0,0
+ara-eng,qar0032,البرشاء جنوب الثانية,Al Barshaa South Second,Al Barshaa South First,Al Thanyah First,Al Barshaa South Second,0,0
+ara-eng,qar0033,البرشاء جنوب الخامسة,Al Barsha South Fifth,Al Barshaa South Second,Al Barsha,Al Barsha South Fifth,0,0
+ara-eng,qar0034,البرشاء جنوب الرابعة,Al Barsha South Fourth,Al Barshaa South Second,Al Barsha,Al Barsha South Fourth,0,0
+ara-eng,qar0035,البستكيه,Al-Bastakiyah,Al Sabkha,Al Barsha,Al-Bastakiyah,0,0
+ara-eng,qar0036,البطين,Al Buteen,Almeydan,Al ‘Ayn,Al Buteen,0,0
+ara-eng,qar0037,البلوش,Al-Baloosh,Al Baagh,Al Baagh,Al-Baloosh,0,0
+ara-eng,qar0038,التلة 2,Tallah 2,Al Layan 2,Rumaila 2,Tallah 2,0,0
+ara-eng,qar0039,الثنيه الأولى,Al Thanyah First,Al Hebiah First,Al-Aweer,Al Thanyah First,0,0
+ara-eng,qar0040,الثنيه الثالثة,Al Thanyah Third,Al Hebiah Third,Al Hebiah Third,Al Thanyah Third,0,0
+ara-eng,qar0041,الثنيه الثانية,Al Thanyah Second,Al Hebiah Second,Al Thanyah Third,Al Thanyah Second,0,0
+ara-eng,qar0042,الثنيه الخامسة,Al Thanyah Fifth,AL TWAR FIFTH,Al Khairan First,Al Thanyah Fifth,0,0
+ara-eng,qar0043,الثنيه الرابعة,Al Thanayah Fourth,Al Hebiah Fourth,Al Ras,Al Thanayah Fourth,0,0
+ara-eng,qar0044,الجافلية,Al Jafliya,Safia,Safia,Al Jafliya,0,0
+ara-eng,qar0045,الجافليه,Al Jafliya,Al Faga'A,Al Faga'A,Al Jafliya,0,0
+ara-eng,qar0046,الجداف,Al Jadaf,Naif,Naif,Al Jadaf,0,0
+ara-eng,qar0047,الجرف 1,Jurf 1,Jurf Industrial 1,Jurf Industrial 1,Jurf 1,0,0
+ara-eng,qar0048,الجرف 2,Jurf 2,Jurf Industrial 2,Jurf Industrial 2,Jurf 2,0,0
+ara-eng,qar0049,الجرف الصناعية 1,Jurf Industrial 1,Jurf Industrial 2,Al Jafliya,Jurf Industrial 1,0,0
+ara-eng,qar0050,الجرف الصناعية 2,Jurf Industrial 2,Jurf Industrial 3,Zahya 2,Jurf Industrial 2,0,0
+ara-eng,qar0051,الجرف الصناعية 3,Jurf Industrial 3,Jurf Industrial 2,Manama 3,Jurf Industrial 3,0,0
+ara-eng,qar0052,الحبية الثالثة,Al Rowaiyah Third,Al Hebiah Third,Al Thanyah Third,Al Hebiah Third,0,1
+ara-eng,qar0053,الحبيه الأولى,Al Hebiah First,Al Safouh First,Al-Aweer,Al Hebiah First,0,0
+ara-eng,qar0054,الحبيه الاولى,Al Hebiah First,Al Safouh First,Al-Aweer,Al Hebiah First,0,0
+ara-eng,qar0055,الحبيه الثالثة,Al Hebiah Third,Al Rowaiyah Third,Al Thanyah Third,Al Hebiah Third,0,0
+ara-eng,qar0056,الحبيه الثانية,Al Safouh Second,Al Hebiah Second,Al Thanyah First,Al Hebiah Second,0,1
+ara-eng,qar0057,الحبيه الخامسة,Al Hebiah Fifth,Muhaisanah Fifth,Al Khairan First,Al Hebiah Fifth,0,0
+ara-eng,qar0058,الحبيه الرابعة,Al Hebiah Fourth,Al Thanayah Fourth,Al Ras,Al Hebiah Fourth,0,0
+ara-eng,qar0059,الحبيه السادسة,Al Hebiah Sixth,Masfout 6,Saih Aldahal,Al Hebiah Sixth,0,0
+ara-eng,qar0060,الحثمة,Al Hathmah,Al Sabkha,Al Sabkha,Al Hathmah,0,0
+ara-eng,qar0061,الحضيبة,Al Hudaiba,Al Fahidi,Al Fahidi,Al Hudaiba,0,0
+ara-eng,qar0062,الحضيبه,Al Hudaiba,Lehbab,Al Hamriya,Al Hudaiba,0,0
+ara-eng,qar0063,الحليو 1,Humaideya 1,Saih Shuaib 1,Al Hlew 1,Al Hlew 1,1,0
+ara-eng,qar0064,الحليو 2,Humaideya 2,Tallah 2,Al Hlew 2,Al Hlew 2,1,0
+ara-eng,qar0065,الحمرية,Al Hamriya,Al Hamriya Port,Al Meryal,Al Hamriya,0,0
+ara-eng,qar0066,الحمريه,Al Hamriya,Al Hamriya Port,Al Hamriya Port,Al Hamriya,0,0
+ara-eng,qar0067,الحميدية 1,Humaideya 1,Rashideya 1,Rashideya 1,Humaideya 1,0,0
+ara-eng,qar0068,الحميدية 2,Humaideya 2,Rashideya 2,Zahya 2,Humaideya 2,0,0
+ara-eng,qar0069,الحميرا,Le Hemaira,Al Hamriya,Al Manara,Le Hemaira,0,0
+ara-eng,qar0070,الخبيصى,Al Khabeesi,Al Khawaneej,Marsa Dubai,Al Khabeesi,0,0
+ara-eng,qar0071,الخبيصي,Al Khabeesi,Al Khawaneej,Al Khairan First,Al Khabeesi,0,0
+ara-eng,qar0072,الخليج التجارى,Sharjah,Tareeq Abu Dhabi,Al Manara,Business Bay,0,0
+ara-eng,qar0073,الخليج التجاري,Business Bay,Al Qusais Industrial Fourth,Ras Al Khor Industrial Third,Business Bay,0,0
+ara-eng,qar0074,الخوانيج,Al Layan1,Al Sanaiyya,Al Khawaneej,Al Khawaneej,1,0
+ara-eng,qar0075,الخوانيج الأولى,Al Thanyah First,Hessyan First,Al-Aweer,Al Khawaneej First,0,0
+ara-eng,qar0076,الخوانيج الثانية,Al Thanyah Second,Muhaisanah Second,Al Thanyah First,Al Khawaneej Second,0,0
+ara-eng,qar0077,الخيران,Al Khairan First,Al Kheeran,Al Kheeran,Al Kheeran,0,0
+ara-eng,qar0078,الخيران الأولى,Al Khairan First,Muhaisanah First,Muhaisanah First,Al Khairan First,0,0
+ara-eng,qar0079,الخيران الثانية,Al Khairan Second,Muhaisanah Second,Al Thanyah First,Al Khairan Second,0,0
+ara-eng,qar0080,الراس,Al Ras,Ras Al Khaimah,Ras Al Khaimah,Al Ras,0,0
+ara-eng,qar0081,الراشدية,Al Rashidiya,Rashideya 1,Al Ras,Al Rashidiya,0,0
+ara-eng,qar0082,الراشدية 1,Rashideya 1,Rashideya 3,Al Ras,Rashideya 1,0,0
+ara-eng,qar0083,الراشدية 2,Rashideya 2,Rashideya 3,Rashideya 3,Rashideya 2,0,0
+ara-eng,qar0084,الراشدية 3,Rashideya 3,Rashideya 1,Rashideya 1,Rashideya 3,0,0
+ara-eng,qar0085,الراشديه,Al Rashidiya,Rashideya 1,Al Ras,Al Rashidiya,0,0
+ara-eng,qar0086,الرفاعة,Al Raffa,Al Rashidiya,Al Safaa,Al Raffa,0,0
+ara-eng,qar0087,الرفاعه,Yaraah,Al Raffa,Al Safaa,Al Raffa,0,1
+ara-eng,qar0088,الرقايب 1,Ragayeb 1,Saih Shuaib 1,Saih Shuaib 1,Ragayeb 1,0,0
+ara-eng,qar0089,الرقايب 2,Ragayeb 2,Saih Shuaib 2,Saih Shuaib 2,Ragayeb 2,0,0
+ara-eng,qar0090,الرقة,Ras Al Khaimah,Yaraah,Al Warqa First,Al Rega,0,0
+ara-eng,qar0091,الرقه,Al-Riqqa West,Al-Riqqa East,Al Ras,Al Rega,0,0
+ara-eng,qar0092,الرقه شرق,Al-Riqqa West,Al-Riqqa East,Al Ras,Al-Riqqa East,0,1
+ara-eng,qar0093,الرقه غرب,Al-Riqqa West,Al-Riqqa East,Al Ras,Al-Riqqa West,0,0
+ara-eng,qar0094,الرميلة 1,Rumaila 1,Rumaila 2,Rumaila 2,Rumaila 1,0,0
+ara-eng,qar0095,الرميلة 2,Rumaila 2,Rumaila 3,Rumaila 3,Rumaila 2,0,0
+ara-eng,qar0096,الرميلة 3,Rumaila 3,Rashideya 3,Rashideya 3,Rumaila 3,0,0
+ara-eng,qar0097,الروضة 1,Rashideya 1,Rawdha 1,Al Bada,Rawdha 1,0,1
+ara-eng,qar0098,الروضة 2,Rashideya 2,Rawdha 2,Manama 2,Rawdha 2,0,1
+ara-eng,qar0099,الروضة 3,Al Rowaiyah Third,Rashideya 3,Manama 3,Rawdha 3,0,0
+ara-eng,qar0100,الروله,Al-Raulah,Um Ramool,Al Ras,Al-Raulah,0,0
+ara-eng,qar0101,الروية الأولى,Al Rowaiyah First,Al Hebiah First,Al-Aweer,Al Rowaiyah First,0,0
+ara-eng,qar0102,الروية الثانية,Al Rowaiyah Second,Rashideya 2,Al Thanyah First,Al Rowaiyah Second,0,0
+ara-eng,qar0103,الرويس,Ras Al Khor Industrial First,Ras Al Khor,Ar Ruways,Ar Ruways,1,0
+ara-eng,qar0104,الرويه,Yaraah,Al Rowaiyah First,Al Ras,Al Ruwayyah,0,0
+ara-eng,qar0105,الرويه الأولى,Al Rowaiyah First,Al Hebiah First,Al-Aweer,Al Rowaiyah First,0,0
+ara-eng,qar0106,الرويه الثالثة,Al Rowaiyah Third,Al Hebiah Third,Al Thanyah Third,Al Rowaiyah Third,0,0
+ara-eng,qar0107,الرويه الثالثه,Al Rowaiyah Third,Al Hebiah Third,Al Thanyah Third,Al Rowaiyah Third,0,0
+ara-eng,qar0108,الرويه الثانية,Al Rowaiyah Second,Ras Al Khor Industrial Second,Al Thanyah First,Al Rowaiyah Second,0,0
+ara-eng,qar0109,الزاهية,Zahya,Aalia,Aalia,Zahya,0,0
+ara-eng,qar0110,الزاهية 2,Zahya 2,Rashideya 2,Rashideya 2,Zahya 2,0,0
+ara-eng,qar0111,الزرعونيه,Al-Zarouniyyah,Zorah,Al Zaroob,Al-Zarouniyyah,0,0
+ara-eng,qar0112,الزروب,Al Zaroob,Mushrif,Mushrif,Al Zaroob,0,0
+ara-eng,qar0113,الزورا,Zorah,Aamra,Al Zaroob,Zorah,0,0
+ara-eng,qar0114,الزوراء,Zorah,Fujairah,Al Zaroob,Zorah,0,0
+ara-eng,qar0115,السبخة,Al Sabkha,Safia,Safia,Al Sabkha,0,0
+ara-eng,qar0116,السبخه,Al Sabkha,Safia,Safia,Al Sabkha,0,0
+ara-eng,qar0117,السطوة,Al Satwa,Safia,Safia,Al Satwa,0,0
+ara-eng,qar0118,السطوه,Al Safouh First,Al Safouh Second,Al Safaa,Al Satwa,0,0
+ara-eng,qar0119,السلع,Al Satwa,Kalbā,As Sila‘,As Sila‘,1,0
+ara-eng,qar0120,السوق الكبير,Al-Souq Al-Muqayatah,Al Merkadh,Al Suq Al Kabeer,Al Suq Al Kabeer,1,0
+ara-eng,qar0121,السوق الكبير - ديرة,Al-Souq Al Kabeer (Deira),Al-Musalla (Deira),Al-Musalla (Deira),Al-Souq Al Kabeer (Deira),0,0
+ara-eng,qar0122,الشارقة,Sharjah,Fujairah,Al Warqa First,Sharjah,0,0
+ara-eng,qar0123,الشمال,Naif North,Sikkat Al Khail North,Al Hathmah,Al-Shumaal,0,0
+ara-eng,qar0124,الشندغة,Shandagha,Shandagha West,Shandagha West,Shandagha,0,0
+ara-eng,qar0125,الشندغه,Shandagha,Shandagha West,Al-Shumaal,Shandagha,0,0
+ara-eng,qar0126,الشندغه شرق,Shandagha West,Shandagha,Al-Shumaal,Shandagha East,0,0
+ara-eng,qar0127,الشندغه غرب,Shandagha West,Shandagha,Ghadeer Al tair,Shandagha West,0,0
+ara-eng,qar0128,الصفا,Kalbā,Al Raffa,Al Saffa First,Al Safaa,0,0
+ara-eng,qar0129,الصفا الأولى,Al Saffa First,Al Nahda First,Al-Aweer,Al Saffa First,0,0
+ara-eng,qar0130,الصفا الاولى,Al Saffa First,Al Twar First,Al-Aweer,Al Saffa First,0,0
+ara-eng,qar0131,الصفا الثانية,Al Saffa Second,Al Nahda Second,Al Thanyah First,Al Saffa Second,0,0
+ara-eng,qar0132,الصفا الثانيه,Al Nahda Second,Al Khawaneej Second,Al Thanyah First,Al Saffa Second,0,0
+ara-eng,qar0133,الصفوح الأولى,Al Safouh First,Lehbab First,Al-Aweer,Al Safouh First,0,0
+ara-eng,qar0134,الصفوح الاولى,Al Safouh First,Lehbab First,Al-Aweer,Al Safouh First,0,0
+ara-eng,qar0135,الصفوح الثانية,Al Safouh Second,Lehbab Second,Al Thanyah First,Al Safouh Second,0,0
+ara-eng,qar0136,الصفوح الثانيه,Al Safouh Second,Lehbab Second,Al Thanyah First,Al Safouh Second,0,0
+ara-eng,qar0137,الصفيا,Safia,Bahya,Al Sanaiyya,Safia,0,0
+ara-eng,qar0138,الصفيه,Safia,Al-Safiyyah,Al Safaa,Al-Safiyyah,0,1
+ara-eng,qar0139,الصناعيه,Al Qusais Industrial Fourth,Al Qusais Industrial Second,Muhaisna,Al Sanaiyya,0,0
+ara-eng,qar0140,الضاحيه الجديده,Al Satwa,Nuaimeya 2,Al-Dzahiyyah Al-Jadeedah,Al-Dzahiyyah Al-Jadeedah,1,0
+ara-eng,qar0141,الضغاية,Al Dhagaya,Shandagha,Shandagha,Al Dhagaya,0,0
+ara-eng,qar0142,الضغايه,Al Dhagaya,Shandagha,Shandagha,Al Dhagaya,0,0
+ara-eng,qar0143,الطوار,Al-Tawar,Al Twar First,Al Twar First,Al-Tawar,0,0
+ara-eng,qar0144,الطوار الأولى,Al Twar First,Trade Center First,Trade Center First,Al Twar First,0,0
+ara-eng,qar0145,الطوار الاولى,Al Twar First,Al Aweer First,Al Aweer First,Al Twar First,0,0
+ara-eng,qar0146,الطوار الثالثة,Al Twar Third,Ras Al Khor Industrial Third,Al Twar First,Al Twar Third,0,0
+ara-eng,qar0147,الطوار الثالثه,Al Twar Third,Ras Al Khor Industrial Third,Al Twar First,Al Twar Third,0,0
+ara-eng,qar0148,الطوار الثانية,Al Twar Second,Trade Center Second,Al Thanyah First,Al Twar Second,0,0
+ara-eng,qar0149,الطوار الثانيه,Al Twar Second,Trade Center Second,Al Twar First,Al Twar Second,0,0
+ara-eng,qar0150,الطوار الخامسة,AL TWAR FIFTH,Al Thanyah Fifth,Al Twar First,AL TWAR FIFTH,0,0
+ara-eng,qar0151,الطوار الرابعة,Al Twar Fourth,Warsan Fourth,Al Twar First,Al Twar Fourth,0,0
+ara-eng,qar0152,الطي,Tawi Alfuqa,Ghadeer Al tair,Festival City First,Al Ttay,0,0
+ara-eng,qar0153,العالية,Aalia,Zahya,Zahya,Aalia,0,0
+ara-eng,qar0154,العامرة,Aamra,Zorah,Zorah,Aamra,0,0
+ara-eng,qar0155,العذبة,Oud Metha,Al Waheda,AL Athbah,AL Athbah,1,0
+ara-eng,qar0156,العسبق,Al Aweer First,Al Safouh First,Al Asbaq,Al Asbaq,1,0
+ara-eng,qar0157,العشوش,Al Wohoosh,Al Oshoosh,Al Asbaq,Al Oshoosh,0,1
+ara-eng,qar0158,العوير,Al-Aweer,Umm Hurair,Umm Hurair,Al-Aweer,0,0
+ara-eng,qar0159,العوير الأولى,Al Aweer First,Al Twar First,Al-Aweer,Al Aweer First,0,0
+ara-eng,qar0160,العوير الثانية,Al Aweer Second,Al Twar Second,Al Thanyah First,Al Aweer Second,0,0
+ara-eng,qar0161,العياص,Yaraah,Abū al Abyaḑ,Al ‘Ayn,Al Eyas,0,0
+ara-eng,qar0162,العين,Al ‘Ayn,Yaraah,Yaraah,Al ‘Ayn,0,0
+ara-eng,qar0163,الفجيرة,Fujairah,Safia,Al Manara,Fujairah,0,0
+ara-eng,qar0164,الفقع,Khawr Fakkān,Al Faga'A,Al Warqa First,Al Faga'A,0,1
+ara-eng,qar0165,الفهيدى,Al Fahidi,Al Waheda,Almeydan,Al Fahidi,0,0
+ara-eng,qar0166,القرهود,Al Garhoud,Zirkūh,AL QUSAIS,Al Garhoud,0,0
+ara-eng,qar0167,القصيص,Al Khabeesi,Mushairif,Ar Ruways,AL QUSAIS,0,0
+ara-eng,qar0168,القصيص الصناعية الأولى,Al Qusais Industrial First,Ras Al Khor Industrial First,Al-Aweer,Al Qusais Industrial First,0,0
+ara-eng,qar0169,القصيص الصناعية الثالثة,Al Qusais Industrial Third,Ras Al Khor Industrial Third,Al Thanayah Fourth,Al Qusais Industrial Third,0,0
+ara-eng,qar0170,القصيص الصناعية الثانية,Al Qusais Industrial Second,Ras Al Khor Industrial Second,Al Thanyah First,Al Qusais Industrial Second,0,0
+ara-eng,qar0171,القصيص الصناعية الخامسة,Al Qusais Industrial Fifth,AL TWAR FIFTH,Ras Al Khaimah,Al Qusais Industrial Fifth,0,0
+ara-eng,qar0172,القصيص الصناعية الرابعة,Al Qusais Industrial Fourth,Al Goze Industrial Fourth,Al Ras,Al Qusais Industrial Fourth,0,0
+ara-eng,qar0173,القصيص الصناعيه الاولى,Al Qusais Industrial First,Ras Al Khor Industrial First,Al-Aweer,Al Qusais Industrial First,0,0
+ara-eng,qar0174,القصيص الصناعيه الثالثه,Ras Al Khor Industrial Third,Al Qusais Industrial Third,Al Thanyah Third,Al Qusais Industrial Third,0,1
+ara-eng,qar0175,القصيص الصناعيه الثانيه,Al Qusais Industrial Second,Ras Al Khor Industrial Second,Al Thanyah First,Al Qusais Industrial Second,0,0
+ara-eng,qar0176,القصيص الصناعيه الخامسه,Al Qusais Industrial Fifth,AL TWAR FIFTH,Ras Al Khaimah,Al Qusais Industrial Fifth,0,0
+ara-eng,qar0177,القصيص الصناعيه الرابعه,Al Qusais Industrial Fourth,Al Goze Industrial Fourth,Al Ras,Al Qusais Industrial Fourth,0,0
+ara-eng,qar0178,القصيص القديمة,Al Qusais Old,Al Khabeesi,AL QUSAIS,Al Qusais Old,0,0
+ara-eng,qar0179,القفاي,Al Qaffāy,Safia,Safia,Al Qaffāy,0,0
+ara-eng,qar0180,القوز,Al Qoaz,Al Suq Al Kabeer,AL QUSAIS,Al Qoaz,0,0
+ara-eng,qar0181,القوز الأولى,Al Khawaneej First,Al Qusais Industrial First,Al-Aweer,Al Goze First,0,0
+ara-eng,qar0182,القوز الاولى,Al Khawaneej First,Al Qusais Industrial First,Al-Aweer,Al Goze First,0,0
+ara-eng,qar0183,القوز الثالثة,Al Qusais Industrial Third,Al Twar Third,Al Thanyah Third,Al Goze Third,0,0
+ara-eng,qar0184,القوز الثالثه,Al Qusais Industrial Third,Al Thanyah Third,Al Thanyah Third,Al Goze Third,0,0
+ara-eng,qar0185,القوز الرابعة,Al Twar Fourth,Al Thanayah Fourth,Al Ras,Al Goze Fourth,0,0
+ara-eng,qar0186,القوز الرابعه,Al Thanayah Fourth,Al Twar Fourth,Al Ras,Al Goze Fourth,0,0
+ara-eng,qar0187,القوز الصناعية الأولى,Al Qusais Industrial First,Ras Al Khor Industrial First,Al-Aweer,Al Goze Industrial First,0,0
+ara-eng,qar0188,القوز الصناعية الثالثة,Al Qusais Industrial Third,Ras Al Khor Industrial Third,Al Thanayah Fourth,Al Goze Industrial Third,0,0
+ara-eng,qar0189,القوز الصناعية الثانية,Al Qusais Industrial Second,Ras Al Khor Industrial Second,Al Thanyah First,Al Goze Industrial Second,0,0
+ara-eng,qar0190,القوز الصناعية الرابعة,Al Qusais Industrial Fourth,Al Goze Industrial Fourth,Al Ras,Al Goze Industrial Fourth,0,1
+ara-eng,qar0191,القوز الصناعيه الاولى,Al Qusais Industrial First,Ras Al Khor Industrial First,Al-Aweer,Al Goze Industrial First,0,0
+ara-eng,qar0192,القوز الصناعيه الثالثه,Al Qusais Industrial Third,Ras Al Khor Industrial Third,Al Thanyah Third,Al Goze Industrial Third,0,0
+ara-eng,qar0193,القوز الصناعيه الثانيه,Al Qusais Industrial Second,Ras Al Khor Industrial Second,Al Thanyah First,Al Goze Industrial Second,0,0
+ara-eng,qar0194,القوز الصناعيه الرابعه,Al Qusais Industrial Fourth,Al Goze Industrial Fourth,Al Ras,Al Goze Industrial Fourth,0,1
+ara-eng,qar0195,القياده,Mohammed Bin Zayed 1,Almeydan,Al Merkadh,Al-Qiyadah,0,0
+ara-eng,qar0196,الكرامة,Al Karama,Dalmā,Dalmā,Al Karama,0,0
+ara-eng,qar0197,الكرامه,Al Karama,Yaraah,Yaraah,Al Karama,0,0
+ara-eng,qar0198,الكفاف,Khawr Fakkān,Al Qaffāy,Al Kifaf,Al Kifaf,1,0
+ara-eng,qar0199,الكورنيش,Cornich Deira,Al-Cornich,Al-Baloosh,Al-Cornich,0,1
+ara-eng,qar0200,اللسيلى,Al Lusaily,Aalia,Al Layan 2,Al Lusaily,0,0
+ara-eng,qar0201,الليان 1,Al Layan1,Al Layan 2,Al Layan 2,Al Layan1,0,0
+ara-eng,qar0202,الليان 2,Al Layan 2,Al Layan1,Al Layan1,Al Layan 2,0,0
+ara-eng,qar0203,الليان1,Al Layan1,Al Layan 2,Al Layan 2,Al Layan1,0,0
+ara-eng,qar0204,الليسيلي,Al Lusaily,Um Esalay,Um Esalay,Al Lusaily,0,0
+ara-eng,qar0205,المرر,Al Mararr,Al-Murar Jadeed,Al-Murar Jadeed,Al Mararr,0,0
+ara-eng,qar0206,المرر الجديد,Al Mararr,Al-Murar Jadeed,Al-Murar Jadeed,Al-Murar Jadeed,0,0
+ara-eng,qar0207,المرر القديم,Al Mararr,Al Qusais Old,Al Qusais Old,Al-Murar Qadeem,0,0
+ara-eng,qar0208,المرقبات,Al Murqabat,Mugatrah,Mugatrah,Al Murqabat,0,0
+ara-eng,qar0209,المركاض,Al Merkadh,Mugatrah,Mugatrah,Al Merkadh,0,0
+ara-eng,qar0210,المركز التجارى الاولى,Trade Center First,Trade Center Second,Al Manara,Trade Center First,0,0
+ara-eng,qar0211,المركز التجارى الثانيه,Trade Center Second,Trade Center First,Al Thanyah First,Trade Center Second,0,0
+ara-eng,qar0212,المركز التجاري الأولى,Trade Center First,Trade Center Second,Al-Aweer,Trade Center First,0,0
+ara-eng,qar0213,المركز التجاري الثانية,Trade Center Second,Trade Center First,Al Thanyah First,Trade Center Second,0,0
+ara-eng,qar0214,المرموم,Al Marmoom,Um Ramool,Al Maha,Al Marmoom,0,0
+ara-eng,qar0215,المرموم الاولى,Almarmum First,Lehbab First,Al-Aweer,Almarmum First,0,0
+ara-eng,qar0216,المرموم الثالثة,Almarmum Third,Al Twar Third,Al Thanyah Third,Almarmum Third,0,0
+ara-eng,qar0217,المريال,Al Meryal,Al-Shumaal,Al-Shumaal,Al Meryal,0,0
+ara-eng,qar0218,المزهر,Al Mamzer,Al Mizhar,Al Maha,Al Mizhar,0,1
+ara-eng,qar0219,المزهر الأولى,Al Mizhar First,Al Aweer First,Al-Aweer,Al Mizhar First,0,0
+ara-eng,qar0220,المزهر الاولى,Al Mizhar First,Al Aweer First,Al-Aweer,Al Mizhar First,0,0
+ara-eng,qar0221,المزهر الثالثة,Al Mizhar Third,Al Twar Third,Al Thanyah Third,Al Mizhar Third,0,0
+ara-eng,qar0222,المزهر الثانية,Al Mizhar Second,Al Twar Second,Al Thanyah First,Al Mizhar Second,0,0
+ara-eng,qar0223,المزهر الثانيه,Al Mizhar Second,Al Twar Second,Al Thanyah First,Al Mizhar Second,0,0
+ara-eng,qar0224,المزهر الرابعة,AL MIZHAR FOURTH,Al Twar Fourth,Al Ras,AL MIZHAR FOURTH,0,0
+ara-eng,qar0225,المستشفى غرب,Shandagha West,Al-Mustashfa West,Al-Mustashfa West,Al-Mustashfa West,0,0
+ara-eng,qar0226,المصلى - دبي,Al Musalla (Dubai),Madinat Dubai Almelaheyah,Madinat Dubai Almelaheyah,Al Musalla (Dubai),0,0
+ara-eng,qar0227,المصلى - ديرة,Al-Musalla (Deira),Al-Souq Al Kabeer (Deira),Al-Souq Al Kabeer (Deira),Al-Musalla (Deira),0,0
+ara-eng,qar0228,المطينة,Safia,Aalia,Al Muteena,Al Muteena,1,0
+ara-eng,qar0229,المطينه,Al Buteen,Madinat Al Mataar,Al Maha,Al Muteena,0,0
+ara-eng,qar0230,الممزر,Al Mamzer,Al Mizhar,Al Maha,Al Mamzer,0,0
+ara-eng,qar0231,المنارة,Al Manara,Muashrah Al Bahraana,Muashrah Al Bahraana,Al Manara,0,0
+ara-eng,qar0232,المناره,Al Manara,Madinat Al Mataar,Madinat Al Mataar,Al Manara,0,0
+ara-eng,qar0233,المنامة 1,Manama 1,Manama 2,Manama 2,Manama 1,0,0
+ara-eng,qar0234,المنامة 10,Manama 10,Manama 11,Manama 11,Manama 10,0,0
+ara-eng,qar0235,المنامة 11,Manama 11,Manama 10,Manama 10,Manama 11,0,0
+ara-eng,qar0236,المنامة 12,Manama 12,Manama 11,Manama 11,Manama 12,0,0
+ara-eng,qar0237,المنامة 13,Manama 13,Manama 14,Manama 14,Manama 13,0,0
+ara-eng,qar0238,المنامة 14,Manama 14,Manama 4,Manama 4,Manama 14,0,0
+ara-eng,qar0239,المنامة 15,Manama 15,Manama 14,Manama 14,Manama 15,0,0
+ara-eng,qar0240,المنامة 16,Manama 16,Manama 15,Manama 15,Manama 16,0,0
+ara-eng,qar0241,المنامة 2,Manama 2,Manama 1,Manama 1,Manama 2,0,0
+ara-eng,qar0242,المنامة 3,Manama 3,Manama 13,Manama 13,Manama 3,0,0
+ara-eng,qar0243,المنامة 4,Manama 4,Manama 14,Manama 14,Manama 4,0,0
+ara-eng,qar0244,المنامة 5,Manama 5,Manama 15,Manama 15,Manama 5,0,0
+ara-eng,qar0245,المنامة 6,Manama 6,Manama 16,Manama 16,Manama 6,0,0
+ara-eng,qar0246,المنامة 7,Manama 7,Manama 6,Manama 6,Manama 7,0,0
+ara-eng,qar0247,المنامة 8,Manama 8,Manama 9,Manama 9,Manama 8,0,0
+ara-eng,qar0248,المنامة 9,Manama 9,Manama 10,Manama 10,Manama 9,0,0
+ara-eng,qar0249,المها,Al Maha,Oud Metha,Oud Metha,Al Maha,0,0
+ara-eng,qar0250,المويهات 1,Humaideya 1,Muhaisanah First,Mowaihat 1,Mowaihat 1,1,0
+ara-eng,qar0251,المويهات 2,Humaideya 2,Mowaihat 2,Mowaihat 2,Mowaihat 2,0,0
+ara-eng,qar0252,المويهات 3,Muhaisanah Third,Mowaihat 3,Mowaihat 3,Mowaihat 3,0,0
+ara-eng,qar0253,الميدان,Madinat Al Mataar,Madinat Dubai Almelaheyah,Almeydan,Almeydan,1,0
+ara-eng,qar0254,النبغا,Al-Nabgha,Nazwah,Nazwah,Al-Nabgha,0,0
+ara-eng,qar0255,النخل,Nazwah,Al-Nakhal,Mankhool,Al-Nakhal,0,1
+ara-eng,qar0256,النخيل 1,Al Layan1,Nakheel 1,Mankhool,Nakheel 1,0,1
+ara-eng,qar0257,النخيل 2,Nakheel 2,Tallah 2,Mankhool,Nakheel 2,0,0
+ara-eng,qar0258,النعيمية 1,Rashideya 1,Humaideya 1,Al-Nakhal,Nuaimeya 1,0,0
+ara-eng,qar0259,النعيمية 2,Zahya 2,Rashideya 2,Al-Nakhal,Nuaimeya 2,0,0
+ara-eng,qar0260,النعيمية 3,Rashideya 3,Manama 3,Manama 3,Nuaimeya 3,0,0
+ara-eng,qar0261,النهدة الأولى,Al Nahda First,Nad Al Shiba First,Nad Al Shiba First,Al Nahda First,0,0
+ara-eng,qar0262,النهدة الثانية,Al Nahda Second,Nad Al Shiba Second,Al Thanyah First,Al Nahda Second,0,0
+ara-eng,qar0263,النهده,Al-Nahdah,Al Nahda First,Al Merkadh,Al-Nahdah,0,0
+ara-eng,qar0264,النهده الاولى,Al Nahda First,Nad Al Shiba First,Al-Aweer,Al Nahda First,0,0
+ara-eng,qar0265,النهده الثانيه,Al Nahda Second,Nad Al Shiba Second,Al Thanyah First,Al Nahda Second,0,0
+ara-eng,qar0266,الواجهة البحرية,Jumeirah,Business Bay,Al Wajehah Al Bhariyah,Al Wajehah Al Bhariyah,1,0
+ara-eng,qar0267,الوحوش,Al Wohoosh,Al Oshoosh,Al Oshoosh,Al Wohoosh,0,0
+ara-eng,qar0268,الوحيدة,Rashideya 1,Rumaila 1,Al Waheda,Al Waheda,1,0
+ara-eng,qar0269,الوحيده,Rashideya 1,Yaraah,Al Merkadh,Al Waheda,0,0
+ara-eng,qar0270,الورقاء الأولى,Al Khairan First,Um Suqaim First,Al Warqa First,Al Warqa First,1,0
+ara-eng,qar0271,الورقاء الاولى,Al Khairan First,Um Suqaim First,Al Warqa First,Al Warqa First,1,0
+ara-eng,qar0272,الورقاء الثالثة,Almarmum Third,Al Thanyah Third,Al Thanyah Third,Al Warqa Third,0,0
+ara-eng,qar0273,الورقاء الثالثه,Almarmum Third,Um Suqaim Third,Al Warqa Third,Al Warqa Third,1,0
+ara-eng,qar0274,الورقاء الثانية,Al Khairan Second,Al Rowaiyah Second,Al Thanyah First,Al Warqa Second,0,0
+ara-eng,qar0275,الورقاء الثانيه,Al Khairan Second,Al Rowaiyah Second,Al Thanyah First,Al Warqa Second,0,0
+ara-eng,qar0276,الورقاء الخامسة,AL TWAR FIFTH,Muhaisanah Fifth,Al Warqa First,Al Warqa Fifth,0,0
+ara-eng,qar0277,الورقاء الرابعة,Al Thanayah Fourth,Muhaisanah Fourth,Al Warqa First,Al Warqa Fourth,0,0
+ara-eng,qar0278,الورقاء الرابعه,Al Thanayah Fourth,Muhaisanah Fourth,Al Warqa First,Al Warqa Fourth,0,0
+ara-eng,qar0279,الوصل,Abu Hail,Al-Aweer,Al Wasl,Al Wasl,1,0
+ara-eng,qar0280,الياسمين,Yasmeen,Saih Alsalam,Saih Alsalam,Yasmeen,0,0
+ara-eng,qar0281,اليفره 1,Al Yufrah 1,Al Yufrah 2,Al Yufrah 2,Al Yufrah 1,0,0
+ara-eng,qar0282,اليفره 2,Al Yufrah 2,Al Hlew 2,Al Hlew 2,Al Yufrah 2,0,0
+ara-eng,qar0283,اليفره 3,Al Yufrah 3,Al Twar Third,Al Twar Third,Al Yufrah 3,0,0
+ara-eng,qar0284,اليفره 4,Al Yufrah 4,Al Twar Fourth,Al Twar Fourth,Al Yufrah 4,0,0
+ara-eng,qar0285,اليلايس 1,Al Yelayiss 1,Al Yelayiss 2,Al Yelayiss 2,Al Yelayiss 1,0,0
+ara-eng,qar0286,اليلايس 2,Al Yelayiss 2,Al Layan 2,Al Layan 2,Al Yelayiss 2,0,0
+ara-eng,qar0287,اليلايس 3,Al Yelayiss 3,Al Yelayiss 2,Al Yelayiss 2,Al Yelayiss 3,0,0
+ara-eng,qar0288,اليلايس 4,Al Yelayiss 4,Al Yelayiss 3,Al Yelayiss 3,Al Yelayiss 4,0,0
+ara-eng,qar0289,اليلايس 5,Al Yelayiss 5,Al Yelayiss 3,Al Yelayiss 3,Al Yelayiss 5,0,0
+ara-eng,qar0290,ام السلي,Palm Jabal Ali,As Sila‘,Al Lusaily,Um Esalay,0,0
+ara-eng,qar0291,ام الشيف,Um Al Sheif,Mushrif,Mushrif,Um Al Sheif,0,0
+ara-eng,qar0292,ام المؤمنين,Umm Addamin,Umm Al Quwain,Al ‘Ayn,Um Almoameneen,0,0
+ara-eng,qar0293,ام رمول,Um Ramool,Al Marmoom,Al Marmoom,Um Ramool,0,0
+ara-eng,qar0294,ام سقيم,Um Suqaim,Saih Alsalam,Um Suqaim Second,Um Suqaim,0,0
+ara-eng,qar0295,ام سقيم الاولى,Um Suqaim First,Almarmum First,Al-Aweer,Um Suqaim First,0,0
+ara-eng,qar0296,ام سقيم الثالثه,Um Suqaim Third,Almarmum Third,Al Thanyah Third,Um Suqaim Third,0,0
+ara-eng,qar0297,ام سقيم الثانيه,Um Suqaim Second,Lehbab Second,Al Thanyah First,Um Suqaim Second,0,0
+ara-eng,qar0298,ام هرير,Umm Hurair,Le Hemaira,Margham,Umm Hurair,0,0
+ara-eng,qar0299,ام هرير الاولى,Um Hurair First,Al Mizhar First,Al-Aweer,Um Hurair First,0,0
+ara-eng,qar0300,ام هرير الثانيه,Um Hurair Second,Al Mizhar Second,Al Thanyah First,Um Hurair Second,0,0
+ara-eng,qar0301,بر دبى,Bur Dubai,Dubai,Dubai,Bur Dubai,0,0
+ara-eng,qar0302,برج خليفة,Burj Khalifa,Burj Nahar,Burj Nahar,Burj Khalifa,0,0
+ara-eng,qar0303,برج نهار,Burj Nahar,Burj Khalifa,Burj Khalifa,Burj Nahar,0,0
+ara-eng,qar0304,بو كدرة,Bukadra,Al Bada,Al Bada,Bukadra,0,0
+ara-eng,qar0305,بور سعيد,Bur Dubai,Port Saeed,Tawaa Al Sayegh,Port Saeed,0,1
+ara-eng,qar0306,بوكدرة,Bukadra,Mugatrah,Mugatrah,Bukadra,0,0
+ara-eng,qar0307,تلال الامارات الرابعه,Al Thanayah Fourth,Al Twar Fourth,Wadi Al Amardi,Emirates Hills Fourth,0,0
+ara-eng,qar0308,جبل على,Burj Khalifa,Palm Jabal Ali,Jabal Ali,Jabal Ali,1,0
+ara-eng,qar0309,جبل على الصناعية الأولى,Jabal Ali Industrial First,Al Qusais Industrial First,Al-Aweer,Jabal Ali Industrial First,0,0
+ara-eng,qar0310,جبل علي الأولى,Jabal Ali First,Nad Al Shiba First,Al-Aweer,Jabal Ali First,0,0
+ara-eng,qar0311,جبل علي الثالثة,Jabal Ali Industrial Third,Jabal Ali Third,Al Thanyah Third,Jabal Ali Third,0,1
+ara-eng,qar0312,جبل علي الثانية,Jabal Ali Second,Jabal Ali Industrial Second,Al Thanyah First,Jabal Ali Second,0,0
+ara-eng,qar0313,جبل علي الصناعية الأولى,Jabal Ali Industrial First,Al Qusais Industrial First,Al-Aweer,Jabal Ali Industrial First,0,0
+ara-eng,qar0314,جبل علي الصناعية الثالثة,Jabal Ali Industrial Third,Al Qusais Industrial Third,Al Thanayah Fourth,Jabal Ali Industrial Third,0,0
+ara-eng,qar0315,جبل علي الصناعية الثانية,Jabal Ali Industrial Second,Al Qusais Industrial Second,Al Thanyah First,Jabal Ali Industrial Second,0,0
+ara-eng,qar0316,جزر العالم,World Islands,Ras Al Khor,Aalia,World Islands,0,0
+ara-eng,qar0317,جزر الكون,Ras Al Khor,Al ‘Ayn,Hor Al Anz,Universe Islands,0,0
+ara-eng,qar0318,جزيرة 2,Island 2,Jumeira Island 2,Liwara 2,Island 2,0,0
+ara-eng,qar0319,جزيرة جميرا الأولى,Jumeira Island First,Jumeirah First,Mena Jabal Ali,Jumeira Island First,0,0
+ara-eng,qar0320,جزيرة جميرا الثانية,Jumeirah Second,Jumeira Island 2,Al Thanyah First,Jumeira Island 2,0,1
+ara-eng,qar0321,جزيرة ياس,Yas Island,Al Eyas,Al Eyas,Yas Island,0,0
+ara-eng,qar0322,جميرا,Le Hemaira,Palm Deira,Jumeira Island 2,Jumeirah,0,0
+ara-eng,qar0323,جميرا الأولى,Jumeira Island First,Jumeirah First,Al-Aweer,Jumeirah First,0,1
+ara-eng,qar0324,جميرا الاولى,Jumeira Island First,Jumeirah First,Al-Aweer,Jumeirah First,0,1
+ara-eng,qar0325,جميرا الثالثة,Jumeirah Third,Al Mizhar Third,Al Thanyah Third,Jumeirah Third,0,0
+ara-eng,qar0326,جميرا الثالثه,Jumeirah Third,Muhaisanah Third,Al Thanyah Third,Jumeirah Third,0,0
+ara-eng,qar0327,جميرا الثانية,Jumeirah Second,Al Khairan Second,Al Thanyah First,Jumeirah Second,0,0
+ara-eng,qar0328,جميرا الثانيه,Jumeirah Second,Al Khairan Second,Al Thanyah First,Jumeirah Second,0,0
+ara-eng,qar0329,جميرا باي,Bahya,Al Hamriya,Business Bay,Island 2,0,0
+ara-eng,qar0330,حتا,Hatta,Al Raffa,Al Raffa,Hatta,0,0
+ara-eng,qar0331,حدائق الشيخ محمد بن راشد,Hadaeq Sheikh Mohammed Bin Rashid,Madinat Dubai Almelaheyah,Madinat Dubai Almelaheyah,Hadaeq Sheikh Mohammed Bin Rashid,0,0
+ara-eng,qar0332,حصيان الأولى,Hessyan First,Al Warsan First,Al Warsan First,Hessyan First,0,0
+ara-eng,qar0333,حصيان الاولى,Hessyan First,Al Warsan First,Al Warsan First,Hessyan First,0,0
+ara-eng,qar0334,حصيان الثانية,Hessyan Second,Al Rowaiyah Second,Al Thanyah First,Hessyan Second,0,0
+ara-eng,qar0335,حفير,Hafair,Khawr Fakkān,Khawr Fakkān,Hafair,0,0
+ara-eng,qar0336,خور فكان,Khawr Fakkān,Sīr Banī Yās,Sīr Banī Yās,Khawr Fakkān,0,0
+ara-eng,qar0337,داس,Dās,Um Esalay,Um Esalay,Dās,0,0
+ara-eng,qar0338,دبي,Dubai,Abu Dhabi,Abu Dhabi,Dubai,0,0
+ara-eng,qar0339,دلما,Dalmā,Nad Shamma,Nad Shamma,Dalmā,0,0
+ara-eng,qar0340,رأس الخور الصناعية الأولى,Ras Al Khor Industrial First,Ras Al Khor Industrial Second,Ras Al Khor,Ras Al Khor Industrial First,0,0
+ara-eng,qar0341,رأس الخور الصناعية الثالثة,Ras Al Khor Industrial Third,Al Qusais Industrial Third,Ras Al Khor,Ras Al Khor Industrial Third,0,0
+ara-eng,qar0342,رأس الخور الصناعية الثانية,Ras Al Khor Industrial Second,Ras Al Khor Industrial First,Al Thanyah First,Ras Al Khor Industrial Second,0,0
+ara-eng,qar0343,رأس الخيمة,Ras Al Khaimah,Remah,Ras Al Khor,Ras Al Khaimah,0,0
+ara-eng,qar0344,راس الخور,Ras Al Khor,Al Ras,Al Ras,Ras Al Khor,0,0
+ara-eng,qar0345,راس الخور الصناعيه الاولى,Ras Al Khor Industrial First,Ras Al Khor Industrial Second,Ras Al Khor,Ras Al Khor Industrial First,0,0
+ara-eng,qar0346,راس الخور الصناعيه الثالثه,Ras Al Khor Industrial Third,Jabal Ali Industrial Third,Ras Al Khor,Ras Al Khor Industrial Third,0,0
+ara-eng,qar0347,راس الخور الصناعيه الثانيه,Ras Al Khor Industrial Second,Ras Al Khor Industrial Third,Ras Al Khor,Ras Al Khor Industrial Second,0,0
+ara-eng,qar0348,رقة البطين,Riqat Masali,Rega Al Buteen,Al ‘Ayn,Rega Al Buteen,0,1
+ara-eng,qar0349,رقعه مسالى,Riqat Masali,Al-Raulah,Um Esalay,Riqat Masali,0,0
+ara-eng,qar0350,رقه البطين,Riqat Masali,Rega Al Buteen,Al ‘Ayn,Rega Al Buteen,0,1
+ara-eng,qar0351,رماح,Remah,Yaraah,Yaraah,Remah,0,0
+ara-eng,qar0352,زركوه,Zirkūh,Zorah,Zahya,Zirkūh,0,0
+ara-eng,qar0353,زريبه دوييه,Zareeba Duviya,Rashideya 2,Cornich Deira,Zareeba Duviya,0,0
+ara-eng,qar0354,زعبيل الأولى,Zaabeel First,Al Hebiah First,Zabeel East,Zaabeel First,0,0
+ara-eng,qar0355,زعبيل الاولى,Zaabeel First,Al Hebiah First,Zabeel East,Zaabeel First,0,0
+ara-eng,qar0356,زعبيل الثانية,Zaabeel Second,Al Hebiah Second,Al Thanyah First,Zaabeel Second,0,0
+ara-eng,qar0357,زعبيل الثانيه,Zaabeel Second,Al Hebiah Second,Al Thanyah First,Zaabeel Second,0,0
+ara-eng,qar0358,زعبيل شرق,Zabeel East,Sikkat Al Khail North,Sikkat Al Khail North,Zabeel East,0,0
+ara-eng,qar0359,سكه الخيل,Sikka Al Khail,Souq Sikkat Al Khail,Saih Aldahal,Sikka Al Khail,0,0
+ara-eng,qar0360,سكه الخيل جنوب,Sikkat Al Khail South,Sikkat Al Khail North,Al-Dzahiyyah Al-Jadeedah,Sikkat Al Khail South,0,0
+ara-eng,qar0361,سكه الخيل شمال,Sikkat Al Khail North,Sikkat Al Khail South,Al Hathmah,Sikkat Al Khail North,0,0
+ara-eng,qar0362,سوق التمر,Souq Al-Tamar,Al Merkadh,Al Merkadh,Souq Al-Tamar,0,0
+ara-eng,qar0363,سوق اللاريه,Souq Al-Lariyyah,Al-Souq Al Kabeer (Deira),Al-Souq Al Kabeer (Deira),Souq Al-Lariyyah,0,0
+ara-eng,qar0364,سوق المخايطه,Souq Sikkat Al Khail,Al-Souq Al-Muqayatah,Souq Al-Tamar,Al-Souq Al-Muqayatah,0,1
+ara-eng,qar0365,سوق سكه الخيل,Souq Sikkat Al Khail,Al Merkadh,Al Merkadh,Souq Sikkat Al Khail,0,0
+ara-eng,qar0366,سيح الدحل,Saih Aldahal,Saih Alsalam,Al Dhagaya,Saih Aldahal,0,0
+ara-eng,qar0367,سيح السلم,Saih Alsalam,Safia,Saih Aldahal,Saih Alsalam,0,0
+ara-eng,qar0368,سيح شعيب 1,Saih Shuaib 1,Saih Shuaib 2,Saih Shuaib 2,Saih Shuaib 1,0,0
+ara-eng,qar0369,سيح شعيب 2,Saih Shuaib 2,Nad Al Shiba Second,Nad Al Shiba Second,Saih Shuaib 2,0,0
+ara-eng,qar0370,سيح شعيب 3,Saih Shuaib 3,Nad Al Shiba Third,Nad Al Shiba Third,Saih Shuaib 3,0,0
+ara-eng,qar0371,سيح شعيب 4,Saih Shuaib 4,Nad Al Shiba Fourth,Nad Al Shiba Fourth,Saih Shuaib 4,0,0
+ara-eng,qar0372,سيح شعيله,Saih Shuaelah,Safia,Shandagha,Saih Shuaelah,0,0
+ara-eng,qar0373,سير بني ياس,Sīr Banī Yās,Saih Alsalam,Saih Alsalam,Sīr Banī Yās,0,0
+ara-eng,qar0374,طريق ابوظبى,Abū al Abyaḑ,Lehbab,Tareeq Abu Dhabi,Tareeq Abu Dhabi,1,0
+ara-eng,qar0375,طريق العوير,Al-Souq Al Kabeer (Deira),Umm Hurair,Tareeq Al Aweer,Tareeq Al Aweer,1,0
+ara-eng,qar0376,طوى الصايغ,Tawaa Al Sayegh,Al Baagh,Al Baagh,Tawaa Al Sayegh,0,0
+ara-eng,qar0377,طوى الفقع,Tawi Alfuqa,Khawr Fakkān,Al Satwa,Tawi Alfuqa,0,0
+ara-eng,qar0378,طوى مرقب,Tawi Al Muraqqab,Muragab,Al Satwa,Tawi Al Muraqqab,0,0
+ara-eng,qar0379,عجمان,Ajman,Ajman Industrial 1,Ajman Industrial 1,Ajman,0,0
+ara-eng,qar0380,عجمان الصناعية 1,Ajman Industrial 1,Ajman Industrial 2,Ajman,Ajman Industrial 1,0,0
+ara-eng,qar0381,عجمان الصناعية 2,Ajman Industrial 2,Ajman Industrial 1,Ajman,Ajman Industrial 2,0,0
+ara-eng,qar0382,عود المطينة,OUD AL MUTEENA,Al Waheda,Al Waheda,OUD AL MUTEENA,0,0
+ara-eng,qar0383,عود المطينه,Al-Murar Jadeed,OUD AL MUTEENA,Al-Aweer,Oud Al Muteena,0,0
+ara-eng,qar0384,عود ميثا,Oud Metha,Nad Al Shiba Fourth,Nad Al Shiba Fourth,Oud Metha,0,0
+ara-eng,qar0385,عود ميثاء,Nad Al Shiba Fourth,OUD AL MUTEENA,Oud Metha,Oud Metha,1,0
+ara-eng,qar0386,عيال ناصر,Eyal Nasser,Aalia,Aalia,Eyal Nasser,0,0
+ara-eng,qar0387,غدير الطير,Ghadeer Al tair,Tareeq Al Aweer,Tareeq Al Aweer,Ghadeer Al tair,0,0
+ara-eng,qar0388,غدير براشي,Ghadeer Barashy,Ghadeer Al tair,Ghadeer Al tair,Ghadeer Barashy,0,0
+ara-eng,qar0389,قريطيسه,Grayteesah,Al Khabeesi,Al-Baloosh,Grayteesah,0,0
+ara-eng,qar0390,كلبا,Kalbā,Lehbab,Lehbab,Kalbā,0,0
+ara-eng,qar0391,كورنيش ديره,Cornich Deira,Al-Cornich,Kalbā,Cornich Deira,0,0
+ara-eng,qar0392,لهباب,Lehbab,Lehbab First,Lehbab First,Lehbab,0,0
+ara-eng,qar0393,لهباب الأولى,Lehbab First,Al Hebiah First,Lehbab,Lehbab First,0,0
+ara-eng,qar0394,لهباب الاولى,Lehbab First,Al Hebiah First,Lehbab,Lehbab First,0,0
+ara-eng,qar0395,لهباب الثانية,Lehbab Second,Al Hebiah Second,Al Thanyah First,Lehbab Second,0,0
+ara-eng,qar0396,ليوارة 1,Liwara 1,Rumaila 1,Rumaila 1,Liwara 1,0,0
+ara-eng,qar0397,ليوارة 2,Liwara 2,Al Layan 2,Al Layan 2,Liwara 2,0,0
+ara-eng,qar0398,مجمع دبي للاستثمار الأول,Dubai Investment Park First,Dubai Investment Park Second,Al Hathmah,Dubai Investment Park First,0,0
+ara-eng,qar0399,مجمع دبي للاستثمار الاول,Dubai Investment Park First,Dubai Investment Park Second,Al Hathmah,Dubai Investment Park First,0,0
+ara-eng,qar0400,مجمع دبي للاستثمار الثاني,Dubai Investment Park Second,Dubai Investment Park First,Al Thanyah First,Dubai Investment Park Second,0,0
+ara-eng,qar0401,محمد بن زايد 1,Mohammed Bin Zayed 1,Mohammed Bin Zayed 2,Mohammed Bin Zayed 2,Mohammed Bin Zayed 1,0,0
+ara-eng,qar0402,محمد بن زايد 2,Mohammed Bin Zayed 2,Mohammed Bin Zayed 1,Mohammed Bin Zayed 1,Mohammed Bin Zayed 2,0,0
+ara-eng,qar0403,محيصنة الأولى,Muhaisanah First,Hessyan First,Muhaisna,Muhaisanah First,0,0
+ara-eng,qar0404,محيصنة الثالثة,Muhaisanah Third,Al Warsan Third,Al Thanyah Third,Muhaisanah Third,0,0
+ara-eng,qar0405,محيصنة الثانية,Muhaisanah Second,Lehbab Second,Al Thanyah First,Muhaisanah Second,0,0
+ara-eng,qar0406,محيصنة الخامسة,Muhaisanah Fifth,Al Hebiah Fifth,Muhaisna,Muhaisanah Fifth,0,0
+ara-eng,qar0407,محيصنة الرابعة,Muhaisanah Fourth,Warsan Fourth,Muhaisna,Muhaisanah Fourth,0,0
+ara-eng,qar0408,محيصنه,Muhaisna,Almeydan,Manama 1,Muhaisna,0,0
+ara-eng,qar0409,محيصنه الاولى,Muhaisanah First,Hessyan First,Al-Aweer,Muhaisanah First,0,0
+ara-eng,qar0410,محيصنه الثالثه,Muhaisanah Third,Al Warsan Third,Al Thanyah Third,Muhaisanah Third,0,0
+ara-eng,qar0411,محيصنه الثانيه,Muhaisanah Second,Lehbab Second,Al Thanyah First,Muhaisanah Second,0,0
+ara-eng,qar0412,محيصنه الرابعه,Muhaisanah Fourth,Warsan Fourth,Al Ras,Muhaisanah Fourth,0,0
+ara-eng,qar0413,محيصنه شمال,Al-Muhaisnah North,Naif North,Al Hathmah,Al-Muhaisnah North,0,0
+ara-eng,qar0414,مدينة المطار,Dubai International Airport,Al Hamriya Port,Al Muteena,Madinat Al Mataar,0,0
+ara-eng,qar0415,مدينة المهرجان الأولى,Festival City First,Trade Center First,Al-Aweer,Festival City First,0,0
+ara-eng,qar0416,مدينة دبي الملاحية,Dubai,Marsa Dubai,Bahya,Madinat Dubai Almelaheyah,0,0
+ara-eng,qar0417,مدينة لطيفة,Festival City First,Al Musalla (Dubai),Muhaisna,Madinat Latifa,0,0
+ara-eng,qar0418,مدينة هند 1,Madinat Hind 1,Humaideya 1,Humaideya 1,Madinat Hind 1,0,0
+ara-eng,qar0419,مدينة هند 2,Madinat Hind 2,Tallah 2,Island 2,Madinat Hind 2,0,0
+ara-eng,qar0420,مدينة هند 3,Madinat Hind 3,Al Thanyah Third,Al Thanyah Third,Madinat Hind 3,0,0
+ara-eng,qar0421,مدينة هند 4,Madinat Hind 4,Emirates Hills Fourth,Emirates Hills Fourth,Madinat Hind 4,0,0
+ara-eng,qar0422,مردف,Mirdif,Mushrif,Manama 1,Mirdif,0,0
+ara-eng,qar0423,مرسى دبي,Marsa Dubai,Dubai,Dubai,Marsa Dubai,0,0
+ara-eng,qar0424,مرغم,Margham,Al Marmoom,Al Marmoom,Margham,0,0
+ara-eng,qar0425,مرقب,Muragab,Mushrif,Manama 1,Muragab,0,0
+ara-eng,qar0426,مرييل,Mereiyeel,Al Meryal,Manama 1,Mereiyeel,0,0
+ara-eng,qar0427,مشرف,Al Rega,Mushrif,Mushrif,Mushrif,0,0
+ara-eng,qar0428,مشيرف,Mushrif,Mushairif,Ghadeer Barashy,Mushairif,0,1
+ara-eng,qar0429,مصفوت 1,Masfout 1,Mowaihat 1,Mowaihat 1,Masfout 1,0,0
+ara-eng,qar0430,مصفوت 10,Masfout 10,Manama 10,Manama 10,Masfout 10,0,0
+ara-eng,qar0431,مصفوت 11,Masfout 11,Manama 11,Manama 11,Masfout 11,0,0
+ara-eng,qar0432,مصفوت 12,Masfout 12,Manama 12,Manama 12,Masfout 12,0,0
+ara-eng,qar0433,مصفوت 13,Masfout 13,Manama 13,Manama 13,Masfout 13,0,0
+ara-eng,qar0434,مصفوت 14,Masfout 14,Manama 14,Manama 14,Masfout 14,0,0
+ara-eng,qar0435,مصفوت 15,Masfout 15,Manama 15,Manama 15,Masfout 15,0,0
+ara-eng,qar0436,مصفوت 2,Masfout 2,Mowaihat 2,Mowaihat 2,Masfout 2,0,0
+ara-eng,qar0437,مصفوت 3,Masfout 3,Mowaihat 3,Mowaihat 3,Masfout 3,0,0
+ara-eng,qar0438,مصفوت 4,Masfout 4,Manama 4,Manama 4,Masfout 4,0,0
+ara-eng,qar0439,مصفوت 6,Masfout 6,Manama 6,Manama 6,Masfout 6,0,0
+ara-eng,qar0440,مصفوت 7,Masfout 7,Manama 7,Manama 7,Masfout 7,0,0
+ara-eng,qar0441,مصفوت 8,Masfout 8,Manama 8,Manama 8,Masfout 8,0,0
+ara-eng,qar0442,مصفوت 9,Masfout 9,Manama 9,Manama 9,Masfout 9,0,0
+ara-eng,qar0443,مطار دبي الدولي,Dubai International Airport,Dubai,Al Lusaily,Dubai International Airport,0,0
+ara-eng,qar0444,معشره البحارنه,Muashrah Al Bahraana,Al Baharna,Al Wajehah Al Bhariyah,Muashrah Al Bahraana,0,0
+ara-eng,qar0445,معيصم الأول,Me'Aisem First,Al Warsan First,Al-Aweer,Me'Aisem First,0,0
+ara-eng,qar0446,معيصم الأولى,Me'Aisem First,Al Aweer First,Al-Aweer,Me'Aisem First,0,0
+ara-eng,qar0447,معيصم الثانية,Me'Aisem Second,Zaabeel Second,Al Thanyah First,Me'Aisem Second,0,0
+ara-eng,qar0448,مقطرة,Mugatrah,Hatta,Hatta,Mugatrah,0,0
+ara-eng,qar0449,مقطره,Mugatrah,Zirkūh,Manama 1,Mugatrah,0,0
+ara-eng,qar0450,منخول,Mankhool,Mena Jabal Ali,Mena Jabal Ali,Mankhool,0,0
+ara-eng,qar0451,ميناء الحمرية,Al Hamriya Port,Al Hamriya,Al Meryal,Al Hamriya Port,0,0
+ara-eng,qar0452,ميناء الحمريه,Al Hamriya Port,Al Hamriya,Muhaisna,Al Hamriya Port,0,0
+ara-eng,qar0453,ميناء جبل علي,Al Hamriya Port,Port Saeed,Mena Jabal Ali,Mena Jabal Ali,1,0
+ara-eng,qar0454,نايف,Naif,Naif North,Al Thanayah Fourth,Naif,0,0
+ara-eng,qar0455,نايف جنوب,Naif South,Naif North,Al Thanayah Fourth,Naif South,0,0
+ara-eng,qar0456,نايف شمال,Naif North,Naif South,Naif South,Naif North,0,0
+ara-eng,qar0457,نخلة جبل علي,Sikkat Al Khail North,Palm Jabal Ali,Mena Jabal Ali,Palm Jabal Ali,0,1
+ara-eng,qar0458,نخلة جميرا,Palm Deira,Al Hamriya,Mankhool,Palm Jumeirah,0,0
+ara-eng,qar0459,نخلة جميرة,Al Hamriya,Le Hemaira,Mankhool,Palm Jumeirah,0,0
+ara-eng,qar0460,نخلة ديرة,Cornich Deira,Palm Deira,Al-Musalla (Deira),Palm Deira,0,1
+ara-eng,qar0461,نخلة ديره,Cornich Deira,Palm Deira,Mankhool,Palm Deira,0,1
+ara-eng,qar0462,نخلي,Nazwah,Anakhali,Mankhool,Anakhali,0,1
+ara-eng,qar0463,ند الحمر,Nad Al Hamar,Nad Shamma,Nad Shamma,Nad Al Hamar,0,0
+ara-eng,qar0464,ند الشبا,Nad Shamma,Nad Al Shiba,Nad Al Shiba,Nad Al Shiba,0,0
+ara-eng,qar0465,ند الشبا الأولى,Nad Al Shiba First,Al Nahda First,Nad Al Shiba,Nad Al Shiba First,0,0
+ara-eng,qar0466,ند الشبا الاولى,Nad Al Shiba First,Al Nahda First,Nad Al Shiba,Nad Al Shiba First,0,0
+ara-eng,qar0467,ند الشبا الثالثة,Nad Al Shiba Third,Nad Al Shiba Fourth,Nad Al Shiba,Nad Al Shiba Third,0,0
+ara-eng,qar0468,ند الشبا الثالثه,Nad Al Shiba Third,Nad Al Shiba Fourth,Nad Al Shiba,Nad Al Shiba Third,0,0
+ara-eng,qar0469,ند الشبا الثانية,Nad Al Shiba Second,Al Nahda Second,Al Thanyah Second,Nad Al Shiba Second,0,0
+ara-eng,qar0470,ند الشبا الثانيه,Nad Al Shiba Second,Al Nahda Second,Al Thanyah Second,Nad Al Shiba Second,0,0
+ara-eng,qar0471,ند الشبا الرابعة,Nad Al Shiba Fourth,Al Twar Fourth,Nad Al Shiba,Nad Al Shiba Fourth,0,0
+ara-eng,qar0472,ند الشبا الرابعه,Nad Al Shiba Fourth,Al Twar Fourth,Nad Al Shiba,Nad Al Shiba Fourth,0,0
+ara-eng,qar0473,ند حصة,Nad Al Shiba,Nad Shamma,Nadd Hessa,Nadd Hessa,1,0
+ara-eng,qar0474,ند حصه,Nad Al Shiba,Nad Shamma,Nadd Hessa,Nadd Hessa,1,0
+ara-eng,qar0475,ند راشد,Nad Rashid,Nadd Hessa,Nadd Hessa,Nad Rashid,0,0
+ara-eng,qar0476,ند شما,Nad Shamma,Nadd Hessa,Nadd Hessa,Nad Shamma,0,0
+ara-eng,qar0477,نزوه,Nazwah,Zirkūh,Naif,Nazwah,0,0
+ara-eng,qar0478,هور العنز,Hor Al Anz,Hor Al Anz East,Hor Al Anz East,Hor Al Anz,0,0
+ara-eng,qar0479,هور العنز شرق,Hor Al Anz East,Hor Al Anz,Hor Al Anz,Hor Al Anz East,0,0
+ara-eng,qar0480,وادي الصفا 2,Wadi Al Safa 2,Wadi Al Safa 3,Wadi Al Safa 3,Wadi Al Safa 2,0,0
+ara-eng,qar0481,وادي الصفا 3,Wadi Al Safa 3,Wadi Al Safa 4,Wadi Al Safa 4,Wadi Al Safa 3,0,0
+ara-eng,qar0482,وادي الصفا 4,Wadi Al Safa 4,Manama 4,Manama 4,Wadi Al Safa 4,0,0
+ara-eng,qar0483,وادي الصفا 5,Wadi Al Safa 5,Wadi Al Safa 6,Wadi Al Safa 6,Wadi Al Safa 5,0,0
+ara-eng,qar0484,وادي الصفا 6,Wadi Al Safa 6,Wadi Al Safa 5,Wadi Al Safa 5,Wadi Al Safa 6,0,0
+ara-eng,qar0485,وادي الصفا 7,Wadi Al Safa 7,Wadi Al Safa 6,Wadi Al Safa 6,Wadi Al Safa 7,0,0
+ara-eng,qar0486,وادي العمردي,Wadi Al Amardi,Al Waheda,Al Waheda,Wadi Al Amardi,0,0
+ara-eng,qar0487,ورسان الأولى,Al Warsan First,Al Twar First,Warsan Fourth,Al Warsan First,0,0
+ara-eng,qar0488,ورسان الاولى,Al Warsan First,Al Twar First,Warsan Fourth,Al Warsan First,0,0
+ara-eng,qar0489,ورسان الثالثة,Al Warsan Third,Al Warqa Third,Al Thanyah Third,Al Warsan Third,0,0
+ara-eng,qar0490,ورسان الثالثه,Al Warsan Third,Al Warqa Third,Warsan Fourth,Al Warsan Third,0,0
+ara-eng,qar0491,ورسان الثانية,Al Warsan Second,Al Khairan Second,Al Thanyah First,Al Warsan Second,0,0
+ara-eng,qar0492,ورسان الثانيه,Al Warsan Second,Al Warqa Second,Al Thanyah First,Al Warsan Second,0,0
+ara-eng,qar0493,ورسان الرابعة,Warsan Fourth,Al Warqa Fourth,Al Warqa Fourth,Warsan Fourth,0,0
+ara-eng,qar0494,يراح,Yaraah,Al-Tawar,Al-Tawar,Yaraah,0,0
+eng-ara,qen0001,ABU HAIL,ابو هيل,أبو الأبيض,أبو الأبيض,ابو هيل,0,0
+eng-ara,qen0002,AL ATHBAH,لهباب,لهباب الثانية,ند الشبا الرابعه,العذبة,0,0
+eng-ara,qen0003,AL AWEER FIRST,العوير الأولى,المزهر الاولى,خور فكان,العوير الأولى,0,0
+eng-ara,qen0004,AL AWEER SECOND,العوير الثانية,المزهر الثانيه,بور سعيد,العوير الثانية,0,0
+eng-ara,qen0005,AL AWIR FIRST,العوير الأولى,المزهر الاولى,خور فكان,العوير الأولى,0,0
+eng-ara,qen0006,AL AWIR SECOND,العوير الثانية,المزهر الثانيه,بور سعيد,العوير الثانية,0,0
+eng-ara,qen0007,AL Athbah,لهباب,الحضيبه,ند الشبا الرابعه,العذبة,0,0
+eng-ara,qen0008,AL BADA,البدع,ند الشبا,الباهية,البدع,0,0
+eng-ara,qen0009,AL BADA',البدع,عود ميثا,الباهية,البدع,0,0
+eng-ara,qen0010,AL BADA`,البدع,ند الشبا,الباهية,البدع,0,0
+eng-ara,qen0011,AL BADA`A,البدع,عود ميثا,الباهية,البدع,0,0
+eng-ara,qen0012,AL BARAHA,البرشاء,برج خليفة,الباهية,البراحه,0,0
+eng-ara,qen0013,AL BARSHA FIRST,البرشاء الاولى,البرشاء جنوب الاولى,البرشاء,البرشاء الاولى,0,0
+eng-ara,qen0014,AL BARSHA SECOND,البرشاء الثانيه,البرشاء جنوب الثانية,البرشاء,البرشاء الثانيه,0,0
+eng-ara,qen0015,AL BARSHA SOUTH FIFTH,البرشاء جنوب الخامسة,البرشاء جنوب الرابعة,البرشاء,البرشاء جنوب الخامسة,0,0
+eng-ara,qen0016,AL BARSHA SOUTH FIRST,البرشاء جنوب الاولى,البرشاء الاولى,البرشاء,البرشاء جنوب الاولى,0,0
+eng-ara,qen0017,AL BARSHA SOUTH FOURTH,البرشاء جنوب الرابعة,البرشاء جنوب الخامسة,البرشاء,البرشاء جنوب الرابعة,0,0
+eng-ara,qen0018,AL BARSHA SOUTH SECOND,البرشاء جنوب الثانية,البرشاء جنوب الاولى,البرشاء,البرشاء جنوب الثانية,0,0
+eng-ara,qen0019,AL BARSHA SOUTH THIRD,البرشاء جنوب الثالثة,البرشاء جنوب الرابعة,البرشاء,البرشاء جنوب الثالثة,0,0
+eng-ara,qen0020,AL BARSHA THIRD,البرشاء الثالثه,البرشاء جنوب الثالثة,البرشاء,البرشاء الثالثه,0,0
+eng-ara,qen0021,AL BUTEEN,ابو هيل,أبو الأبيض,البرشاء,البطين,0,0
+eng-ara,qen0022,AL CORNICHE,الكورنيش,كورنيش ديره,الصفا الاولى,الكورنيش,0,0
+eng-ara,qen0023,AL DAGHAYA,الضغايه,الفهيدى,الفهيدى,الضغايه,0,0
+eng-ara,qen0024,AL FAGAA,القفاي,الفجيرة,الفقع,الفقع,1,0
+eng-ara,qen0025,AL FAGA`A,القفاي,الفجيرة,الفقع,الفقع,1,0
+eng-ara,qen0026,AL GARHOUD,القرهود,الشندغه,المناره,القرهود,0,0
+eng-ara,qen0027,AL HAMRIYA,الحمريه,الحميرا,العامرة,الحمريه,0,0
+eng-ara,qen0028,AL HAMRIYA PORT,ميناء الحمريه,الحميرا,العامرة,ميناء الحمريه,0,0
+eng-ara,qen0029,AL HATHMAH,لهباب,الحثمة,الحثمة,الحثمة,0,0
+eng-ara,qen0030,AL HEBIAH FIFTH,الحبيه الخامسة,الورقاء الخامسة,سوق المخايطه,الحبيه الخامسة,0,0
+eng-ara,qen0031,AL HEBIAH FIRST,الحبيه الاولى,لهباب الاولى,القوز الرابعه,الحبيه الاولى,0,0
+eng-ara,qen0032,AL HEBIAH FOURTH,الحبيه الرابعة,ند الشبا الرابعه,سوق المخايطه,الحبيه الرابعة,0,0
+eng-ara,qen0033,AL HEBIAH SECOND,لهباب الثانية,الحبيه الثانية,ند الحمر,الحبيه الثانية,0,1
+eng-ara,qen0034,AL HEBIAH SIXTH,الحبيه السادسة,المنامة 6,سوق المخايطه,الحبيه السادسة,0,0
+eng-ara,qen0035,AL HEBIAH THIRD,ند الشبا الثالثه,الحبية الثالثة,الحبيه الثانية,الحبية الثالثة,0,1
+eng-ara,qen0036,AL HUDAIBA,لهباب,لهباب الاولى,حدائق الشيخ محمد بن راشد,الحضيبه,0,0
+eng-ara,qen0037,AL JADAF,الجداف,العياص,العياص,الجداف,0,0
+eng-ara,qen0038,AL JAFILIYA,الجافليه,الفهيدى,الفهيدى,الجافليه,0,0
+eng-ara,qen0039,AL KARAMA,الكرامه,الحميرا,الحميرا,الكرامه,0,0
+eng-ara,qen0040,AL KHABAISI,القفاي,الفهيدى,الثنيه الخامسة,الخبيصى,0,0
+eng-ara,qen0041,AL KHAIRAN,الخيران,المريال,المريال,الخيران,0,0
+eng-ara,qen0042,AL KHEERAN,الخيران,الخيران الأولى,الخيران الأولى,الخيران,0,0
+eng-ara,qen0043,AL KHEERAN FIRST,الخيران الأولى,المزهر الاولى,الخيران,الخيران الأولى,0,0
+eng-ara,qen0044,AL KHWANEEJ FIRST,القوز الاولى,المزهر الاولى,الخوانيج,الخوانيج الأولى,0,0
+eng-ara,qen0045,AL KHWANEEJ SECOND,الزاهية 2,المزهر الثانيه,الخوانيج,الخوانيج الثانية,0,0
+eng-ara,qen0046,AL KIFAF,القفاي,نايف,الكفاف,الكفاف,1,0
+eng-ara,qen0047,AL LAYAN 1,الليان1,الليان 2,الليان 2,الليان1,0,0
+eng-ara,qen0048,AL LAYAN 2,الليان 2,اليلايس 2,اليلايس 2,الليان 2,0,0
+eng-ara,qen0049,AL LESAILY,اليلايس 4,اللسيلى,الليان 2,اللسيلى,0,1
+eng-ara,qen0050,AL MAHA,المها,ام المؤمنين,رماح,المها,0,0
+eng-ara,qen0051,AL MAMZAR,الممزر,المريال,الطوار,الممزر,0,0
+eng-ara,qen0052,AL MANARA,المناره,المريال,المريال,المناره,0,0
+eng-ara,qen0053,AL MARMOOM,المرموم,ام رمول,معيصم الأول,المرموم,0,0
+eng-ara,qen0054,AL MERKADH,الراشديه,الرقه,المركاض,المركاض,1,0
+eng-ara,qen0055,AL MERYAL,المريال,مرييل,مرييل,المريال,0,0
+eng-ara,qen0056,AL MIZHAR FIRST,المزهر الاولى,الخيران الأولى,خور فكان,المزهر الاولى,0,0
+eng-ara,qen0057,AL MIZHAR FOURTH,المزهر الرابعة,القوز الرابعه,سوق المخايطه,المزهر الرابعة,0,0
+eng-ara,qen0058,AL MIZHAR SECOND,المزهر الثانيه,المزهر الثالثة,بور سعيد,المزهر الثانيه,0,0
+eng-ara,qen0059,AL MIZHAR THIRD,المزهر الثالثة,القوز الثالثه,برج نهار,المزهر الثالثة,0,0
+eng-ara,qen0060,AL MURAQQABAT,المرقبات,مرقب,مرقب,المرقبات,0,0
+eng-ara,qen0061,AL MURAR,ند الحمر,المرر,ام المؤمنين,المرر,0,1
+eng-ara,qen0062,AL MUTEENA,المويهات 1,المويهات 3,ام المؤمنين,المطينه,0,0
+eng-ara,qen0063,AL NAHDA FIRST,النهده الاولى,ند الشبا الاولى,النعيمية 1,النهده الاولى,0,0
+eng-ara,qen0064,AL NAHDA SECOND,ند الشبا الثانيه,النهده الثانيه,النعيمية 1,النهده الثانيه,0,1
+eng-ara,qen0065,AL O'SHOOSH,الوحوش,العشوش,العشوش,العشوش,0,0
+eng-ara,qen0066,AL QOUZ FIRST,القوز الاولى,القوز الصناعيه الاولى,القوز,القوز الاولى,0,0
+eng-ara,qen0067,AL QOUZ FOURTH,القوز الرابعه,القوز الصناعيه الرابعه,سوق المخايطه,القوز الرابعه,0,0
+eng-ara,qen0068,AL QOUZ IND.FIRST,القوز الاولى,القوز الصناعيه الاولى,القوز,القوز الصناعيه الاولى,0,1
+eng-ara,qen0069,AL QOUZ IND.FOURTH,القوز الرابعه,القوز الصناعيه الرابعه,سوق المخايطه,القوز الصناعيه الرابعه,0,1
+eng-ara,qen0070,AL QOUZ IND.SECOND,القوز الصناعيه الثانيه,القوز الثالثه,ند شما,القوز الصناعيه الثانيه,0,0
+eng-ara,qen0071,AL QOUZ IND.THIRD,القوز الثالثه,القوز الصناعيه الثالثه,القوز,القوز الصناعيه الثالثه,0,1
+eng-ara,qen0072,AL QOUZ THIRD,القوز الثالثه,القوز الصناعيه الثالثه,القوز,القوز الثالثه,0,0
+eng-ara,qen0073,AL QOUZE IND.FIRST,القوز الاولى,القوز الصناعيه الاولى,القوز,القوز الصناعيه الاولى,0,1
+eng-ara,qen0074,AL QOUZE IND.FOURTH,القوز الرابعه,القوز الصناعيه الرابعه,سوق المخايطه,القوز الصناعيه الرابعه,0,1
+eng-ara,qen0075,AL QOUZE IND.SECOND,القوز الصناعيه الثانيه,القوز الثالثه,ند شما,القوز الصناعيه الثانيه,0,0
+eng-ara,qen0076,AL QOUZE IND.THIRD,القوز الثالثه,القوز الصناعيه الثالثه,القوز,القوز الصناعيه الثالثه,0,1
+eng-ara,qen0077,AL QUOZ FIRST,القوز الاولى,القوز الصناعيه الاولى,القوز,القوز الاولى,0,0
+eng-ara,qen0078,AL QUOZ FOURTH,القوز الرابعه,المزهر الرابعة,سوق المخايطه,القوز الرابعه,0,0
+eng-ara,qen0079,AL QUOZ IND. FIRST,القوز الاولى,القوز الصناعيه الاولى,القوز,القوز الصناعيه الاولى,0,1
+eng-ara,qen0080,AL QUOZ IND. FOURTH,القوز الرابعه,القوز الصناعيه الرابعه,سوق المخايطه,القوز الصناعيه الرابعه,0,1
+eng-ara,qen0081,AL QUOZ IND. SECOND,القوز الصناعيه الثانيه,الصفوح الثانيه,ند شما,القوز الصناعيه الثانيه,0,0
+eng-ara,qen0082,AL QUOZ IND. THIRD,القوز الثالثه,القوز الصناعيه الثالثه,القوز,القوز الصناعيه الثالثه,0,1
+eng-ara,qen0083,AL QUOZ THIRD,القوز الثالثه,المزهر الثالثة,القوز,القوز الثالثه,0,0
+eng-ara,qen0084,AL QUSAIS,جزيرة ياس,اليلايس 1,القوز,القصيص,0,0
+eng-ara,qen0085,AL QUSAIS IND. FIFTH,اليلايس 5,محيصنة الخامسة,سوق المخايطه,القصيص الصناعيه الخامسه,0,0
+eng-ara,qen0086,AL QUSAIS IND. FIRST,القوز الاولى,العوير الأولى,القوز,القصيص الصناعيه الاولى,0,0
+eng-ara,qen0087,AL QUSAIS IND. FOURTH,القوز الرابعه,القوز الصناعيه الرابعه,سوق المخايطه,القصيص الصناعيه الرابعه,0,0
+eng-ara,qen0088,AL QUSAIS IND. SECOND,القوز الصناعيه الثانيه,ند الشبا الثانيه,ند شما,القصيص الصناعيه الثانيه,0,0
+eng-ara,qen0089,AL QUSAIS IND. THIRD,القوز الثالثه,القوز الصناعيه الثالثه,القوز,القصيص الصناعيه الثالثه,0,0
+eng-ara,qen0090,AL RAFFA,الرفاعه,الصفا,الراس,الرفاعه,0,0
+eng-ara,qen0091,AL RAS,الراس,راس الخور,راس الخور,الراس,0,0
+eng-ara,qen0092,AL RASHIDIYA,الراشديه,الراشدية 1,الراشدية 1,الراشديه,0,0
+eng-ara,qen0093,AL RIGGA,النبغا,كلبا,الراس,الرقه,0,0
+eng-ara,qen0094,AL ROWAIYAH FIRST,الروية الأولى,الحبيه الاولى,القوز الرابعه,الروية الأولى,0,0
+eng-ara,qen0095,AL ROWAIYAH SECOND,الروية الثانية,الحبيه الثانية,ند الشبا الرابعه,الروية الثانية,0,0
+eng-ara,qen0096,AL ROWAIYAH THIRD,الرويه الثالثه,الراشدية 3,القوز الرابعه,الرويه الثالثه,0,0
+eng-ara,qen0097,AL SABKHA,السبخه,النبغا,النبغا,السبخه,0,0
+eng-ara,qen0098,AL SAFA FIRST,ند الشبا الاولى,الصفا الاولى,الصفا,الصفا الاولى,0,1
+eng-ara,qen0099,AL SAFA SECOND,ند الشبا الثانيه,لهباب الثانية,الصفا,الصفا الثانيه,0,0
+eng-ara,qen0100,AL SAFOUH FIRST,الصفوح الاولى,الحبيه الاولى,الحبيه السادسة,الصفوح الاولى,0,0
+eng-ara,qen0101,AL SAFOUH SECOND,الصفوح الثانيه,الحبيه الثانية,الحبيه السادسة,الصفوح الثانيه,0,0
+eng-ara,qen0102,AL SATWA,ند الشبا,سيح شعيب 3,طوى الصايغ,السطوه,0,0
+eng-ara,qen0103,AL SHINDAGHA,الشندغه,الشندغه غرب,الباغ,الشندغه,0,0
+eng-ara,qen0104,AL SOUQ AL KABEER,القوز,القفاي,السوق الكبير,السوق الكبير,1,0
+eng-ara,qen0105,AL THANYAH FIFTH,الثنيه الخامسة,الورقاء الخامسة,الثنيه الثانية,الثنيه الخامسة,0,0
+eng-ara,qen0106,AL THANYAH FIRST,الثنيه الأولى,الخيران الأولى,الثنيه الثانية,الثنيه الأولى,0,0
+eng-ara,qen0107,AL THANYAH FOURTH,الثنيه الرابعة,تلال الامارات الرابعه,الثنيه الثانية,الثنيه الرابعة,0,0
+eng-ara,qen0108,AL THANYAH SECOND,الثنيه الثانية,الخوانيج الثانية,الخوانيج الثانية,الثنيه الثانية,0,0
+eng-ara,qen0109,AL THANYAH THIRD,الثنيه الثالثة,القوز الثالثه,الثنيه الثانية,الثنيه الثالثة,0,0
+eng-ara,qen0110,AL TTAY,ابو هيل,تلال الامارات الرابعه,القفاي,الطي,0,0
+eng-ara,qen0111,AL TWAR FIFTH,الطوار الخامسة,الورقاء الخامسة,الطوار,الطوار الخامسة,0,0
+eng-ara,qen0112,AL TWAR FIRST,الطوار الاولى,العوير الأولى,الطوار,الطوار الاولى,0,0
+eng-ara,qen0113,AL TWAR FOURTH,الطوار الرابعة,المزهر الرابعة,الطوار,الطوار الرابعة,0,0
+eng-ara,qen0114,AL TWAR SECOND,الطوار الثانيه,العوير الثانية,الطوار,الطوار الثانيه,0,0
+eng-ara,qen0115,AL TWAR THIRD,الطوار الثالثه,المزهر الثالثة,الطوار,الطوار الثالثه,0,0
+eng-ara,qen0116,AL WAJEHA AL BAHRIAH,الفهيدى,البرشاء الثانيه,الواجهة البحرية,الواجهة البحرية,1,0
+eng-ara,qen0117,AL WARQA'A FIFTH,الورقاء الخامسة,الحبيه الخامسة,الشارقة,الورقاء الخامسة,0,0
+eng-ara,qen0118,AL WARQA'A FIRST,الورقاء الاولى,ورسان الاولى,الشارقة,الورقاء الاولى,0,0
+eng-ara,qen0119,AL WARQA'A FOURTH,المزهر الرابعة,الورقاء الرابعه,الشارقة,الورقاء الرابعه,0,1
+eng-ara,qen0120,AL WARQA'A SECOND,الورقاء الثانيه,ورسان الثانيه,الشارقة,الورقاء الثانيه,0,0
+eng-ara,qen0121,AL WARQA'A THIRD,المزهر الثالثة,الورقاء الثالثه,الشارقة,الورقاء الثالثه,0,1
+eng-ara,qen0122,AL WARQA`A FIFTH,الورقاء الخامسة,الحبيه الخامسة,الشارقة,الورقاء الخامسة,0,0
+eng-ara,qen0123,AL WARQA`A FIRST,الورقاء الاولى,ورسان الاولى,الشارقة,الورقاء الاولى,0,0
+eng-ara,qen0124,AL WARQA`A FOURTH,الورقاء الرابعه,المزهر الرابعة,الشارقة,الورقاء الرابعه,0,0
+eng-ara,qen0125,AL WARQA`A SECOND,الورقاء الثانيه,ند الشبا الثانيه,الشارقة,الورقاء الثانيه,0,0
+eng-ara,qen0126,AL WARQA`A THIRD,المزهر الثالثة,الورقاء الثالثه,الشارقة,الورقاء الثالثه,0,1
+eng-ara,qen0127,AL WASL,اللسيلى,تلال الامارات الرابعه,الوصل,الوصل,1,0
+eng-ara,qen0128,AL WOHOOSH,الوحوش,العشوش,العشوش,الوحوش,0,0
+eng-ara,qen0129,AL WUHEIDA,الفهيدى,الشندغه غرب,البدع,الوحيده,0,0
+eng-ara,qen0130,AL YALAYIS 1,اليلايس 1,اليلايس 4,اليلايس 4,اليلايس 1,0,0
+eng-ara,qen0131,AL YALAYIS 2,اليلايس 2,اليلايس 3,اليلايس 3,اليلايس 2,0,0
+eng-ara,qen0132,AL YALAYIS 3,اليلايس 3,اليلايس 4,اليلايس 4,اليلايس 3,0,0
+eng-ara,qen0133,AL YALAYIS 4,اليلايس 4,اليلايس 5,اليلايس 5,اليلايس 4,0,0
+eng-ara,qen0134,AL YALAYIS 5,اليلايس 5,اليلايس 4,اليلايس 4,اليلايس 5,0,0
+eng-ara,qen0135,AL YUFRAH 1,اليفره 1,اليفره 2,اليفره 2,اليفره 1,0,0
+eng-ara,qen0136,AL YUFRAH 2,اليفره 2,المزهر الثانيه,المزهر الثانيه,اليفره 2,0,0
+eng-ara,qen0137,AL YUFRAH 3,اليفره 3,المزهر الثالثة,المزهر الثالثة,اليفره 3,0,0
+eng-ara,qen0138,ALEYAS,اليلايس 1,اليلايس 3,العياص,العياص,1,0
+eng-ara,qen0139,AYAL NASIR,عيال ناصر,ابو هيل,ابو هيل,عيال ناصر,0,0
+eng-ara,qen0140,Aalia,اليلايس 1,الصفيا,العالية,العالية,1,0
+eng-ara,qen0141,Aamra,الحميرا,المرر,العامرة,العامرة,1,0
+eng-ara,qen0142,Abu Dhabi,أبو ظبي,دبي,أبو الأبيض,أبو ظبي,0,0
+eng-ara,qen0143,Abu Hail,ابو هيل,أبو الأبيض,أبو الأبيض,ابو هيل,0,0
+eng-ara,qen0144,Abul Abyad,ابو هيل,أبو الأبيض,أبو الأبيض,أبو الأبيض,0,0
+eng-ara,qen0145,Abul Abyadh,ابو هيل,أبو الأبيض,أبو الأبيض,أبو الأبيض,0,0
+eng-ara,qen0146,Abū Z̧aby,أبو الأبيض,أبو ظبي,زعبيل الاولى,أبو ظبي,0,1
+eng-ara,qen0147,Abū al Abyaḑ,أبو الأبيض,ابو هيل,ابو هيل,أبو الأبيض,0,0
+eng-ara,qen0148,Ajman,عجمان,الياسمين,الياسمين,عجمان,0,0
+eng-ara,qen0149,Ajman Industrial 1,عجمان الصناعية 1,عجمان الصناعية 2,عجمان,عجمان الصناعية 1,0,0
+eng-ara,qen0150,Ajman Industrial 2,عجمان الصناعية 2,عجمان الصناعية 1,عجمان,عجمان الصناعية 2,0,0
+eng-ara,qen0151,Al Ain,الياسمين,ام المؤمنين,العوير الأولى,العين,0,0
+eng-ara,qen0152,Al Asbaq,ام سقيم,لهباب,العسبق,العسبق,1,0
+eng-ara,qen0153,Al Athbah,لهباب,الحضيبه,ند الشبا الرابعه,العذبة,0,0
+eng-ara,qen0154,Al Aweer First,العوير الأولى,المزهر الاولى,خور فكان,العوير الأولى,0,0
+eng-ara,qen0155,Al Aweer Second,العوير الثانية,المزهر الثانيه,بور سعيد,العوير الثانية,0,0
+eng-ara,qen0156,Al Baagh,الباغ,أبو الأبيض,أبو الأبيض,الباغ,0,0
+eng-ara,qen0157,Al Bada,ند الشبا,البدع,الباهية,البدع,0,1
+eng-ara,qen0158,Al Baharna,البحارنه,معشره البحارنه,الباهية,البحارنه,0,0
+eng-ara,qen0159,Al Baraha,برج خليفة,البرشاء,الباهية,البراحه,0,0
+eng-ara,qen0160,Al Barsha,البرشاء,البرشاء الاولى,البرشاء الاولى,البرشاء,0,0
+eng-ara,qen0161,Al Barsha First,البرشاء الاولى,البرشاء جنوب الاولى,البرشاء,البرشاء الاولى,0,0
+eng-ara,qen0162,Al Barsha Second,البرشاء الثانيه,البرشاء جنوب الثانية,البرشاء,البرشاء الثانيه,0,0
+eng-ara,qen0163,Al Barsha South Fifth,البرشاء جنوب الخامسة,البرشاء جنوب الرابعة,البرشاء,البرشاء جنوب الخامسة,0,0
+eng-ara,qen0164,Al Barsha South Fourth,البرشاء جنوب الرابعة,القوز الرابعه,البرشاء,البرشاء جنوب الرابعة,0,0
+eng-ara,qen0165,Al Barsha Third,البرشاء الثالثه,البرشاء جنوب الثالثة,البرشاء,البرشاء الثالثه,0,0
+eng-ara,qen0166,Al Barshaa South First,البرشاء جنوب الاولى,البرشاء جنوب الثانية,البرشاء,البرشاء جنوب الاولى,0,0
+eng-ara,qen0167,Al Barshaa South Second,البرشاء جنوب الثانية,البرشاء جنوب الاولى,البرشاء,البرشاء جنوب الثانية,0,0
+eng-ara,qen0168,Al Barshaa South Third,البرشاء جنوب الثالثة,البرشاء الثالثه,البرشاء,البرشاء جنوب الثالثة,0,0
+eng-ara,qen0169,Al Buteen,ابو هيل,أبو الأبيض,البرشاء,البطين,0,0
+eng-ara,qen0170,Al Dhagaya,الضغايه,القفاي,سيح الدحل,الضغايه,0,0
+eng-ara,qen0171,Al Eyas,اليلايس 1,اليلايس 4,العياص,العياص,1,0
+eng-ara,qen0172,Al Faga'A,القفاي,الفجيرة,الفقع,الفقع,1,0
+eng-ara,qen0173,Al Fahidi,الفهيدى,الفجيرة,الفقع,الفهيدى,0,0
+eng-ara,qen0174,Al Fujayrah,الفجيرة,الفهيدى,يراح,الفجيرة,0,0
+eng-ara,qen0175,Al Garhoud,القرهود,الشندغه,المناره,القرهود,0,0
+eng-ara,qen0176,Al Goze First,القوز الاولى,المزهر الاولى,الصفا الاولى,القوز الاولى,0,0
+eng-ara,qen0177,Al Goze Fourth,القوز الرابعه,المزهر الرابعة,سوق المخايطه,القوز الرابعه,0,0
+eng-ara,qen0178,Al Goze Industrial First,القوز الصناعيه الاولى,جبل على الصناعية الأولى,الفقع,القوز الصناعيه الاولى,0,0
+eng-ara,qen0179,Al Goze Industrial Fourth,القوز الصناعيه الرابعه,القصيص الصناعيه الرابعه,الفقع,القوز الصناعيه الرابعه,0,0
+eng-ara,qen0180,Al Goze Industrial Second,القوز الصناعيه الثانيه,جبل علي الصناعية الثانية,ند الشبا,القوز الصناعيه الثانيه,0,0
+eng-ara,qen0181,Al Goze Industrial Third,القوز الصناعيه الثالثه,جبل علي الصناعية الثالثة,الثنيه الثانية,القوز الصناعيه الثالثه,0,0
+eng-ara,qen0182,Al Goze Third,القوز الثالثه,المزهر الثالثة,الثنيه الثانية,القوز الثالثه,0,0
+eng-ara,qen0183,Al Hamriya,الحميرا,الحمريه,العامرة,الحمريه,0,1
+eng-ara,qen0184,Al Hamriya Port,ميناء الحمريه,ميناء جبل علي,العامرة,ميناء الحمريه,0,0
+eng-ara,qen0185,Al Hathmah,الحثمة,لهباب,لهباب,الحثمة,0,0
+eng-ara,qen0186,Al Hebiah Fifth,الحبيه الخامسة,الثنيه الخامسة,سوق المخايطه,الحبيه الخامسة,0,0
+eng-ara,qen0187,Al Hebiah First,الحبيه الاولى,لهباب الاولى,القوز الرابعه,الحبيه الاولى,0,0
+eng-ara,qen0188,Al Hebiah Fourth,الحبيه الرابعة,المزهر الرابعة,سوق المخايطه,الحبيه الرابعة,0,0
+eng-ara,qen0189,Al Hebiah Second,لهباب الثانية,الحبيه الثانية,ند الحمر,الحبيه الثانية,0,1
+eng-ara,qen0190,Al Hebiah Sixth,الحبيه السادسة,المنامة 6,سوق المخايطه,الحبيه السادسة,0,0
+eng-ara,qen0191,Al Hebiah Third,الحبية الثالثة,ند الشبا الثالثه,الحبيه الثانية,الحبية الثالثة,0,0
+eng-ara,qen0192,Al Hlew 1,لهباب الاولى,سيح شعيب 1,الحليو 1,الحليو 1,1,0
+eng-ara,qen0193,Al Hlew 2,لهباب الثانية,اليلايس 2,الحليو 2,الحليو 2,1,0
+eng-ara,qen0194,Al Hudaiba,لهباب,الفهيدى,حدائق الشيخ محمد بن راشد,الحضيبه,0,0
+eng-ara,qen0195,Al Jadaf,الجداف,العياص,العياص,الجداف,0,0
+eng-ara,qen0196,Al Jafliya,الجافليه,القفاي,القفاي,الجافليه,0,0
+eng-ara,qen0197,Al Karama,الكرامه,الحميرا,الحميرا,الكرامه,0,0
+eng-ara,qen0198,Al Khabeesi,الخبيصى,القفاي,الثنيه الخامسة,الخبيصى,0,0
+eng-ara,qen0199,Al Khairan First,الخيران الأولى,ورسان الاولى,الخيران,الخيران الأولى,0,0
+eng-ara,qen0200,Al Khairan Second,الخيران الثانية,ورسان الثانيه,الخيران,الخيران الثانية,0,0
+eng-ara,qen0201,Al Khawaneej,القفاي,الفهيدى,الخوانيج,الخوانيج,1,0
+eng-ara,qen0202,Al Khawaneej First,القوز الاولى,جبل علي الأولى,الخوانيج,الخوانيج الأولى,0,0
+eng-ara,qen0203,Al Khawaneej Second,اليلايس 2,جبل علي الثانية,الخوانيج,الخوانيج الثانية,0,0
+eng-ara,qen0204,Al Kheeran,الخيران,الخيران الأولى,الخيران الأولى,الخيران,0,0
+eng-ara,qen0205,Al Kifaf,القفاي,نايف,الكفاف,الكفاف,1,0
+eng-ara,qen0206,Al Layan 2,الليان 2,اليلايس 2,اليلايس 2,الليان 2,0,0
+eng-ara,qen0207,Al Layan1,الليان1,الليان 2,الليان 2,الليان1,0,0
+eng-ara,qen0208,Al Lusaily,اللسيلى,ابو هيل,الليان 2,اللسيلى,0,0
+eng-ara,qen0209,Al Maha,المها,ند الشبا,رماح,المها,0,0
+eng-ara,qen0210,Al Mamzer,الممزر,المزهر,معيصم الأول,الممزر,0,0
+eng-ara,qen0211,Al Manara,المناره,المنامة 1,المنامة 1,المناره,0,0
+eng-ara,qen0212,Al Mararr,المرر,المرر الجديد,المرر الجديد,المرر,0,0
+eng-ara,qen0213,Al Marmoom,ام رمول,المرموم,معيصم الأول,المرموم,0,1
+eng-ara,qen0214,Al Merkadh,الفقع,المرقبات,المركاض,المركاض,1,0
+eng-ara,qen0215,Al Meryal,المريال,مرييل,مرييل,المريال,0,0
+eng-ara,qen0216,Al Mizhar,المزهر,المزهر الاولى,برج نهار,المزهر,0,0
+eng-ara,qen0217,Al Mizhar First,المزهر الاولى,الخيران الأولى,خور فكان,المزهر الاولى,0,0
+eng-ara,qen0218,Al Mizhar Second,المزهر الثانيه,المزهر الثالثة,بور سعيد,المزهر الثانيه,0,0
+eng-ara,qen0219,Al Mizhar Third,المزهر الثالثة,القوز الثالثه,برج نهار,المزهر الثالثة,0,0
+eng-ara,qen0220,Al Murqabat,المرقبات,مرقب,مرقب,المرقبات,0,0
+eng-ara,qen0221,Al Musalla (Dubai),المصلى - دبي,مجمع دبي للاستثمار الاول,رقعه مسالى,المصلى - دبي,0,0
+eng-ara,qen0222,Al Muteena,المويهات 1,المويهات 3,ام المؤمنين,المطينه,0,0
+eng-ara,qen0223,Al Nahda First,النهده الاولى,ند الشبا الاولى,النعيمية 1,النهده الاولى,0,0
+eng-ara,qen0224,Al Nahda Second,ند الشبا الثانيه,لهباب الثانية,النعيمية 1,النهده الثانيه,0,0
+eng-ara,qen0225,Al Oshoosh,الوحوش,العشوش,العشوش,العشوش,0,0
+eng-ara,qen0226,Al Qaffay,القفاي,الفهيدى,الفهيدى,القفاي,0,0
+eng-ara,qen0227,Al Qaffāy,القفاي,الفهيدى,الفهيدى,القفاي,0,0
+eng-ara,qen0228,Al Qafāy,القفاي,الفهيدى,الفهيدى,القفاي,0,0
+eng-ara,qen0229,Al Qoaz,القوز,الزوراء,الزوراء,القوز,0,0
+eng-ara,qen0230,Al Qusais Industrial Fifth,القصيص الصناعيه الخامسه,القوز الصناعيه الرابعه,الفقع,القصيص الصناعيه الخامسه,0,0
+eng-ara,qen0231,Al Qusais Industrial First,القوز الصناعيه الاولى,القصيص الصناعيه الاولى,الفقع,القصيص الصناعيه الاولى,0,1
+eng-ara,qen0232,Al Qusais Industrial Fourth,القوز الصناعيه الرابعه,القصيص الصناعيه الرابعه,الفقع,القصيص الصناعيه الرابعه,0,1
+eng-ara,qen0233,Al Qusais Industrial Second,القوز الصناعيه الثانيه,جبل علي الصناعية الثانية,ند الشبا,القصيص الصناعيه الثانيه,0,0
+eng-ara,qen0234,Al Qusais Industrial Third,القوز الصناعيه الثالثه,جبل علي الصناعية الثالثة,القوز الثالثه,القصيص الصناعيه الثالثه,0,0
+eng-ara,qen0235,Al Qusais Old,المرر القديم,القصيص القديمة,القوز,القصيص القديمة,0,1
+eng-ara,qen0236,Al Raffa,الصفا,ند الشبا,الراس,الرفاعه,0,0
+eng-ara,qen0237,Al Ras,الراس,راس الخور,راس الخور,الراس,0,0
+eng-ara,qen0238,Al Rashidiya,الراشديه,الراشدية 1,الراشدية 1,الراشديه,0,0
+eng-ara,qen0239,Al Rega,الباغ,الراس,الراس,الرقه,0,0
+eng-ara,qen0240,Al Rowaiyah First,الروية الأولى,الحبيه الاولى,القوز الرابعه,الروية الأولى,0,0
+eng-ara,qen0241,Al Rowaiyah Second,الروية الثانية,العوير الثانية,ند الشبا الرابعه,الروية الثانية,0,0
+eng-ara,qen0242,Al Rowaiyah Third,الحبية الثالثة,الرويه الثالثه,القوز الرابعه,الرويه الثالثه,0,1
+eng-ara,qen0243,Al Ruwayyah,الراشديه,الرفاعه,القوز الرابعه,الرويه,0,0
+eng-ara,qen0244,Al Sabkha,السبخه,النبغا,النبغا,السبخه,0,0
+eng-ara,qen0245,Al Safaa,القفاي,الصفيا,الرفاعه,الصفا,0,0
+eng-ara,qen0246,Al Saffa First,ند الشبا الاولى,الصفا الاولى,الصفا,الصفا الاولى,0,1
+eng-ara,qen0247,Al Saffa Second,ند الشبا الثانيه,معيصم الثانية,الصفا,الصفا الثانيه,0,0
+eng-ara,qen0248,Al Safouh First,الحبيه الاولى,الصفوح الاولى,الحبيه السادسة,الصفوح الاولى,0,1
+eng-ara,qen0249,Al Safouh Second,الصفوح الثانيه,الحبيه الثانية,الحبيه السادسة,الصفوح الثانيه,0,0
+eng-ara,qen0250,Al Sanaiyya,الراشديه,الفهيدى,الحبيه السادسة,الصناعيه,0,0
+eng-ara,qen0251,Al Satwa,ند الشبا,سيح شعيب 3,طوى الصايغ,السطوه,0,0
+eng-ara,qen0252,Al Sil‘,ام السلي,ام الشيف,الصفا,السلع,0,0
+eng-ara,qen0253,Al Suq Al Kabeer,القوز,القوز الرابعه,السوق الكبير,السوق الكبير,1,0
+eng-ara,qen0254,Al Thanayah Fourth,تلال الامارات الرابعه,الثنيه الرابعة,الثنيه الثانية,الثنيه الرابعة,0,1
+eng-ara,qen0255,Al Thanyah Fifth,الثنيه الخامسة,الطوار الخامسة,الثنيه الثانية,الثنيه الخامسة,0,0
+eng-ara,qen0256,Al Thanyah First,الثنيه الأولى,الخيران الأولى,الثنيه الثانية,الثنيه الأولى,0,0
+eng-ara,qen0257,Al Thanyah Second,الثنيه الثانية,الخوانيج الثانية,الخوانيج الثانية,الثنيه الثانية,0,0
+eng-ara,qen0258,Al Thanyah Third,الثنيه الثالثة,القوز الثالثه,الثنيه الثانية,الثنيه الثالثة,0,0
+eng-ara,qen0259,Al Ttay,ابو هيل,الشندغه,القفاي,الطي,0,0
+eng-ara,qen0260,Al Twar First,الطوار الاولى,المزهر الاولى,الطوار,الطوار الاولى,0,0
+eng-ara,qen0261,Al Twar Fourth,الطوار الرابعة,المزهر الرابعة,الطوار,الطوار الرابعة,0,0
+eng-ara,qen0262,Al Twar Second,الطوار الثانيه,العوير الثانية,الطوار,الطوار الثانيه,0,0
+eng-ara,qen0263,Al Twar Third,المزهر الثالثة,الطوار الثالثه,الطوار,الطوار الثالثه,0,1
+eng-ara,qen0264,Al Waheda,الفهيدى,الراشديه,البدع,الوحيده,0,0
+eng-ara,qen0265,Al Wajehah Al Bhariyah,البرشاء,البرشاء الاولى,البحارنه,الواجهة البحرية,0,0
+eng-ara,qen0266,Al Warqa Fifth,الورقاء الخامسة,الطوار الخامسة,الشارقة,الورقاء الخامسة,0,0
+eng-ara,qen0267,Al Warqa First,ورسان الاولى,الخيران الأولى,الشارقة,الورقاء الاولى,0,0
+eng-ara,qen0268,Al Warqa Fourth,القوز الرابعه,المزهر الرابعة,الشارقة,الورقاء الرابعه,0,0
+eng-ara,qen0269,Al Warqa Second,ورسان الثانيه,لهباب الثانية,الشارقة,الورقاء الثانيه,0,0
+eng-ara,qen0270,Al Warqa Third,القوز الثالثه,ورسان الثالثه,الشارقة,الورقاء الثالثه,0,0
+eng-ara,qen0271,Al Warsan First,ورسان الاولى,الخيران الأولى,الخيران الأولى,ورسان الاولى,0,0
+eng-ara,qen0272,Al Warsan Second,ورسان الثانيه,ورسان الثالثه,ورسان الاولى,ورسان الثانيه,0,0
+eng-ara,qen0273,Al Warsan Third,ورسان الثالثه,المرموم الثالثة,ورسان الثانيه,ورسان الثالثه,0,0
+eng-ara,qen0274,Al Wasl,اللسيلى,ابو هيل,الوصل,الوصل,1,0
+eng-ara,qen0275,Al Wohoosh,الوحوش,العشوش,العشوش,الوحوش,0,0
+eng-ara,qen0276,Al Yas,جزيرة ياس,اليلايس 1,الياسمين,سير بني ياس,0,0
+eng-ara,qen0277,Al Yelayiss 1,اليلايس 1,اليلايس 4,اليلايس 4,اليلايس 1,0,0
+eng-ara,qen0278,Al Yelayiss 2,اليلايس 2,اليلايس 3,اليلايس 3,اليلايس 2,0,0
+eng-ara,qen0279,Al Yelayiss 3,اليلايس 3,اليلايس 4,اليلايس 4,اليلايس 3,0,0
+eng-ara,qen0280,Al Yelayiss 4,اليلايس 4,اليلايس 5,اليلايس 5,اليلايس 4,0,0
+eng-ara,qen0281,Al Yelayiss 5,اليلايس 5,اليلايس 4,اليلايس 4,اليلايس 5,0,0
+eng-ara,qen0282,Al Yufrah 1,اليفره 1,اليفره 2,اليفره 2,اليفره 1,0,0
+eng-ara,qen0283,Al Yufrah 2,اليفره 2,المزهر الثانيه,المزهر الثانيه,اليفره 2,0,0
+eng-ara,qen0284,Al Yufrah 3,اليفره 3,المزهر الثالثة,المزهر الثالثة,اليفره 3,0,0
+eng-ara,qen0285,Al Yufrah 4,اليفره 4,المزهر الرابعة,المزهر الرابعة,اليفره 4,0,0
+eng-ara,qen0286,Al Zaroob,الزروب,لهباب,الزاهية,الزروب,0,0
+eng-ara,qen0287,Al ‘Ayn,ام المؤمنين,الياسمين,العين,العين,1,0
+eng-ara,qen0288,Al-Aweer,العوير,العوير الأولى,العوير الأولى,العوير,0,0
+eng-ara,qen0289,Al-Baloosh,الوحوش,البلوش,الباهية,البلوش,0,1
+eng-ara,qen0290,Al-Bastakiyah,البستكيه,الراشديه,الباهية,البستكيه,0,0
+eng-ara,qen0291,Al-Cornich,الكورنيش,كورنيش ديره,الصفا الاولى,الكورنيش,0,0
+eng-ara,qen0292,Al-Dzahiyyah Al-Jadeedah,الفهيدى,الراشديه,الضاحيه الجديده,الضاحيه الجديده,1,0
+eng-ara,qen0293,Al-Muhaisnah North,محيصنه شمال,المويهات 3,ام المؤمنين,محيصنه شمال,0,0
+eng-ara,qen0294,Al-Murar Jadeed,الفهيدى,المرر,ام المؤمنين,المرر الجديد,0,0
+eng-ara,qen0295,Al-Murar Qadeem,المرر,ند الحمر,ام المؤمنين,المرر القديم,0,0
+eng-ara,qen0296,Al-Musalla (Deira),المصلى - ديرة,السوق الكبير - ديرة,السوق الكبير - ديرة,المصلى - ديرة,0,0
+eng-ara,qen0297,Al-Mustashfa West,الشندغه غرب,الرقه غرب,المستشفى غرب,المستشفى غرب,1,0
+eng-ara,qen0298,Al-Nabgha,النبغا,النخل,النخل,النبغا,0,0
+eng-ara,qen0299,Al-Nahdah,النهده,النهده الاولى,النعيمية 1,النهده,0,0
+eng-ara,qen0300,Al-Nakhal,النخل,نخلة جبل علي,النعيمية 1,النخل,0,0
+eng-ara,qen0301,Al-Qiyadah,الفهيدى,الراشديه,القياده,القياده,1,0
+eng-ara,qen0302,Al-Raulah,الروله,الراشديه,القوز الرابعه,الروله,0,0
+eng-ara,qen0303,Al-Riqqa East,الرقه شرق,الرقه غرب,الورقاء الرابعه,الرقه شرق,0,0
+eng-ara,qen0304,Al-Riqqa West,الرقه غرب,الرقه شرق,الورقاء الرابعه,الرقه غرب,0,0
+eng-ara,qen0305,Al-Safiyyah,الصفيه,الصفيا,الحبيه السادسة,الصفيه,0,0
+eng-ara,qen0306,Al-Shumaal,ام رمول,المريال,العالية,الشمال,0,0
+eng-ara,qen0307,Al-Souq Al Kabeer (Deira),السوق الكبير - ديرة,المصلى - ديرة,المصلى - ديرة,السوق الكبير - ديرة,0,0
+eng-ara,qen0308,Al-Souq Al-Muqayatah,سوق المخايطه,المويهات 1,ام المؤمنين,سوق المخايطه,0,0
+eng-ara,qen0309,Al-Tawar,الطوار,تلال الامارات الرابعه,تلال الامارات الرابعه,الطوار,0,0
+eng-ara,qen0310,Al-Zarouniyyah,الزرعونيه,الراشديه,الزاهية,الزرعونيه,0,0
+eng-ara,qen0311,Almarmum First,المرموم الاولى,المزهر الاولى,دلما,المرموم الاولى,0,0
+eng-ara,qen0312,Almarmum Third,المرموم الثالثة,المزهر الثالثة,دلما,المرموم الثالثة,0,0
+eng-ara,qen0313,Almeydan,الفهيدى,الياسمين,الميدان,الميدان,1,0
+eng-ara,qen0314,Anakhali,نخلي,النخل,هور العنز,نخلي,0,0
+eng-ara,qen0315,Ar Ruways,ام رمول,الرويس,اليلايس 2,الرويس,0,1
+eng-ara,qen0316,Ar Ruwways,ام رمول,هور العنز,اليلايس 2,الرويس,0,0
+eng-ara,qen0317,Ar Ru’ays,الراشديه,الرويس,العياص,الرويس,0,1
+eng-ara,qen0318,As Sila‘,ام السلي,اللسيلى,العسبق,السلع,0,0
+eng-ara,qen0319,As Sil‘,ام السلي,سير بني ياس,العسبق,السلع,0,0
+eng-ara,qen0320,Ash Shāriqah,الراشديه,الشارقة,العشوش,الشارقة,0,1
+eng-ara,qen0321,Az Zarqā’,زركوه,الراشديه,الشارقة,زركوه,0,0
+eng-ara,qen0322,BU KADRA,ند راشد,بوكدرة,بوكدرة,بوكدرة,0,0
+eng-ara,qen0323,BURJ KHALIFA,برج خليفة,برج نهار,برج نهار,برج خليفة,0,0
+eng-ara,qen0324,BUSINESS BAY,الواجهة البحرية,القوز الصناعيه الثانيه,القفاي,الخليج التجارى,0,0
+eng-ara,qen0325,Bahya,الباهية,الصفيا,الصفيا,الباهية,0,0
+eng-ara,qen0326,Bukadra,بوكدرة,معشره البحارنه,معشره البحارنه,بوكدرة,0,0
+eng-ara,qen0327,Bur Dubai,بر دبى,دبي,دبي,بر دبى,0,0
+eng-ara,qen0328,Burj Khalifa,برج خليفة,برج نهار,برج نهار,برج خليفة,0,0
+eng-ara,qen0329,Burj Nahar,برج نهار,برج خليفة,برج خليفة,برج نهار,0,0
+eng-ara,qen0330,Business Bay,الواجهة البحرية,راس الخور الصناعيه الثانيه,القفاي,الخليج التجارى,0,0
+eng-ara,qen0331,CORNICHE DEIRA,كورنيش ديره,الكورنيش,جزيرة جميرا الأولى,كورنيش ديره,0,0
+eng-ara,qen0332,Cornich Deira,كورنيش ديره,الكورنيش,الكورنيش,كورنيش ديره,0,0
+eng-ara,qen0333,DUBAI INT'L AIRPORT,مطار دبي الدولي,دبي,دبي,مطار دبي الدولي,0,0
+eng-ara,qen0334,DUBAI INT`L AIRPORT,مطار دبي الدولي,دبي,دبي,مطار دبي الدولي,0,0
+eng-ara,qen0335,DUBAI INVESTMENT PARK FIRST,مجمع دبي للاستثمار الاول,مجمع دبي للاستثمار الثاني,دبي,مجمع دبي للاستثمار الاول,0,0
+eng-ara,qen0336,DUBAI INVESTMENT PARK SECOND,مجمع دبي للاستثمار الثاني,مجمع دبي للاستثمار الاول,دبي,مجمع دبي للاستثمار الثاني,0,0
+eng-ara,qen0337,Dalmah,دلما,رماح,داس,دلما,0,0
+eng-ara,qen0338,Dalmā,دلما,كلبا,كلبا,دلما,0,0
+eng-ara,qen0339,Dubai,دبي,مدينة دبي الملاحية,مدينة دبي الملاحية,دبي,0,0
+eng-ara,qen0340,Dubai International Airport,مطار دبي الدولي,دبي,دبي,مطار دبي الدولي,0,0
+eng-ara,qen0341,Dubai Investment Park First,مجمع دبي للاستثمار الاول,مجمع دبي للاستثمار الثاني,دبي,مجمع دبي للاستثمار الاول,0,0
+eng-ara,qen0342,Dubai Investment Park Second,مجمع دبي للاستثمار الثاني,مجمع دبي للاستثمار الاول,دبي,مجمع دبي للاستثمار الثاني,0,0
+eng-ara,qen0343,Dubayy,أبو ظبي,بر دبى,دبي,دبي,1,0
+eng-ara,qen0344,Dās,داس,الراس,الراس,داس,0,0
+eng-ara,qen0345,EL LESAILIY,اليلايس 4,اليلايس 1,الليان 2,اللسيلى,0,0
+eng-ara,qen0346,ENKHALI,نخلي,النخل,النخل,نخلي,0,0
+eng-ara,qen0347,El Ain,الياسمين,ام المؤمنين,العوير الأولى,العين,0,0
+eng-ara,qen0348,Emirates Hills Fourth,تلال الامارات الرابعه,المزهر الرابعة,سوق المخايطه,تلال الامارات الرابعه,0,0
+eng-ara,qen0349,Eyal Nasser,عيال ناصر,العياص,العياص,عيال ناصر,0,0
+eng-ara,qen0350,Festival City First,مدينة المهرجان الأولى,جبل على الصناعية الأولى,الطي,مدينة المهرجان الأولى,0,0
+eng-ara,qen0351,Fujaira,الفجيرة,الحميرا,جزيرة جميرا الأولى,الفجيرة,0,0
+eng-ara,qen0352,Fujairah,الفجيرة,الحميرا,يراح,الفجيرة,0,0
+eng-ara,qen0353,Fujayrah,الفجيرة,الفهيدى,يراح,الفجيرة,0,0
+eng-ara,qen0354,Fujeira,الفجيرة,العوير,جزيرة جميرا الأولى,الفجيرة,0,0
+eng-ara,qen0355,GHADEER AL TAIR,غدير الطير,العوير,العوير,غدير الطير,0,0
+eng-ara,qen0356,GHADEER BARASHY,غدير براشي,غدير الطير,غدير الطير,غدير براشي,0,0
+eng-ara,qen0357,GRAYTEESAH,العياص,قريطيسه,سوق المخايطه,قريطيسه,0,1
+eng-ara,qen0358,Gaffai,القفاي,الجافليه,غدير الطير,القفاي,0,0
+eng-ara,qen0359,Ghadeer Al tair,غدير الطير,العوير,العوير,غدير الطير,0,0
+eng-ara,qen0360,Ghadeer Barashy,غدير براشي,غدير الطير,غدير الطير,غدير براشي,0,0
+eng-ara,qen0361,Grayteesah,العياص,قريطيسه,سوق المخايطه,قريطيسه,0,1
+eng-ara,qen0362,HADAEQ SHEIKH MOHAMMED BIN RASHID,حدائق الشيخ محمد بن راشد,محمد بن زايد 2,محمد بن زايد 2,حدائق الشيخ محمد بن راشد,0,0
+eng-ara,qen0363,HATTA,حتا,كلبا,كلبا,حتا,0,0
+eng-ara,qen0364,HEFAIR,حفير,القفاي,حتا,حفير,0,0
+eng-ara,qen0365,HESSYAN FIRST,الخيران الأولى,حصيان الاولى,حصيان الاولى,حصيان الاولى,0,0
+eng-ara,qen0366,HESSYAN SECOND,حصيان الثانية,الزاهية 2,حصيان الاولى,حصيان الثانية,0,0
+eng-ara,qen0367,HOR AL ANZ,هور العنز,هور العنز شرق,هور العنز شرق,هور العنز,0,0
+eng-ara,qen0368,HOR AL ANZ EAST,هور العنز شرق,هور العنز,هور العنز,هور العنز شرق,0,0
+eng-ara,qen0369,Hadaeq Sheikh Mohammed Bin Rashid,حدائق الشيخ محمد بن راشد,محمد بن زايد 2,محمد بن زايد 2,حدائق الشيخ محمد بن راشد,0,0
+eng-ara,qen0370,Hafair,حفير,العوير,حتا,حفير,0,0
+eng-ara,qen0371,Hatta,حتا,الصفا,الصفا,حتا,0,0
+eng-ara,qen0372,Hessyan First,حصيان الاولى,الخيران الأولى,الخيران الأولى,حصيان الاولى,0,0
+eng-ara,qen0373,Hessyan Second,حصيان الثانية,الزاهية 2,حصيان الاولى,حصيان الثانية,0,0
+eng-ara,qen0374,Hor Al Anz,هور العنز,هور العنز شرق,هور العنز شرق,هور العنز,0,0
+eng-ara,qen0375,Hor Al Anz East,هور العنز شرق,هور العنز,هور العنز,هور العنز شرق,0,0
+eng-ara,qen0376,Humaideya 1,الحميدية 1,الحميدية 2,الراشدية 1,الحميدية 1,0,0
+eng-ara,qen0377,Humaideya 2,الحميدية 2,الزاهية 2,الراشدية 2,الحميدية 2,0,0
+eng-ara,qen0378,Island 2,جزيرة 2,المنامة 2,مدينة هند 2,جزيرة 2,0,0
+eng-ara,qen0379,JABAL ALI FIRST,جبل علي الأولى,زعبيل الاولى,الجافليه,جبل علي الأولى,0,0
+eng-ara,qen0380,JABAL ALI INDUSTRIAL FIRST,جبل على الصناعية الأولى,جبل علي الصناعية الثانية,الجافليه,جبل على الصناعية الأولى,0,0
+eng-ara,qen0381,JABAL ALI INDUSTRIAL SECOND,جبل علي الصناعية الثانية,القصيص الصناعيه الثانيه,الجافليه,جبل علي الصناعية الثانية,0,0
+eng-ara,qen0382,JABAL ALI INDUSTRIAL THIRD,جبل علي الصناعية الثالثة,القوز الصناعيه الثالثه,الجافليه,جبل علي الصناعية الثالثة,0,0
+eng-ara,qen0383,JABAL ALI SECOND,جبل علي الثانية,جبل علي الصناعية الثانية,الجافليه,جبل علي الثانية,0,0
+eng-ara,qen0384,JABAL ALI THIRD,جبل علي الثالثة,جبل علي الصناعية الثالثة,الجافليه,جبل علي الثالثة,0,0
+eng-ara,qen0385,JUMEIRA BAY,الحميرا,جميرا,القفاي,جزيرة 2,0,0
+eng-ara,qen0386,JUMEIRA FIRST,جميرا الاولى,العوير الأولى,جميرا,جميرا الاولى,0,0
+eng-ara,qen0387,JUMEIRA ISLAND 2,جزيرة 2,جزيرة جميرا الثانية,مدينة هند 2,جزيرة جميرا الثانية,0,1
+eng-ara,qen0388,JUMEIRA SECOND,العوير الثانية,جميرا الثانيه,جميرا,جميرا الثانيه,0,1
+eng-ara,qen0389,JUMEIRA THIRD,جميرا الثالثه,المزهر الثالثة,جميرا,جميرا الثالثه,0,0
+eng-ara,qen0390,Jabal Ali,عيال ناصر,زعبيل الاولى,الجافليه,جبل على,0,0
+eng-ara,qen0391,Jabal Ali First,جبل علي الأولى,زعبيل الاولى,الجافليه,جبل علي الأولى,0,0
+eng-ara,qen0392,Jabal Ali Industrial First,جبل على الصناعية الأولى,جبل علي الصناعية الثانية,الجافليه,جبل على الصناعية الأولى,0,0
+eng-ara,qen0393,Jabal Ali Industrial Second,جبل علي الصناعية الثانية,القصيص الصناعيه الثانيه,الجافليه,جبل علي الصناعية الثانية,0,0
+eng-ara,qen0394,Jabal Ali Industrial Third,جبل علي الصناعية الثالثة,القوز الصناعيه الثالثه,الجافليه,جبل علي الصناعية الثالثة,0,0
+eng-ara,qen0395,Jabal Ali Second,جبل علي الثانية,زعبيل الثانيه,الجافليه,جبل علي الثانية,0,0
+eng-ara,qen0396,Jabal Ali Third,جبل علي الثالثة,جبل علي الصناعية الثالثة,الجافليه,جبل علي الثالثة,0,0
+eng-ara,qen0397,Jezirat Yas,جزيرة ياس,العامرة,العامرة,سير بني ياس,0,0
+eng-ara,qen0398,Jumeira Island 2,جزيرة 2,جزيرة جميرا الثانية,مدينة هند 2,جزيرة جميرا الثانية,0,1
+eng-ara,qen0399,Jumeira Island First,جزيرة جميرا الأولى,جميرا الاولى,السلع,جزيرة جميرا الأولى,0,0
+eng-ara,qen0400,Jumeirah,عجمان,جميرا,يراح,جميرا,0,1
+eng-ara,qen0401,Jumeirah First,جميرا الاولى,المزهر الاولى,يراح,جميرا الاولى,0,0
+eng-ara,qen0402,Jumeirah Second,العوير الثانية,جزيرة جميرا الثانية,يراح,جميرا الثانيه,0,0
+eng-ara,qen0403,Jumeirah Third,المزهر الثالثة,جميرا الثالثه,يراح,جميرا الثالثه,0,1
+eng-ara,qen0404,Jurf 1,الجرف 1,الجرف الصناعية 1,الجرف الصناعية 1,الجرف 1,0,0
+eng-ara,qen0405,Jurf 2,الجرف 2,الجرف الصناعية 2,الجرف الصناعية 2,الجرف 2,0,0
+eng-ara,qen0406,Jurf Industrial 1,الجرف الصناعية 1,الجرف الصناعية 2,النخيل 1,الجرف الصناعية 1,0,0
+eng-ara,qen0407,Jurf Industrial 2,الجرف الصناعية 2,الجرف الصناعية 3,النخيل 2,الجرف الصناعية 2,0,0
+eng-ara,qen0408,Jurf Industrial 3,الجرف الصناعية 3,الجرف الصناعية 2,الجرف الصناعية 2,الجرف الصناعية 3,0,0
+eng-ara,qen0409,Juzur al 'Alam,المزهر,ام رمول,جبل على,جزر العالم,0,0
+eng-ara,qen0410,Kafāi,القفاي,الصفيا,كلبا,القفاي,0,0
+eng-ara,qen0411,Kafāy,القفاي,الصفيا,الصفيا,القفاي,0,0
+eng-ara,qen0412,Kalbah,كلبا,لهباب,لهباب,كلبا,0,0
+eng-ara,qen0413,Kalbā,كلبا,الصفا,الصفا,كلبا,0,0
+eng-ara,qen0414,Khawr Fakkān,القفاي,الفقع,خور فكان,خور فكان,1,0
+eng-ara,qen0415,Khor Fakhan,جزر الكون,هور العنز شرق,خور فكان,خور فكان,1,0
+eng-ara,qen0416,Khor Fakkan,جزر الكون,الفقع,خور فكان,خور فكان,1,0
+eng-ara,qen0417,Khor al Fakhan,جزر الكون,القفاي,خور فكان,خور فكان,1,0
+eng-ara,qen0418,Khor al Fakkan,جزر الكون,الفقع,خور فكان,خور فكان,1,0
+eng-ara,qen0419,Khorfakan,البحارنه,مرقب,خور فكان,خور فكان,1,0
+eng-ara,qen0420,LE HEMAIRA,الحميرا,جميرا,ليوارة 1,الحميرا,0,0
+eng-ara,qen0421,LEHBAB FIRST,لهباب الاولى,لهباب,لهباب,لهباب الاولى,0,0
+eng-ara,qen0422,LEHBAB SECOND,لهباب الثانية,لهباب,لهباب,لهباب الثانية,0,0
+eng-ara,qen0423,Le Hemaira,الحميرا,ام هرير,ليوارة 1,الحميرا,0,0
+eng-ara,qen0424,Lehbab,لهباب,لهباب الاولى,لهباب الاولى,لهباب,0,0
+eng-ara,qen0425,Lehbab First,لهباب الاولى,لهباب,لهباب,لهباب الاولى,0,0
+eng-ara,qen0426,Lehbab Second,لهباب الثانية,لهباب,لهباب,لهباب الثانية,0,0
+eng-ara,qen0427,Liwara 1,ليوارة 1,النخيل 1,النخيل 1,ليوارة 1,0,0
+eng-ara,qen0428,Liwara 2,ليوارة 2,النخيل 2,النخيل 2,ليوارة 2,0,0
+eng-ara,qen0429,MADINAT AL MATAAR,المريال,المناره,معيصم الأول,مدينة المطار,0,0
+eng-ara,qen0430,MADINAT DUBAI AL MELAHEYAH,مدينة دبي الملاحية,المصلى - دبي,المصلى - دبي,مدينة دبي الملاحية,0,0
+eng-ara,qen0431,MADINAT HIND 1,المنامة 1,محمد بن زايد 1,مدينة هند 1,مدينة هند 1,1,0
+eng-ara,qen0432,MADINAT HIND 2,المنامة 2,محمد بن زايد 2,مدينة هند 2,مدينة هند 2,1,0
+eng-ara,qen0433,MADINAT HIND 3,المنامة 3,مدينة هند 3,مدينة هند 3,مدينة هند 3,0,0
+eng-ara,qen0434,MADINAT HIND 4,مدينة هند 4,المنامة 4,المنامة 4,مدينة هند 4,0,0
+eng-ara,qen0435,MADINAT LATIFA,عود ميثا,برج خليفة,سوق اللاريه,مدينة لطيفة,0,0
+eng-ara,qen0436,MANKHOOL,منخول,ام رمول,عجمان,منخول,0,0
+eng-ara,qen0437,MARGAB,مرقب,المرقبات,معيصم الأول,مرقب,0,0
+eng-ara,qen0438,MARGHAM,مرغم,مرقب,مرقب,مرغم,0,0
+eng-ara,qen0439,MARSA DUBAI,مرسى دبي,دبي,دبي,مرسى دبي,0,0
+eng-ara,qen0440,ME'AISEM FIRST,معيصم الأول,المرموم الاولى,مصفوت 1,معيصم الأول,0,0
+eng-ara,qen0441,ME'AISEM SECOND,معيصم الثانية,اليلايس 2,ام سقيم,معيصم الثانية,0,0
+eng-ara,qen0442,MENA JABAL ALI,تلال الامارات الرابعه,نخلة جبل علي,ميناء جبل علي,ميناء جبل علي,1,0
+eng-ara,qen0443,MEREIYEEL,مرييل,المريال,مصفوت 1,مرييل,0,0
+eng-ara,qen0444,ME`AISEM FIRST,معيصم الأول,محيصنه الاولى,مصفوت 1,معيصم الأول,0,0
+eng-ara,qen0445,ME`AISEM SECOND,معيصم الثانية,اليلايس 2,ام سقيم,معيصم الثانية,0,0
+eng-ara,qen0446,MIRDIF,مشيرف,مردف,مصفوت 1,مردف,0,1
+eng-ara,qen0447,MUGATRAH,مقطرة,العامرة,يراح,مقطرة,0,0
+eng-ara,qen0448,MUHAISANAH FIFTH,محيصنة الخامسة,الطوار الخامسة,ام المؤمنين,محيصنة الخامسة,0,0
+eng-ara,qen0449,MUHAISANAH FOURTH,المزهر الرابعة,محيصنه الرابعه,ام المؤمنين,محيصنه الرابعه,0,1
+eng-ara,qen0450,MUHAISANAH SECOND,المويهات 2,الزاهية 2,ام المؤمنين,محيصنه الثانيه,0,0
+eng-ara,qen0451,MUHAISANAH THIRD,المويهات 3,المزهر الثالثة,ام المؤمنين,محيصنه الثالثه,0,0
+eng-ara,qen0452,MUHAISNAH FIRST,محيصنه الاولى,الخيران الأولى,ام المؤمنين,محيصنه الاولى,0,0
+eng-ara,qen0453,MUSHRAIF,مشيرف,ام الشيف,ام المؤمنين,مشرف,0,0
+eng-ara,qen0454,Madinat Al Mataar,المريال,المرر,معيصم الأول,مدينة المطار,0,0
+eng-ara,qen0455,Madinat Dubai Almelaheyah,المنامة 14,المنامة 2,جزر العالم,مدينة دبي الملاحية,0,0
+eng-ara,qen0456,Madinat Hind 1,مدينة هند 1,المنامة 1,المنامة 1,مدينة هند 1,0,0
+eng-ara,qen0457,Madinat Hind 2,مدينة هند 2,المنامة 2,المنامة 2,مدينة هند 2,0,0
+eng-ara,qen0458,Madinat Hind 3,مدينة هند 3,الثنيه الثالثة,الثنيه الثالثة,مدينة هند 3,0,0
+eng-ara,qen0459,Madinat Hind 4,مدينة هند 4,المنامة 4,المنامة 4,مدينة هند 4,0,0
+eng-ara,qen0460,Madinat Latifa,عود ميثا,الميدان,سوق اللاريه,مدينة لطيفة,0,0
+eng-ara,qen0461,Manama 1,المنامة 1,المنامة 11,المنامة 11,المنامة 1,0,0
+eng-ara,qen0462,Manama 10,المنامة 10,المنامة 11,المنامة 11,المنامة 10,0,0
+eng-ara,qen0463,Manama 11,المنامة 11,المنامة 12,المنامة 12,المنامة 11,0,0
+eng-ara,qen0464,Manama 12,المنامة 12,المنامة 11,المنامة 11,المنامة 12,0,0
+eng-ara,qen0465,Manama 13,المنامة 13,المنامة 12,المنامة 12,المنامة 13,0,0
+eng-ara,qen0466,Manama 14,المنامة 14,المنامة 13,المنامة 13,المنامة 14,0,0
+eng-ara,qen0467,Manama 15,المنامة 15,المنامة 5,المنامة 5,المنامة 15,0,0
+eng-ara,qen0468,Manama 16,المنامة 16,المنامة 6,المنامة 6,المنامة 16,0,0
+eng-ara,qen0469,Manama 2,المنامة 2,المنامة 12,المنامة 12,المنامة 2,0,0
+eng-ara,qen0470,Manama 3,المنامة 3,المنامة 13,المنامة 13,المنامة 3,0,0
+eng-ara,qen0471,Manama 4,المنامة 4,المنامة 14,المنامة 14,المنامة 4,0,0
+eng-ara,qen0472,Manama 5,المنامة 5,المنامة 15,المنامة 15,المنامة 5,0,0
+eng-ara,qen0473,Manama 6,المنامة 6,المنامة 16,المنامة 16,المنامة 6,0,0
+eng-ara,qen0474,Manama 7,المنامة 7,المنامة 6,المنامة 6,المنامة 7,0,0
+eng-ara,qen0475,Manama 8,المنامة 8,المنامة 9,المنامة 9,المنامة 8,0,0
+eng-ara,qen0476,Manama 9,المنامة 9,المنامة 10,المنامة 10,المنامة 9,0,0
+eng-ara,qen0477,Mankhool,ام رمول,منخول,عجمان,منخول,0,1
+eng-ara,qen0478,Margham,مرغم,مرقب,مرقب,مرغم,0,0
+eng-ara,qen0479,Marsa Dubai,مرسى دبي,دبي,دبي,مرسى دبي,0,0
+eng-ara,qen0480,Masfout 1,مصفوت 1,مصفوت 11,معشره البحارنه,مصفوت 1,0,0
+eng-ara,qen0481,Masfout 10,مصفوت 10,مصفوت 9,مصفوت 9,مصفوت 10,0,0
+eng-ara,qen0482,Masfout 11,مصفوت 11,المنامة 11,المنامة 11,مصفوت 11,0,0
+eng-ara,qen0483,Masfout 12,مصفوت 12,مصفوت 11,مصفوت 11,مصفوت 12,0,0
+eng-ara,qen0484,Masfout 13,مصفوت 13,المنامة 13,المنامة 13,مصفوت 13,0,0
+eng-ara,qen0485,Masfout 14,مصفوت 14,مصفوت 15,مصفوت 15,مصفوت 14,0,0
+eng-ara,qen0486,Masfout 15,مصفوت 15,المنامة 15,المنامة 15,مصفوت 15,0,0
+eng-ara,qen0487,Masfout 2,مصفوت 2,المويهات 2,المويهات 2,مصفوت 2,0,0
+eng-ara,qen0488,Masfout 3,مصفوت 3,المزهر الثالثة,المزهر الثالثة,مصفوت 3,0,0
+eng-ara,qen0489,Masfout 4,مصفوت 4,المزهر الرابعة,المزهر الرابعة,مصفوت 4,0,0
+eng-ara,qen0490,Masfout 6,مصفوت 6,مصفوت 7,مصفوت 7,مصفوت 6,0,0
+eng-ara,qen0491,Masfout 7,مصفوت 7,مصفوت 6,مصفوت 6,مصفوت 7,0,0
+eng-ara,qen0492,Masfout 8,مصفوت 8,مصفوت 9,مصفوت 9,مصفوت 8,0,0
+eng-ara,qen0493,Masfout 9,مصفوت 9,مصفوت 10,مصفوت 10,مصفوت 9,0,0
+eng-ara,qen0494,Me'Aisem First,معيصم الأول,اليلايس 1,مصفوت 1,معيصم الأول,0,0
+eng-ara,qen0495,Me'Aisem Second,معيصم الثانية,اليلايس 2,ام سقيم,معيصم الثانية,0,0
+eng-ara,qen0496,Mena Jabal Ali,تلال الامارات الرابعه,عيال ناصر,ميناء جبل علي,ميناء جبل علي,1,0
+eng-ara,qen0497,Mereiyeel,مرييل,اليلايس 1,مصفوت 1,مرييل,0,0
+eng-ara,qen0498,Mirdif,مردف,مشيرف,مصفوت 1,مردف,0,0
+eng-ara,qen0499,Mohammed Bin Zayed 1,محمد بن زايد 1,محمد بن زايد 2,محمد بن زايد 2,محمد بن زايد 1,0,0
+eng-ara,qen0500,Mohammed Bin Zayed 2,محمد بن زايد 2,محمد بن زايد 1,محمد بن زايد 1,محمد بن زايد 2,0,0
+eng-ara,qen0501,Mowaihat 1,المويهات 1,النخيل 1,النخيل 1,المويهات 1,0,0
+eng-ara,qen0502,Mowaihat 2,المويهات 2,النخيل 2,النخيل 2,المويهات 2,0,0
+eng-ara,qen0503,Mowaihat 3,المويهات 3,مصفوت 3,مصفوت 3,المويهات 3,0,0
+eng-ara,qen0504,Muashrah Al Bahraana,معشره البحارنه,البحارنه,الباهية,معشره البحارنه,0,0
+eng-ara,qen0505,Mugatrah,مقطرة,عود ميثا,يراح,مقطرة,0,0
+eng-ara,qen0506,Muhaisanah Fifth,محيصنة الخامسة,الورقاء الخامسة,ام المؤمنين,محيصنة الخامسة,0,0
+eng-ara,qen0507,Muhaisanah First,الخيران الأولى,محيصنه الاولى,ام المؤمنين,محيصنه الاولى,0,1
+eng-ara,qen0508,Muhaisanah Fourth,المزهر الرابعة,محيصنه الرابعه,ام المؤمنين,محيصنه الرابعه,0,1
+eng-ara,qen0509,Muhaisanah Second,الخوانيج الثانية,الخيران الثانية,ام المؤمنين,محيصنه الثانيه,0,0
+eng-ara,qen0510,Muhaisanah Third,المويهات 3,محيصنه الثالثه,ام المؤمنين,محيصنه الثالثه,0,1
+eng-ara,qen0511,Muhaisna,الزاهية,محيصنه,ام المؤمنين,محيصنه,0,1
+eng-ara,qen0512,Muragab,مرقب,لهباب,ام المؤمنين,مرقب,0,0
+eng-ara,qen0513,Mushairif,مشيرف,ام الشيف,ام المؤمنين,مشيرف,0,0
+eng-ara,qen0514,Mushrif,مشيرف,الزروب,ام المؤمنين,مشرف,0,0
+eng-ara,qen0515,NAD AL SHIBA,ند الشبا,ند الشبا الاولى,ند الشبا الاولى,ند الشبا,0,0
+eng-ara,qen0516,NADD AL HAMAR,ند الحمر,ند راشد,ند راشد,ند الحمر,0,0
+eng-ara,qen0517,NADD AL SHIBA FIRST,ند الشبا الاولى,ند الشبا الثانيه,ند الشبا,ند الشبا الاولى,0,0
+eng-ara,qen0518,NADD AL SHIBA FOURTH,ند الشبا الرابعه,سيح شعيب 4,ند الشبا,ند الشبا الرابعه,0,0
+eng-ara,qen0519,NADD AL SHIBA SECOND,ند الشبا الثانيه,ند الشبا الثالثه,ند الشبا,ند الشبا الثانيه,0,0
+eng-ara,qen0520,NADD AL SHIBA THIRD,ند الشبا الثالثه,ند الشبا الرابعه,ند الشبا,ند الشبا الثالثه,0,0
+eng-ara,qen0521,NADD HESSA,ند الشبا,ند راشد,ند حصة,ند حصة,1,0
+eng-ara,qen0522,NADD SHAMMA,ند الشبا,ند الحمر,ند شما,ند شما,1,0
+eng-ara,qen0523,NAIF,نايف,نايف شمال,نايف شمال,نايف,0,0
+eng-ara,qen0524,NAKHLAT DEIRA,نخلة ديرة,المصلى - ديرة,المصلى - ديرة,نخلة ديرة,0,0
+eng-ara,qen0525,NAKHLAT JABAL ALI,نخلة جبل علي,جبل علي الأولى,جبل علي الأولى,نخلة جبل علي,0,0
+eng-ara,qen0526,NAKHLAT JUMEIRA,نخلة جميرا,نخلة ديرة,نخلة ديرة,نخلة جميرا,0,0
+eng-ara,qen0527,NAZWAH,نزوه,نخلي,نايف,نزوه,0,0
+eng-ara,qen0528,Nad Al Hamar,ند الحمر,ند راشد,ند راشد,ند الحمر,0,0
+eng-ara,qen0529,Nad Al Shiba,ند الشبا,ند الشبا الاولى,ند الشبا الاولى,ند الشبا,0,0
+eng-ara,qen0530,Nad Al Shiba First,ند الشبا الاولى,لهباب الاولى,ند الشبا,ند الشبا الاولى,0,0
+eng-ara,qen0531,Nad Al Shiba Fourth,ند الشبا الرابعه,المزهر الرابعة,ند الشبا,ند الشبا الرابعه,0,0
+eng-ara,qen0532,Nad Al Shiba Second,ند الشبا الثانيه,لهباب الثانية,ند الشبا,ند الشبا الثانيه,0,0
+eng-ara,qen0533,Nad Al Shiba Third,ند الشبا الثالثه,سيح شعيب 3,ند الشبا,ند الشبا الثالثه,0,0
+eng-ara,qen0534,Nad Rashid,ند راشد,ند الحمر,ند الحمر,ند راشد,0,0
+eng-ara,qen0535,Nad Shamma,ند الشبا,ند الحمر,ند شما,ند شما,1,0
+eng-ara,qen0536,Nadd Hessa,ند الشبا,ند الحمر,ند حصة,ند حصة,1,0
+eng-ara,qen0537,Naif,نايف,نايف شمال,نايف شمال,نايف,0,0
+eng-ara,qen0538,Naif North,نايف شمال,نايف,نايف,نايف شمال,0,0
+eng-ara,qen0539,Naif South,نايف جنوب,نايف شمال,نايف شمال,نايف جنوب,0,0
+eng-ara,qen0540,Nakheel 1,النخيل 1,النعيمية 1,النعيمية 1,النخيل 1,0,0
+eng-ara,qen0541,Nakheel 2,النخيل 2,النعيمية 2,النعيمية 2,النخيل 2,0,0
+eng-ara,qen0542,Nakhla Jabal Ali,نخلة جبل علي,النخل,النخل,نخلة جبل علي,0,0
+eng-ara,qen0543,Nakhlat Jabal ‘Alī,نخلة جبل علي,عيال ناصر,عيال ناصر,نخلة جبل علي,0,0
+eng-ara,qen0544,Nakhlat Jumayrah,نخلة جميرا,نخلة جبل علي,نخلة ديرة,نخلة جميرا,0,0
+eng-ara,qen0545,Naklah Jumayra,نخلة جميرا,نخلة ديرة,نايف,نخلة جميرا,0,0
+eng-ara,qen0546,Nazwah,النبغا,نزوه,نايف,نزوه,0,1
+eng-ara,qen0547,Nuaimeya 1,النعيمية 1,المنامة 1,الراشدية 1,النعيمية 1,0,0
+eng-ara,qen0548,Nuaimeya 2,الزاهية 2,النعيمية 2,الراشدية 2,النعيمية 2,0,1
+eng-ara,qen0549,Nuaimeya 3,النعيمية 3,اليلايس 3,المنامة 3,النعيمية 3,0,0
+eng-ara,qen0550,OUD AL MUTEENA,عود المطينه,المويهات 1,ام المؤمنين,عود المطينة,0,0
+eng-ara,qen0551,OUD METHA,عود ميثا,ند الشبا,ند الشبا,عود ميثا,0,0
+eng-ara,qen0552,Oud Al Muteena,عود المطينه,المويهات 1,ام المؤمنين,عود المطينه,0,0
+eng-ara,qen0553,Oud Metha,عود ميثا,ند الشبا,ند الشبا,عود ميثا,0,0
+eng-ara,qen0554,PORT SAEED,بور سعيد,ميناء جبل علي,ميناء جبل علي,بور سعيد,0,0
+eng-ara,qen0555,Palm Deira,نخلة ديرة,بر دبى,جزر العالم,نخلة ديرة,0,0
+eng-ara,qen0556,Palm Jabal Ali,نخلة جبل علي,ام السلي,جزر العالم,نخلة جبل علي,0,0
+eng-ara,qen0557,Palm Jebel Ali,نخلة جبل علي,تلال الامارات الرابعه,جزر العالم,نخلة جبل علي,0,0
+eng-ara,qen0558,Palm Jumeira,الحميرا,جميرا,جزر العالم,نخلة جميرا,0,0
+eng-ara,qen0559,Palm Jumeirah,دبي,مدينة دبي الملاحية,جزر العالم,نخلة جميرا,0,0
+eng-ara,qen0560,Port Saeed,بور سعيد,ميناء جبل علي,ميناء جبل علي,بور سعيد,0,0
+eng-ara,qen0561,Qaffai,القفاي,الصفيا,قريطيسه,القفاي,0,0
+eng-ara,qen0562,RAS AL KHOR,راس الخور,ام رمول,ام رمول,راس الخور,0,0
+eng-ara,qen0563,RAS AL KHOR IND. FIRST,المرموم الاولى,راس الخور الصناعيه الاولى,راس الخور,راس الخور الصناعيه الاولى,0,1
+eng-ara,qen0564,RAS AL KHOR IND. SECOND,راس الخور الصناعيه الثانيه,الطوار الثانيه,راس الخور,راس الخور الصناعيه الثانيه,0,0
+eng-ara,qen0565,RAS AL KHOR IND. THIRD,راس الخور الصناعيه الثالثه,المرموم الثالثة,راس الخور,راس الخور الصناعيه الثالثه,0,0
+eng-ara,qen0566,REMAH,رماح,ام رمول,ام رمول,رماح,0,0
+eng-ara,qen0567,RIGGAT AL BUTEEN,رقه البطين,الضغايه,تلال الامارات الرابعه,رقه البطين,0,0
+eng-ara,qen0568,Ragayeb 1,الرقايب 1,الرقايب 2,الرقايب 2,الرقايب 1,0,0
+eng-ara,qen0569,Ragayeb 2,الرقايب 2,الراشدية 2,الراشدية 2,الرقايب 2,0,0
+eng-ara,qen0570,Ras Al Khaimah,رأس الخيمة,راس الخور,راس الخور,رأس الخيمة,0,0
+eng-ara,qen0571,Ras Al Khor,راس الخور,جزر الكون,جزر الكون,راس الخور,0,0
+eng-ara,qen0572,Ras Al Khor Industrial First,راس الخور الصناعيه الاولى,راس الخور الصناعيه الثانيه,راس الخور,راس الخور الصناعيه الاولى,0,0
+eng-ara,qen0573,Ras Al Khor Industrial Second,راس الخور الصناعيه الثانيه,القوز الصناعيه الثانيه,راس الخور,راس الخور الصناعيه الثانيه,0,0
+eng-ara,qen0574,Ras Al Khor Industrial Third,راس الخور الصناعيه الثالثه,القوز الصناعيه الثالثه,راس الخور,راس الخور الصناعيه الثالثه,0,0
+eng-ara,qen0575,Ras al Khaima,رأس الخيمة,راس الخور,راس الخور,رأس الخيمة,0,0
+eng-ara,qen0576,Rashideya 1,الراشدية 1,الراشدية 2,الراشدية 2,الراشدية 1,0,0
+eng-ara,qen0577,Rashideya 2,الراشدية 2,الزاهية 2,الزاهية 2,الراشدية 2,0,0
+eng-ara,qen0578,Rashideya 3,الراشدية 3,الراشدية 2,الراشدية 2,الراشدية 3,0,0
+eng-ara,qen0579,Rawdha 1,الراشدية 1,الروضة 1,الزرعونيه,الروضة 1,0,1
+eng-ara,qen0580,Rawdha 2,الراشدية 2,الروضة 2,الزرعونيه,الروضة 2,0,1
+eng-ara,qen0581,Rawdha 3,الراشدية 3,الروضة 3,الروضة 3,الروضة 3,0,0
+eng-ara,qen0582,Ra’s al Khaymah,الراشديه,راس الخور,رأس الخيمة,رأس الخيمة,1,0
+eng-ara,qen0583,Rega Al Buteen,الباغ,رقه البطين,رقه البطين,رقه البطين,0,0
+eng-ara,qen0584,Remah,رماح,ام رمول,ام رمول,رماح,0,0
+eng-ara,qen0585,Riqat Masali,رقعه مسالى,الرقه,الرقه,رقعه مسالى,0,0
+eng-ara,qen0586,Rumaila 1,الرميلة 1,الرميلة 2,الرميلة 2,الرميلة 1,0,0
+eng-ara,qen0587,Rumaila 2,الرميلة 2,الرميلة 3,التلة 2,الرميلة 2,0,0
+eng-ara,qen0588,Rumaila 3,الرميلة 3,الرميلة 2,المنامة 3,الرميلة 3,0,0
+eng-ara,qen0589,Ruwais,الرويس,العوير,رماح,الرويس,0,0
+eng-ara,qen0590,Ruweis,الرويس,الرويه,رماح,الرويس,0,0
+eng-ara,qen0591,SAIH AL DAHAL,سيح الدحل,سكه الخيل,الضاحيه الجديده,سيح الدحل,0,0
+eng-ara,qen0592,SAIH AL SALAM,سيح السلم,ام السلي,رقعه مسالى,سيح السلم,0,0
+eng-ara,qen0593,SAIH ASHAEIB 2,الرقايب 2,سيح شعيب 2,سيح شعيب 2,سيح شعيب 2,0,0
+eng-ara,qen0594,SAIH SHUA'ALAH,سيح شعيله,سيح شعيب 1,سيح شعيب 2,سيح شعيله,0,0
+eng-ara,qen0595,SAIH SHUAIB 1,سيح شعيب 1,سيح شعيب 2,سيح شعيب 2,سيح شعيب 1,0,0
+eng-ara,qen0596,SAIH SHUAIB 2,سيح شعيب 2,الرقايب 2,الرقايب 2,سيح شعيب 2,0,0
+eng-ara,qen0597,SAIH SHUAIB 3,سيح شعيب 3,سيح شعيب 2,سيح شعيب 2,سيح شعيب 3,0,0
+eng-ara,qen0598,SAIH SHUAIB 4,سيح شعيب 4,سيح شعيب 3,سيح شعيب 3,سيح شعيب 4,0,0
+eng-ara,qen0599,Safia,الصفيا,القفاي,بور سعيد,الصفيا,0,0
+eng-ara,qen0600,Saih Aldahal,سيح الدحل,ند الحمر,الضاحيه الجديده,سيح الدحل,0,0
+eng-ara,qen0601,Saih Alsalam,سيح السلم,ام سقيم,رقعه مسالى,سيح السلم,0,0
+eng-ara,qen0602,Saih Shuaelah,سيح شعيله,الزاهية,سيح شعيب 2,سيح شعيله,0,0
+eng-ara,qen0603,Saih Shuaib 1,سيح شعيب 1,الرقايب 1,الرقايب 1,سيح شعيب 1,0,0
+eng-ara,qen0604,Saih Shuaib 2,سيح شعيب 2,الرقايب 2,الرقايب 2,سيح شعيب 2,0,0
+eng-ara,qen0605,Saih Shuaib 3,سيح شعيب 3,اليلايس 3,اليلايس 3,سيح شعيب 3,0,0
+eng-ara,qen0606,Saih Shuaib 4,سيح شعيب 4,اليلايس 4,اليلايس 4,سيح شعيب 4,0,0
+eng-ara,qen0607,Shaja,ند الشبا,الصفا,سيح شعيب 2,الشارقة,0,0
+eng-ara,qen0608,Shandagha,الشندغه,الشندغه غرب,الباغ,الشندغه,0,0
+eng-ara,qen0609,Shandagha East,الشندغه غرب,الشندغه شرق,الباغ,الشندغه شرق,0,1
+eng-ara,qen0610,Shandagha West,الشندغه غرب,الشندغه شرق,الباغ,الشندغه غرب,0,0
+eng-ara,qen0611,Shargah,الشارقة,البرشاء,البرشاء,الشارقة,0,0
+eng-ara,qen0612,Sharjah,الشارقة,البرشاء,البرشاء,الشارقة,0,0
+eng-ara,qen0613,Shārijah,الصفيا,الراشديه,الشارقة,الشارقة,1,0
+eng-ara,qen0614,Sikka Al Khail,سكه الخيل,سوق سكه الخيل,الورقاء الخامسة,سكه الخيل,0,0
+eng-ara,qen0615,Sikkat Al Khail North,سكه الخيل شمال,سكه الخيل جنوب,سوق المخايطه,سكه الخيل شمال,0,0
+eng-ara,qen0616,Sikkat Al Khail South,سكه الخيل جنوب,سكه الخيل شمال,سوق المخايطه,سكه الخيل جنوب,0,0
+eng-ara,qen0617,Sila,ند الشبا,الصفيا,سكه الخيل,السلع,0,0
+eng-ara,qen0618,Sir Banias,سير بني ياس,محمد بن زايد 1,محمد بن زايد 1,سير بني ياس,0,0
+eng-ara,qen0619,Sir Beni Yas,سير بني ياس,جزيرة ياس,جزيرة ياس,سير بني ياس,0,0
+eng-ara,qen0620,Souq Al-Lariyyah,سوق اللاريه,السوق الكبير - ديرة,السوق الكبير - ديرة,سوق اللاريه,0,0
+eng-ara,qen0621,Souq Al-Tamar,سوق التمر,سوق اللاريه,سوق اللاريه,سوق التمر,0,0
+eng-ara,qen0622,Souq Sikkat Al Khail,سوق سكه الخيل,سكه الخيل جنوب,سكه الخيل جنوب,سوق سكه الخيل,0,0
+eng-ara,qen0623,Sīr Banī Yās,سير بني ياس,بور سعيد,بور سعيد,سير بني ياس,0,0
+eng-ara,qen0624,TRADE CENTER FIRST,المركز التجارى الاولى,المركز التجارى الثانيه,طريق العوير,المركز التجارى الاولى,0,0
+eng-ara,qen0625,TRADE CENTER SECOND,المركز التجارى الثانيه,المركز التجارى الاولى,طريق العوير,المركز التجارى الثانيه,0,0
+eng-ara,qen0626,Tallah 2,التلة 2,اليلايس 2,اليفره 2,التلة 2,0,0
+eng-ara,qen0627,Tareeq Abu Dhabi,الخليج التجارى,دبي,طريق ابوظبى,طريق ابوظبى,1,0
+eng-ara,qen0628,Tareeq Al Aweer,العوير,الطوار,طريق العوير,طريق العوير,1,0
+eng-ara,qen0629,Tawaa Al Sayegh,طوى الصايغ,العياص,العياص,طوى الصايغ,0,0
+eng-ara,qen0630,Tawi Al Muraqqab,المرقبات,طوى مرقب,ام المؤمنين,طوى مرقب,0,1
+eng-ara,qen0631,Tawi Alfuqa,النبغا,الفهيدى,طوى الفقع,طوى الفقع,1,0
+eng-ara,qen0632,The World Islands,جزر العالم,جزيرة 2,السلع,جزر العالم,0,0
+eng-ara,qen0633,Trade Center First,المركز التجارى الاولى,مجمع دبي للاستثمار الاول,طريق العوير,المركز التجارى الاولى,0,0
+eng-ara,qen0634,Trade Center Second,المركز التجارى الثانيه,مجمع دبي للاستثمار الثاني,طريق العوير,المركز التجارى الثانيه,0,0
+eng-ara,qen0635,UM AL MOAMENEEN,ام المؤمنين,ام رمول,المرموم الاولى,ام المؤمنين,0,0
+eng-ara,qen0636,UMM ADDAMIN,أم الدمن,ام رمول,العذبة,أم الدمن,0,0
+eng-ara,qen0637,UMM AL DAMAN,ام المؤمنين,أم الدمن,عجمان,أم الدمن,0,1
+eng-ara,qen0638,UMM AL MO'MENEEN,ام المؤمنين,ام رمول,المرموم الاولى,ام المؤمنين,0,0
+eng-ara,qen0639,UMM AL MO`MENEEN,ام المؤمنين,ام رمول,المرموم الاولى,ام المؤمنين,0,0
+eng-ara,qen0640,UMM AL SHEIF,ام الشيف,مشيرف,مشيرف,ام الشيف,0,0
+eng-ara,qen0641,UMM ESELAY,ام رمول,ام الشيف,القفاي,ام السلي,0,0
+eng-ara,qen0642,UMM HURAIR FIRST,العوير الأولى,ام هرير الاولى,خور فكان,ام هرير الاولى,0,1
+eng-ara,qen0643,UMM HURAIR SECOND,العوير الثانية,ام هرير الثانيه,بور سعيد,ام هرير الثانيه,0,1
+eng-ara,qen0644,UMM RAMOOL,ام رمول,المريال,المريال,ام رمول,0,0
+eng-ara,qen0645,UMM SUQEIM FIRST,المرموم الاولى,ام سقيم الاولى,ام سقيم,ام سقيم الاولى,0,1
+eng-ara,qen0646,UMM SUQEIM SECOND,معيصم الثانية,المزهر الثانيه,ام سقيم,ام سقيم الثانيه,0,0
+eng-ara,qen0647,UMM SUQEIM THIRD,المزهر الثالثة,المرموم الثالثة,ام سقيم الثانيه,ام سقيم الثالثه,0,0
+eng-ara,qen0648,Um Al Sheif,ام الشيف,سيح شعيب 1,سيح شعيب 1,ام الشيف,0,0
+eng-ara,qen0649,Um Almoameneen,الياسمين,ام المؤمنين,جزر العالم,ام المؤمنين,0,1
+eng-ara,qen0650,Um Esalay,ام رمول,اليلايس 1,رقعه مسالى,ام السلي,0,0
+eng-ara,qen0651,Um Hurair First,العوير الأولى,ام هرير الاولى,خور فكان,ام هرير الاولى,0,1
+eng-ara,qen0652,Um Hurair Second,العوير الثانية,ام هرير الثانيه,بور سعيد,ام هرير الثانيه,0,1
+eng-ara,qen0653,Um Ramool,ام رمول,المرموم,المرموم,ام رمول,0,0
+eng-ara,qen0654,Um Suqaim,ام سقيم,الضغايه,الضغايه,ام سقيم,0,0
+eng-ara,qen0655,Um Suqaim First,ام سقيم الاولى,المرموم الاولى,ام سقيم,ام سقيم الاولى,0,0
+eng-ara,qen0656,Um Suqaim Second,ام سقيم الثانيه,العوير الثانية,ام سقيم,ام سقيم الثانيه,0,0
+eng-ara,qen0657,Um Suqaim Third,المرموم الثالثة,ام سقيم الثالثه,ام سقيم الثانيه,ام سقيم الثالثه,0,1
+eng-ara,qen0658,Um al Qawain,ام المؤمنين,أم القيوين,أم القيوين,أم القيوين,0,0
+eng-ara,qen0659,Umm Addamin,أم الدمن,ام المؤمنين,العذبة,أم الدمن,0,0
+eng-ara,qen0660,Umm Al Quwain,ام المؤمنين,أم القيوين,أم القيوين,أم القيوين,0,0
+eng-ara,qen0661,Umm Hurair,ام هرير,ام هرير الاولى,ام هرير الاولى,ام هرير,0,0
+eng-ara,qen0662,Umm al Qaiwain,أم القيوين,ام المؤمنين,ام المؤمنين,أم القيوين,0,0
+eng-ara,qen0663,Umm al Qaywayn,أم القيوين,ام المؤمنين,العين,أم القيوين,0,0
+eng-ara,qen0664,Umm al Qiwain,أم القيوين,ام المؤمنين,ام المؤمنين,أم القيوين,0,0
+eng-ara,qen0665,Universe Islands,جزر الكون,جزر العالم,السلع,جزر الكون,0,0
+eng-ara,qen0666,WADI AL ASAFA 6,وادي الصفا 6,وادي الصفا 5,وادي الصفا 5,وادي الصفا 6,0,0
+eng-ara,qen0667,WADI AL ASAFA 7,وادي الصفا 7,المنامة 7,المنامة 7,وادي الصفا 7,0,0
+eng-ara,qen0668,WADI AL SAFA 2,وادي الصفا 2,وادي الصفا 3,وادي الصفا 3,وادي الصفا 2,0,0
+eng-ara,qen0669,WADI AL SAFA 3,وادي الصفا 3,ند الشبا الثالثه,ند الشبا الثالثه,وادي الصفا 3,0,0
+eng-ara,qen0670,WADI AL SAFA 4,وادي الصفا 4,ند الشبا الرابعه,ند الشبا الرابعه,وادي الصفا 4,0,0
+eng-ara,qen0671,WADI AL SAFA 5,وادي الصفا 5,وادي الصفا 6,وادي الصفا 6,وادي الصفا 5,0,0
+eng-ara,qen0672,WADI AL SAFA 6,وادي الصفا 6,وادي الصفا 7,وادي الصفا 7,وادي الصفا 6,0,0
+eng-ara,qen0673,WADI AL SAFA 7,وادي الصفا 7,وادي الصفا 6,وادي الصفا 6,وادي الصفا 7,0,0
+eng-ara,qen0674,WADI ALAMARDI,ند راشد,ند الحمر,وادي الصفا 2,وادي العمردي,0,0
+eng-ara,qen0675,WARSAN FIRST,ورسان الاولى,ورسان الثانيه,ورسان الثانيه,ورسان الاولى,0,0
+eng-ara,qen0676,WARSAN FOURTH,ورسان الرابعة,الطوار الرابعة,ورسان الاولى,ورسان الرابعة,0,0
+eng-ara,qen0677,WARSAN SECOND,ورسان الثانيه,ورسان الثالثه,ورسان الاولى,ورسان الثانيه,0,0
+eng-ara,qen0678,WARSAN THIRD,ورسان الثالثه,القوز الثالثه,ورسان الثانيه,ورسان الثالثه,0,0
+eng-ara,qen0679,WORLD ISLANDS,جزر العالم,جزيرة ياس,السلع,جزر العالم,0,0
+eng-ara,qen0680,Wadi Al Amardi,وادي العمردي,الفهيدى,الفهيدى,وادي العمردي,0,0
+eng-ara,qen0681,Wadi Al Safa 2,وادي الصفا 2,وادي الصفا 3,وادي الصفا 3,وادي الصفا 2,0,0
+eng-ara,qen0682,Wadi Al Safa 3,وادي الصفا 3,سيح شعيب 3,سيح شعيب 3,وادي الصفا 3,0,0
+eng-ara,qen0683,Wadi Al Safa 4,وادي الصفا 4,ند الشبا الرابعه,ند الشبا الرابعه,وادي الصفا 4,0,0
+eng-ara,qen0684,Wadi Al Safa 5,وادي الصفا 5,وادي الصفا 6,وادي الصفا 6,وادي الصفا 5,0,0
+eng-ara,qen0685,Wadi Al Safa 6,وادي الصفا 6,وادي الصفا 7,وادي الصفا 7,وادي الصفا 6,0,0
+eng-ara,qen0686,Wadi Al Safa 7,وادي الصفا 7,وادي الصفا 6,وادي الصفا 6,وادي الصفا 7,0,0
+eng-ara,qen0687,Warsan Fourth,ورسان الرابعة,الطوار الرابعة,ورسان الاولى,ورسان الرابعة,0,0
+eng-ara,qen0688,World Islands,جزر العالم,جزيرة ياس,السلع,جزر العالم,0,0
+eng-ara,qen0689,YARAAH,الراشديه,المناره,يراح,يراح,1,0
+eng-ara,qen0690,Yaraah,الراشديه,العياص,يراح,يراح,1,0
+eng-ara,qen0691,Yas,جزيرة ياس,داس,داس,سير بني ياس,0,0
+eng-ara,qen0692,Yas Island,جزيرة ياس,سير بني ياس,سير بني ياس,جزيرة ياس | سير بني ياس,0,0
+eng-ara,qen0693,Yasmeen,الياسمين,عجمان,عجمان,الياسمين,0,0
+eng-ara,qen0694,Yās,داس,جزيرة ياس,جزيرة ياس,جزيرة ياس,0,0
+eng-ara,qen0695,ZAA'BEEL FIRST,زعبيل الاولى,العوير الأولى,العوير الأولى,زعبيل الاولى,0,0
+eng-ara,qen0696,ZAA'BEEL SECOND,زعبيل الثانيه,لهباب الثانية,زعبيل شرق,زعبيل الثانيه,0,0
+eng-ara,qen0697,ZAA`BEEL FIRST,زعبيل الاولى,العوير الأولى,العوير الأولى,زعبيل الاولى,0,0
+eng-ara,qen0698,ZAA`BEEL SECOND,زعبيل الثانيه,لهباب الثانية,زعبيل شرق,زعبيل الثانيه,0,0
+eng-ara,qen0699,ZA`ABEEL FIRST,زعبيل الاولى,الحبيه الاولى,الحبيه الاولى,زعبيل الاولى,0,0
+eng-ara,qen0700,ZA`ABEEL SECOND,زعبيل الثانيه,الحبيه الثانية,زعبيل شرق,زعبيل الثانيه,0,0
+eng-ara,qen0701,Zaabeel First,زعبيل الاولى,معيصم الأول,معيصم الأول,زعبيل الاولى,0,0
+eng-ara,qen0702,Zaabeel Second,زعبيل الثانيه,معيصم الثانية,زعبيل شرق,زعبيل الثانيه,0,0
+eng-ara,qen0703,Zabeel East,زعبيل شرق,زعبيل الثانيه,زعبيل الاولى,زعبيل شرق,0,0
+eng-ara,qen0704,Zahya,الزاهية,الزاهية 2,الزاهية 2,الزاهية,0,0
+eng-ara,qen0705,Zahya 2,الزاهية 2,النعيمية 2,النعيمية 2,الزاهية 2,0,0
+eng-ara,qen0706,Zareeba Duviya,زريبه دوييه,الزاهية,زعبيل الاولى,زريبه دوييه,0,0
+eng-ara,qen0707,Zarkā,زركوه,الرقه,المركاض,زركوه,0,0
+eng-ara,qen0708,Zirko,زركوه,الزوراء,زعبيل الاولى,زركوه,0,0
+eng-ara,qen0709,Zirkūh,زركوه,الزروب,زعبيل الاولى,زركوه,0,0
+eng-ara,qen0710,Zorah,الزروب,الزوراء,يراح,الزوراء,0,1
+eng-ara,qen0711,Zīrkū,زركوه,زريبه دوييه,زعبيل الاولى,زركوه,0,0
+eng-ara,qen0712,‘Ain,الياسمين,ام المؤمنين,الراس,العين,0,0
+eng-ara,qen0713,‘Ajmān,عجمان,الياسمين,الياسمين,عجمان,0,0

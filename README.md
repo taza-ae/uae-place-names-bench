@@ -25,6 +25,8 @@ comes from our [dubai-area-names](https://github.com/taza-ae/dubai-area-names) t
 
 ## Results
 
+**[Which two names should a map show?](analysis/shortlist/)** We tried replacing the second suggestion with a spelling match. Eight models gained coverage. The strongest lost 21 correct results across 1,207 queries. The study includes every gain and loss.
+
 <p align="center"><img src="img/results.webp" alt="nDCG@10 of each model in both directions, Arabic to English and English to Arabic, with the baseline that uses no model." width="100%"></p>
 
 <!-- results:start -->
@@ -151,8 +153,8 @@ python3 tools/build_hf.py
 python3 mteb/run_local.py intfloat/multilingual-e5-small
 ```
 
-The results above were made this way, with MTEB 2.28.15. The task classes are not part of MTEB itself, and we will
-not propose them before a native speaker of Arabic has read the names.
+We ran these tasks locally with MTEB 2.28.15. The task classes remain external to MTEB.
+The maintainers closed [the proposal](https://github.com/embeddings-benchmark/mteb/pull/6546) because they require a paper describing the dataset.
 
 ## How it was checked
 

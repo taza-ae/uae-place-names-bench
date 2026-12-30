@@ -1,5 +1,9 @@
 # Changelog
 
+## 30 December 2026 · Analysis
+
+- Added [a two-suggestion comparison](analysis/shortlist/) for all ten archived model runs and clarified the upstream status of the two tasks. The dataset and original rankings are unchanged.
+
 ## 1.0.2 (24 December 2026)
 
 - Hugging Face: the `places` and `names` tables open again. They were CSV among JSON lines, and the loader read them as

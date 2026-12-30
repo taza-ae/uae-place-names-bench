@@ -19,8 +19,14 @@ class Build(unittest.TestCase):
         r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "build.py"), "--check"], capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
 
+    def test_shortlist_results(self):
+        script = os.path.join(ROOT, "analysis", "shortlist", "reproduce.py")
+        result = subprocess.run([sys.executable, script, "--check"], capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
     def test_stats_match_the_files(self):
-        stats = json.load(open(os.path.join(ROOT, "data", "stats.json"), encoding="utf-8"))
+        with open(os.path.join(ROOT, "data", "stats.json"), encoding="utf-8") as f:
+            stats = json.load(f)
         places, names = table("places.csv"), table("names.csv")
         self.assertEqual(stats["places"], len(places))
         self.assertEqual(stats["spellings"]["en"], sum(1 for n in names if n["lang"] == "en"))
