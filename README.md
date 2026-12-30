@@ -25,7 +25,9 @@ comes from our [dubai-area-names](https://github.com/taza-ae/dubai-area-names) t
 
 ## Results
 
-**[Which two names should a map show?](analysis/shortlist/)** We tried replacing the second suggestion with a spelling match. Eight models gained coverage. The strongest lost 21 correct results across 1,207 queries. The study includes every gain and loss.
+**[When a spelling match helps](analysis/paper/)** · [Working paper, PDF](analysis/paper/taza-uae-place-names.pdf) · [Chart for reuse](analysis/paper/last-slot.png)
+
+With three suggestions, giving the final slot to a spelling match improved coverage for all ten models. With two suggestions, the strongest model lost 21 matches on balance. Explore the [original two-result comparison](analysis/shortlist/) and [all nine list lengths](analysis/paper/capacity.csv).
 
 <p align="center"><img src="img/results.webp" alt="nDCG@10 of each model in both directions, Arabic to English and English to Arabic, with the baseline that uses no model." width="100%"></p>
 

@@ -2,6 +2,8 @@
 
 ## 30 December 2026 · Analysis
 
+- Published [a working paper](analysis/paper/) on lengths 2 through 10 with a paired family bootstrap, source comparisons, per-query outcomes, a reusable chart and independent rank checks. The original data are unchanged.
+
 - Added [a two-suggestion comparison](analysis/shortlist/) for all ten archived model runs and clarified the upstream status of the two tasks. The dataset and original rankings are unchanged.
 
 ## 1.0.2 (24 December 2026)

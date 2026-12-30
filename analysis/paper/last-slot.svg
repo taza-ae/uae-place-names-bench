@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-labelledby="title desc">
+<title id="title">A spelling match gains ground in the third slot</title>
+<desc id="desc">Of 1,207 UAE place-name queries, 21 fewer succeed with the spelling rule in a two-name list and 31 more succeed with it in a three-name list. Results for Snowflake Arctic Embed L v2.0.</desc>
+<rect x="0" y="0" width="1200" height="700" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1200" height="82" fill="#0E2A33"/>
+<g transform="translate(36 8) scale(0.33)"><circle cx="100" cy="100" r="100" fill="#0E2A33"/><g transform="translate(20.00 17.60) scale(0.8)"><g fill="none" stroke="#E4572E" stroke-width="19" stroke-linecap="round"><path d="M68 116C58 146 28 142 25 164C23 181 45 184 45 169"/><path d="M88 126C87 152 64 160 66 179C68 192 85 189 82 178"/><path d="M132 116C142 146 172 142 175 164C177 181 155 184 155 169"/><path d="M112 126C113 152 136 160 134 179C132 192 115 189 118 178"/></g><circle cx="100" cy="80" r="56" fill="#E4572E"/><path d="M45 60Q100 40 155 60L158 80Q100 61 42 80Z" fill="#FFFFFF"/><ellipse cx="79" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><ellipse cx="121" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><rect x="71" y="98" width="16" height="7" rx="3.5" fill="#0E2A33"/><rect x="113" y="98" width="16" height="7" rx="3.5" fill="#0E2A33"/><path d="M89 120Q100 128 111 120" fill="none" stroke="#0E2A33" stroke-width="4" stroke-linecap="round"/></g></g>
+<text x="106" y="55" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="bold" text-anchor="start" fill="#FFFFFF">taza.</text>
+<text x="202" y="55" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="bold" text-anchor="start" fill="#EF6138">ae</text>
+<rect x="278" y="16" width="2" height="50" fill="#52707B"/>
+<text x="305" y="36" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" text-anchor="start" fill="#FFFFFF">Taza Research</text>
+<text x="305" y="62" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="start" fill="#C5DDDE">Arabic and English place names</text>
+<text x="1150" y="48" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" text-anchor="end" fill="#FFFFFF">UNITED ARAB EMIRATES</text>
+<text x="48" y="149" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="bold" text-anchor="start" fill="#0E2A33">Which names should a map suggest?</text>
+<text x="50" y="194" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="normal" text-anchor="start" fill="#425F6C">We tested a spelling rule for the final suggestion on 1,207 queries.</text>
+<text x="50" y="230" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="normal" text-anchor="start" fill="#425F6C">The same rule helped or hurt depending on how many names fit on screen.</text>
+<text x="637" y="289" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" text-anchor="end" fill="#B53D1D">LOST A MATCH</text>
+<text x="673" y="289" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" text-anchor="start" fill="#00766F">GAINED A MATCH</text>
+<text x="1150" y="289" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" text-anchor="end" fill="#425F6C">NET</text>
+<text x="50" y="350" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" text-anchor="start" fill="#0E2A33">2 names</text>
+<text x="50" y="381" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="start" fill="#425F6C">994 to 973 matches</text>
+<rect x="303.5" y="319" width="351.5" height="47" fill="#D4532C"/>
+<rect x="655" y="319" width="273.8" height="47" fill="#00766F"/>
+<text x="289.5" y="352" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" text-anchor="end" fill="#B53D1D">95</text>
+<text x="942.8" y="352" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" text-anchor="start" fill="#00766F">74</text>
+<text x="1150" y="354" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="bold" text-anchor="end" fill="#B53D1D">-21</text>
+<text x="50" y="446" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" text-anchor="start" fill="#0E2A33">3 names</text>
+<text x="50" y="477" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="start" fill="#425F6C">1,038 to 1,069 matches</text>
+<rect x="547.7" y="415" width="107.30000000000001" height="47" fill="#D4532C"/>
+<rect x="655" y="415" width="222.0" height="47" fill="#00766F"/>
+<text x="533.7" y="448" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" text-anchor="end" fill="#B53D1D">29</text>
+<text x="891.0" y="448" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" text-anchor="start" fill="#00766F">60</text>
+<text x="1150" y="450" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="bold" text-anchor="end" fill="#00766F">+31</text>
+<rect x="654" y="299" width="2" height="184" fill="#0E2A33"/>
+<rect x="50" y="505" width="1100" height="100" fill="#EEF4F4"/>
+<text x="70" y="541" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" text-anchor="start" fill="#0E2A33">A match means the list contains a correct name for the place.</text>
+<text x="70" y="578" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="start" fill="#425F6C">We kept the first choices. A new spelling match replaced the last suggestion only.</text>
+<rect x="50" y="628" width="1100" height="1" fill="#C7D5D6"/>
+<text x="50" y="657" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#0E2A33">Source: Taza Research  /  UAE Place Names Bench  /  Snowflake Arctic Embed L v2.0</text>
+<text x="50" y="684" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" text-anchor="start" fill="#425F6C">Official spelling variants, no user traffic.   CC BY 4.0   ·   github.com/taza-ae/uae-place-names-bench</text>
+<text x="1150" y="657" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="end" fill="#425F6C">30 DEC 2026</text>
+</svg>
